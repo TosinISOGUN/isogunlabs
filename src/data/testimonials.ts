@@ -14,4 +14,19 @@ export interface Testimonial {
   caseSlug?: string;
 }
 
-export const testimonials: Testimonial[] = [];
+// Both come from Google reviews. Spelling and punctuation are corrected and Gloria's is shortened; the wording and meaning are theirs.
+export const testimonials: Testimonial[] = [
+  {
+    quote:
+      'This company has so far been the best, stress free, honest with utmost integrity to deal with. They operate with transparency dealing with their clients, are fast and thorough. It’s been a long time since I’ve worked with a company that was so completely reliable. I recommend them very highly and can assure you that you will not be disappointed! They turn your project into an asset, and one you can be very proud of. So very grateful!',
+    name: 'Gloria May Byron',
+    role: 'Singer and songwriter',
+    rating: 5,
+    caseSlug: 'gloria-may-byron',
+  },
+  {
+    quote: 'Exceptional work. Speed, efficiency and quality. Thank you so much for taking your time to improve our website experience.',
+    name: 'Kayden',
+    rating: 5,
+  },
+];
