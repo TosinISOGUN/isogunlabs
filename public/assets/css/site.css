@@ -944,7 +944,7 @@ body:has(.tm) { background: #000; }
 @media (prefers-reduced-motion: reduce) { .lm-preview img { transform: none; } }
 
 /* ===== Client testimonials ===== */
-.testi-grid { display: grid; gap: 1.2rem; margin-top: 1.8rem; }
+.testi-grid { display: grid; align-items: start; gap: 1.2rem; margin-top: 1.8rem; }
 @media (min-width: 800px) { .testi-grid { grid-template-columns: repeat(2, 1fr); } .testi-grid.testi-one { grid-template-columns: minmax(0, 760px); } }
 @media (min-width: 1100px) { .testi-grid:has(> .testi:nth-child(3)) { grid-template-columns: repeat(3, 1fr); } }
 .testi { display: flex; flex-direction: column; gap: 1rem; margin: 0; padding: clamp(1.4rem, 3vw, 2rem); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow); }
