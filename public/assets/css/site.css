@@ -27,6 +27,8 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+/* No grey or blue flash when something is tapped on phones (keyboard focus rings stay). */
+* { -webkit-tap-highlight-color: transparent; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 16px); -webkit-text-size-adjust: 100%; }
 body { margin: 0; font-family: var(--ff); font-size: 1rem; line-height: 1.6; color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: hidden; }
 img, svg { max-width: 100%; display: block; }
