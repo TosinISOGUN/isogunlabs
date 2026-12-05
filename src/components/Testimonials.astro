@@ -13,13 +13,15 @@ import Phone from './Phone.astro';
 
 interface Props { items: Testimonial[]; lang?: Locale; compact?: boolean }
 const { items, lang = 'en', compact = false } = Astro.props;
-const heading: Record<Locale, string> = {
-  en: 'What clients say',
-  fr: 'Ce que disent nos clients',
-  es: 'Lo que dicen nuestros clientes',
-  de: 'Was Kunden sagen',
-  pt: 'O que dizem os clientes',
+// A case page shows that one client's review, so it gets a heading of its own.
+const headings: Record<Locale, [all: string, one: string]> = {
+  en: ['What clients say', 'What the client said'],
+  fr: ['Ce que disent nos clients', 'L’avis du client'],
+  es: ['Lo que dicen nuestros clientes', 'Lo que dijo el cliente'],
+  de: ['Was Kunden sagen', 'Die Kundenstimme'],
+  pt: ['O que dizem os clientes', 'O que disse o cliente'],
 };
+const heading = headings[lang][compact ? 1 : 0];
 const { ui } = workFor(lang);
 // Time on each page grows with the length of the review.
 const dwell = (quote: string) => Math.min(18000, 4000 + quote.split(/\s+/).length * 190);
@@ -36,11 +38,11 @@ const tabbed = !compact && items.length > 1;
 {items.length > 0 && (
   <section class={compact ? 'section-tight' : 'section testi-dark'} id="testimonials">
     <div class="wrap">
-      <h2 class="h2 reveal">{heading[lang]}</h2>
+      <h2 class="h2 reveal">{heading}</h2>
       <div class="spreads" data-spreads={tabbed ? '' : undefined}>
         {tabbed && (
           <div class="spread-nav" hidden>
-            <div class="spread-tabs" role="tablist" aria-label={heading[lang]}>
+            <div class="spread-tabs" role="tablist" aria-label={heading}>
               {items.map((t, i) => (
                 <button type="button" role="tab" id={`say-tab-${i}`} aria-controls={`say-${i}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{t.name}<span class="spread-time" style={`animation-duration:${dwell(t.quote)}ms`} aria-hidden="true"></span></button>
               ))}

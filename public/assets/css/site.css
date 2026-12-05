@@ -300,7 +300,7 @@ html:not([lang="en"]) .hero { --hs: clamp(2.4rem, 6.4vw, 6.6rem); }
 
 /* ---------- inner pages ---------- */
 .page-head { padding-bottom: clamp(2rem, 4vw, 3.4rem); }
-.page-head h1 { font-size: clamp(2.6rem, 6.4vw, 5.6rem); font-weight: 800; letter-spacing: -.05em; line-height: .97; max-width: 15ch; hyphens: auto; overflow-wrap: break-word; }
+.page-head h1 { font-size: clamp(2.6rem, 6.4vw, 5.6rem); font-weight: 800; letter-spacing: -.025em; line-height: .97; max-width: 15ch; hyphens: auto; overflow-wrap: break-word; }
 .page-head .lead { max-width: 58ch; }
 .post-meta { display: flex; gap: .8rem; align-items: center; margin-top: 1.2rem; color: var(--muted); }
 .post-meta .dot { width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
