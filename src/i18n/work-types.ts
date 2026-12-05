@@ -32,6 +32,10 @@ export interface WorkUi {
   decisionsH: string;
   similar: string;
   seeHow: string;
+  longH: string;
+  phonesH: string;
+  longAlt: string;
+  phoneAlt: string;
   moreWork: string;
   ctaH2: string;
 }

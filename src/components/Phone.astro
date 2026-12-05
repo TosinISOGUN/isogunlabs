@@ -1,0 +1,26 @@
+---
+// One phone screenshot in a phone frame: status bar in the colour of the screenshot's top edge, a pill at the top
+// and a thin home bar. Pictures and colours: public/assets/work/<slug>/ and src/data/screens.json.
+import type { PhoneShot } from '../data/screens';
+
+interface Props { slug: string; shot: PhoneShot; alt: string }
+const { slug, shot, alt } = Astro.props;
+const base = `/assets/work/${slug}/phone-${shot.n}`;
+---
+<div class="phone">
+  <div class="phone-in">
+    <div class="phone-bar" style={`background:${shot.top};color:${shot.topLight ? '#111' : '#fff'}`} aria-hidden="true">
+      <span class="phone-time">9:41</span>
+      <span class="phone-pill"></span>
+      <span class="phone-icons">
+        <svg viewBox="0 0 18 12" fill="currentColor"><rect y="8" width="3.2" height="4" rx="1"/><rect x="4.9" y="5.5" width="3.2" height="6.5" rx="1"/><rect x="9.8" y="3" width="3.2" height="9" rx="1"/><rect x="14.7" width="3.2" height="12" rx="1"/></svg>
+        <svg viewBox="0 0 17 12"><path d="M8.5 10.8 6.38 8.68a3 3 0 0 1 4.24 0z" fill="currentColor"/><path d="M4.26 6.56a6 6 0 0 1 8.48 0M2.14 4.44a9 9 0 0 1 12.72 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 27 13"><rect x=".5" y=".5" width="22" height="12" rx="3.8" fill="none" stroke="currentColor" stroke-opacity=".4"/><rect x="2" y="2" width="19" height="9" rx="2.5" fill="currentColor"/><path d="M24 4.5v4c.8-.3 1.5-1.2 1.5-2s-.7-1.7-1.5-2z" fill="currentColor" fill-opacity=".45"/></svg>
+      </span>
+    </div>
+    <div class="phone-screen">
+      <img src={`${base}-390.webp`} srcset={`${base}-390.webp 390w, ${base}.webp 780w`} sizes="(min-width: 640px) 300px, 44vw" alt={alt} width="390" height="786" loading="lazy" decoding="async" />
+      <span class="phone-home" style={`background:${shot.bottomLight ? '#111' : '#fff'}`} aria-hidden="true"></span>
+    </div>
+  </div>
+</div>

@@ -3,7 +3,7 @@ import type { WorkText } from './work-types';
 export const workEs: WorkText = {
   ui: {
     indexTitle: 'Portafolio y casos de estudio de diseño web | Isogun Labs',
-    indexDesc: 'Casos de estudio de diseño web: sitios de restaurantes, clínicas, inmobiliarias y tiendas de belleza, un sitio de artista y una plataforma para startups, diseñados y construidos desde cero.',
+    indexDesc: 'Casos de estudio de diseño web: sitios de restaurantes, clínicas, inmobiliarias y tiendas de belleza, sitios de artistas y una plataforma para startups, diseñados y construidos desde cero.',
     crumb: 'Proyectos',
     h1: 'Una selección de proyectos de diseño y desarrollo web',
     lead: 'Sitios web, tiendas online y plataformas web para restaurantes, clínicas, inmobiliarias, marcas de belleza, artistas y startups, cada uno diseñado y programado desde cero.',
@@ -23,10 +23,34 @@ export const workEs: WorkText = {
     decisionsH: 'Las decisiones que le dieron forma',
     similar: '¿Necesitas algo parecido?',
     seeHow: 'Mira cómo trabajamos con {name}',
+    longH: 'La página de inicio completa',
+    phonesH: 'En el teléfono',
+    longAlt: '{name}: la página de inicio de arriba abajo, en dos columnas',
+    phoneAlt: '{name} en el teléfono, pantalla {n}',
     moreWork: 'Más proyectos',
     ctaH2: '¿Tienes un proyecto en mente?',
   },
   cases: {
+    'joshua-lindenblatt': {
+      type: 'Portafolio de artista',
+      status: 'Sitio en línea',
+      role: 'Diseño y desarrollo',
+      line: 'Portafolio de un artista y diseñador gráfico, con galería, solicitudes de encargos y panel privado.',
+      brief: 'Un artista y diseñador gráfico necesitaba una galería que pudiera gestionar él mismo: colecciones separadas, una forma clara de pedir un encargo y nada de código cuando algo cambia.',
+      built: 'Un portafolio planteado como la pared de una galería, donde las obras cuelgan como láminas enmarcadas. Tiene página de inicio, colecciones con una página para cada obra, Acerca de, Encargos y un formulario de consulta que llega como un correo con su propia imagen. Un panel privado le permite añadir y reordenar obras, cambiar textos y publicar. También configuramos su dominio, alojamiento, correo y presencia en buscadores.',
+      glance: [
+        { label: 'Tipo', value: 'Portafolio de artista' },
+        { label: 'Colecciones', value: '4 en el lanzamiento' },
+        { label: 'Edición', value: 'Su propio panel' },
+        { label: 'Tecnologías', value: 'Astro, React, Sanity, Cloudflare' },
+      ],
+      decisions: [
+        { label: 'Primero el arte', value: 'Las obras cuelgan como láminas enmarcadas sobre paredes sobrias, para que nada compita con ellas.' },
+        { label: 'Lo gestiona él mismo', value: 'Un panel hecho para este sitio le permite añadir obras, reordenarlas, cambiar textos y publicar, sin tocar código.' },
+        { label: 'Consultas que parten de la obra', value: 'Quien consulta desde una obra envía esa pieza junto con el mensaje.' },
+        { label: 'Todo es suyo', value: 'El dominio, el alojamiento y el contenido están en sus propias cuentas.' },
+      ],
+    },
     'gloria-may-byron': {
       type: 'Sitio de artista', status: 'Sitio en línea', role: 'Diseño y desarrollo',
       line: 'Sitio web de una cantante y compositora independiente, con música, noticias, premios y dieciséis idiomas.',

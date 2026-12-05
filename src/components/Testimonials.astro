@@ -1,7 +1,15 @@
 ---
-// Client quotes. Renders nothing while there are none (see src/data/testimonials.ts).
+// Client quotes, one large spread each: a short phrase from the review under a highlighter stroke, the full review,
+// and that client's site on a phone. On the home page a name switcher shows one at a time (public/assets/js/site.js);
+// without JavaScript every spread is listed. `compact` is the case page: no switcher and no phone (the page has its
+// own). Renders nothing while there are no quotes (see src/data/testimonials.ts).
 import type { Testimonial } from '../data/testimonials';
-import type { Locale } from '../i18n/config';
+import { screens } from '../data/screens';
+import { workFor } from '../i18n/work';
+import { fill } from '../i18n';
+import { l, type Locale } from '../i18n/config';
+import Icon from './Icon.astro';
+import Phone from './Phone.astro';
 
 interface Props { items: Testimonial[]; lang?: Locale; compact?: boolean }
 const { items, lang = 'en', compact = false } = Astro.props;
@@ -12,19 +20,61 @@ const heading: Record<Locale, string> = {
   de: 'Was Kunden sagen',
   pt: 'O que dizem os clientes',
 };
+const { ui } = workFor(lang);
+// Time on each page grows with the length of the review.
+const dwell = (quote: string) => Math.min(18000, 4000 + quote.split(/\s+/).length * 190);
+// Previous page, next page.
+const arrows: Record<Locale, [string, string]> = {
+  en: ['Previous page', 'Next page'],
+  fr: ['Page précédente', 'Page suivante'],
+  es: ['Página anterior', 'Página siguiente'],
+  de: ['Vorherige Seite', 'Nächste Seite'],
+  pt: ['Página anterior', 'Página seguinte'],
+};
+const tabbed = !compact && items.length > 1;
 ---
 {items.length > 0 && (
-  <section class={compact ? 'section-tight' : 'section bg-2'} id="testimonials">
+  <section class={compact ? 'section-tight' : 'section testi-dark'} id="testimonials">
     <div class="wrap">
       <h2 class="h2 reveal">{heading[lang]}</h2>
-      <div class={`testi-grid${items.length === 1 ? ' testi-one' : ''}`}>
-        {items.map((t) => (
-          <figure class="testi reveal">
-            {t.rating ? <p class="testi-stars" aria-label={`${t.rating} out of 5 stars`}>{'★'.repeat(t.rating)}<span>{'★'.repeat(5 - t.rating)}</span></p> : null}
-            <blockquote>{t.quote}</blockquote>
-            <figcaption><b>{t.name}</b>{t.role ? <span>{t.role}</span> : null}</figcaption>
-          </figure>
-        ))}
+      <div class="spreads" data-spreads={tabbed ? '' : undefined}>
+        {tabbed && (
+          <div class="spread-nav" hidden>
+            <div class="spread-tabs" role="tablist" aria-label={heading[lang]}>
+              {items.map((t, i) => (
+                <button type="button" role="tab" id={`say-tab-${i}`} aria-controls={`say-${i}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{t.name}<span class="spread-time" style={`animation-duration:${dwell(t.quote)}ms`} aria-hidden="true"></span></button>
+              ))}
+            </div>
+          </div>
+        )}
+        <div class="spread-pages">
+        {items.map((t, i) => {
+          const phone = !compact && t.caseSlug ? screens[t.caseSlug]?.phones[0] : undefined;
+          return (
+            <figure class={`spread${phone ? '' : ' solo'}`} id={`say-${i}`}>
+              <div class="spread-say">
+                {t.rating ? <p class="testi-stars" aria-label={`${t.rating} out of 5 stars`}>{'★'.repeat(t.rating)}<span>{'★'.repeat(5 - t.rating)}</span></p> : null}
+                <p class="spread-pull" aria-hidden="true"><span class="hl">{t.phrase}</span></p>
+                <blockquote lang="en">{t.quote}</blockquote>
+                <figcaption><b>{t.name}</b>{t.role ? <span>{t.role}</span> : null}</figcaption>
+                {!compact && t.caseSlug && <a class="link-arrow" href={l(lang, `/work/${t.caseSlug}/`)} aria-label={fill(ui.caseAria, { name: t.name })}>{ui.caseStudy} <Icon name="arrow-right" /></a>}
+              </div>
+              {phone && (
+                <a class="spread-phone" href={l(lang, `/work/${t.caseSlug}/`)} tabindex="-1" aria-hidden="true">
+                  <Phone slug={t.caseSlug!} shot={phone} alt="" />
+                </a>
+              )}
+            </figure>
+          );
+        })}
+          {tabbed && <button type="button" class="spread-corner" tabindex="-1" aria-hidden="true" hidden></button>}
+        </div>
+        {tabbed && (
+          <div class="spread-turn" hidden>
+            <button type="button" class="spread-arrow prev" aria-label={arrows[lang][0]}><Icon name="arrow-right" /></button>
+            <button type="button" class="spread-arrow next" aria-label={arrows[lang][1]}><Icon name="arrow-right" /></button>
+          </div>
+        )}
       </div>
     </div>
   </section>

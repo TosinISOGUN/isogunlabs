@@ -3,7 +3,7 @@ import type { WorkText } from './work-types';
 export const workFr: WorkText = {
   ui: {
     indexTitle: 'Portfolio et études de cas de création de sites web | Isogun Labs',
-    indexDesc: 'Études de cas de création de sites : sites de restaurant, de clinique, d’immobilier et de boutique de beauté, site d’artiste et plateforme de startup, conçus et réalisés sur mesure.',
+    indexDesc: 'Études de cas de création de sites : sites de restaurant, de clinique, d’immobilier et de boutique de beauté, sites d’artistes et plateforme de startup, conçus et réalisés sur mesure.',
     crumb: 'Réalisations',
     h1: 'Une sélection de réalisations de création et de développement web',
     lead: 'Des sites web, des boutiques en ligne et des plateformes web pour restaurants, cliniques, agences immobilières, marques de beauté, artistes et startups, chacun conçu et codé sur mesure.',
@@ -23,10 +23,34 @@ export const workFr: WorkText = {
     decisionsH: 'Les décisions qui l’ont façonné',
     similar: 'Besoin de quelque chose de similaire ?',
     seeHow: 'Voir comment nous travaillons avec {name}',
+    longH: 'La page d’accueil en entier',
+    phonesH: 'Sur téléphone',
+    longAlt: '{name} : la page d’accueil de haut en bas, sur deux colonnes',
+    phoneAlt: '{name} sur téléphone, écran {n}',
     moreWork: 'Autres réalisations',
     ctaH2: 'Un projet en tête ?',
   },
   cases: {
+    'joshua-lindenblatt': {
+      type: 'Portfolio d’artiste',
+      status: 'Site en ligne',
+      role: 'Design et développement',
+      line: 'Portfolio d’un artiste et graphiste, avec galerie, demandes de commande et tableau de bord privé.',
+      brief: 'Un artiste et graphiste avait besoin d’une galerie qu’il puisse gérer lui-même : des collections séparées, une façon claire de demander une commande, et aucun code à toucher quand quelque chose change.',
+      built: 'Un portfolio pensé comme un mur de galerie, où les œuvres sont accrochées comme des tirages encadrés. Il comprend une page d’accueil, des collections avec une page par œuvre, À propos, Commandes et un formulaire de demande qui arrive sous forme d’e-mail à son image. Un tableau de bord privé lui permet d’ajouter et de réordonner ses œuvres, de modifier les textes et de publier. Nous avons aussi mis en place son nom de domaine, son hébergement, son e-mail et son référencement.',
+      glance: [
+        { label: 'Type', value: 'Portfolio d’artiste' },
+        { label: 'Collections', value: '4 au lancement' },
+        { label: 'Mise à jour', value: 'Son propre tableau de bord' },
+        { label: 'Technologies', value: 'Astro, React, Sanity, Cloudflare' },
+      ],
+      decisions: [
+        { label: 'L’art d’abord', value: 'Les œuvres sont accrochées comme des tirages encadrés sur des murs sobres, pour que rien ne leur fasse concurrence.' },
+        { label: 'Il le gère lui-même', value: 'Un tableau de bord conçu pour ce site lui permet d’ajouter des œuvres, de les réordonner, de modifier les textes et de publier, sans toucher au code.' },
+        { label: 'Des demandes qui partent de l’œuvre', value: 'Une demande envoyée depuis une œuvre arrive avec cette œuvre jointe au message.' },
+        { label: 'Tout est à lui', value: 'Le nom de domaine, l’hébergement et le contenu sont dans ses propres comptes.' },
+      ],
+    },
     'gloria-may-byron': {
       type: 'Site d’artiste', status: 'Site en ligne', role: 'Design et développement',
       line: 'Site web d’une chanteuse et auteure-compositrice indépendante, avec musique, actualités, récompenses et seize langues.',

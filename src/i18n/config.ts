@@ -14,7 +14,7 @@ export const localeInfo: Record<Locale, { name: string; region: string; short: s
   pt: { name: 'Português', region: 'Portugal, Brasil', short: 'PT', htmlLang: 'pt', ogLocale: 'pt_PT', flag: '/assets/flags/pt.svg' },
 };
 
-export const caseSlugs = ['gloria-may-byron', 'velora-beauty', 'hearthline-realty', 'juniper-ember', 'everwell', 'weseeu'];
+export const caseSlugs = ['joshua-lindenblatt', 'gloria-may-byron', 'velora-beauty', 'hearthline-realty', 'juniper-ember', 'everwell', 'weseeu'];
 
 /** Posts that exist in every language (src/content/blog-tr/<lang>/<slug>.md). */
 export const blogSlugs = [

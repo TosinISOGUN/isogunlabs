@@ -8,7 +8,7 @@ import { workPt } from './work-pt';
 
 const enUi: WorkUi = {
   indexTitle: 'Web Design Portfolio and Case Studies | Isogun Labs',
-  indexDesc: 'Web design case studies: restaurant, clinic, real estate and beauty store websites, an artist site and a startup platform, designed and built from scratch.',
+  indexDesc: 'Web design case studies: restaurant, clinic, real estate and beauty store websites, artist sites and a startup platform, designed and built from scratch.',
   crumb: 'Work',
   h1: 'Selected web design and development work',
   lead: 'Websites, online stores and web platforms for restaurants, clinics, real estate, beauty brands, artists and startups, each designed and coded from scratch.',
@@ -28,6 +28,10 @@ const enUi: WorkUi = {
   decisionsH: 'Decisions that shaped it',
   similar: 'Need something similar?',
   seeHow: 'See how we work with {name}',
+  longH: 'The whole home page',
+  phonesH: 'On a phone',
+  longAlt: '{name}: the home page from top to bottom, in two columns',
+  phoneAlt: '{name} on a phone, screen {n}',
   moreWork: 'More work',
   ctaH2: 'Have a project in mind?',
 };
