@@ -3,7 +3,7 @@ import type { WorkText } from './work-types';
 export const workDe: WorkText = {
   ui: {
     indexTitle: 'Webdesign-Portfolio und Fallstudien | Isogun Labs',
-    indexDesc: 'Webdesign-Fallstudien: Websites für Restaurants, Praxen, Immobilien und Beauty-Shops, eine Künstlerwebsite und eine Startup-Plattform, von Grund auf gestaltet und gebaut.',
+    indexDesc: 'Webdesign-Fallstudien: Websites für Restaurants, Praxen, Immobilien und Beauty-Shops, Künstlerwebsites und eine Startup-Plattform, von Grund auf gestaltet und gebaut.',
     crumb: 'Projekte',
     h1: 'Ausgewählte Webdesign- und Entwicklungsprojekte',
     lead: 'Websites, Onlineshops und Webplattformen für Restaurants, Praxen, Immobilien, Beauty-Marken, Künstler und Startups, jeweils von Grund auf gestaltet und programmiert.',
@@ -23,10 +23,34 @@ export const workDe: WorkText = {
     decisionsH: 'Entscheidungen, die es geprägt haben',
     similar: 'Brauchen Sie etwas Ähnliches?',
     seeHow: 'So arbeiten wir mit {name}',
+    longH: 'Die ganze Startseite',
+    phonesH: 'Auf dem Smartphone',
+    longAlt: '{name}: die Startseite von oben bis unten, in zwei Spalten',
+    phoneAlt: '{name} auf dem Smartphone, Ansicht {n}',
     moreWork: 'Weitere Projekte',
     ctaH2: 'Haben Sie ein Projekt im Kopf?',
   },
   cases: {
+    'joshua-lindenblatt': {
+      type: 'Künstlerportfolio',
+      status: 'Live-Website',
+      role: 'Design und Entwicklung',
+      line: 'Portfolio für einen Künstler und Grafikdesigner, mit Galerie, Auftragsanfragen und privatem Dashboard.',
+      brief: 'Ein Künstler und Grafikdesigner brauchte eine Galerie, die er selbst pflegen kann: getrennte Sammlungen, einen klaren Weg für Auftragsanfragen und keinen Code, wenn sich etwas ändert.',
+      built: 'Ein Portfolio wie eine Galeriewand, an der die Arbeiten als gerahmte Drucke hängen. Es gibt eine Startseite, Sammlungen mit einer Seite pro Arbeit, Über mich, Aufträge und ein Anfrageformular, das als gestaltete E-Mail ankommt. In einem privaten Dashboard kann er Arbeiten hinzufügen und sortieren, Texte ändern und veröffentlichen. Außerdem haben wir Domain, Hosting, E-Mail und den Suchmaschineneintrag eingerichtet.',
+      glance: [
+        { label: 'Art', value: 'Künstlerportfolio' },
+        { label: 'Sammlungen', value: '4 zum Start' },
+        { label: 'Pflege', value: 'Eigenes Dashboard' },
+        { label: 'Technik', value: 'Astro, React, Sanity, Cloudflare' },
+      ],
+      decisions: [
+        { label: 'Die Kunst zuerst', value: 'Die Arbeiten hängen als gerahmte Drucke vor ruhigen Wänden, damit nichts mit ihnen konkurriert.' },
+        { label: 'Er pflegt sie selbst', value: 'In einem Dashboard, das für diese Website gebaut wurde, kann er Arbeiten hinzufügen, sortieren, Texte ändern und veröffentlichen, ohne Code.' },
+        { label: 'Anfragen, die beim Werk beginnen', value: 'Wer von einer Arbeit aus anfragt, schickt dieses Werk mit der Nachricht.' },
+        { label: 'Alles gehört ihm', value: 'Domain, Hosting und Inhalte liegen in seinen eigenen Konten.' },
+      ],
+    },
     'gloria-may-byron': {
       type: 'Künstlerwebsite', status: 'Live-Website', role: 'Design und Entwicklung',
       line: 'Website einer unabhängigen Sängerin und Songwriterin, mit Musik, News, Auszeichnungen und sechzehn Sprachen.',

@@ -3,7 +3,7 @@ import type { WorkText } from './work-types';
 export const workPt: WorkText = {
   ui: {
     indexTitle: 'Portefólio e casos de estudo de design de sites | Isogun Labs',
-    indexDesc: 'Casos de estudo de design de sites: sites de restaurantes, clínicas, imobiliárias e lojas de beleza, um site de artista e uma plataforma para startups, desenhados e construídos de raiz.',
+    indexDesc: 'Casos de estudo de design de sites: sites de restaurantes, clínicas, imobiliárias e lojas de beleza, sites de artistas e uma plataforma para startups, desenhados e construídos de raiz.',
     crumb: 'Projetos',
     h1: 'Uma seleção de projetos de design e desenvolvimento web',
     lead: 'Sites, lojas online e plataformas web para restaurantes, clínicas, imobiliárias, marcas de beleza, artistas e startups, cada um desenhado e programado de raiz.',
@@ -23,10 +23,34 @@ export const workPt: WorkText = {
     decisionsH: 'As decisões que lhe deram forma',
     similar: 'Precisa de algo semelhante?',
     seeHow: 'Veja como trabalhamos com {name}',
+    longH: 'A página inicial completa',
+    phonesH: 'No telemóvel',
+    longAlt: '{name}: a página inicial de cima a baixo, em duas colunas',
+    phoneAlt: '{name} no telemóvel, ecrã {n}',
     moreWork: 'Mais projetos',
     ctaH2: 'Tem um projeto em mente?',
   },
   cases: {
+    'joshua-lindenblatt': {
+      type: 'Portefólio de artista',
+      status: 'Site online',
+      role: 'Design e desenvolvimento',
+      line: 'Portefólio de um artista e designer gráfico, com galeria, pedidos de encomendas e painel privado.',
+      brief: 'Um artista e designer gráfico precisava de uma galeria que pudesse gerir sozinho: coleções separadas, uma forma clara de pedir uma encomenda e nada de código quando algo muda.',
+      built: 'Um portefólio pensado como a parede de uma galeria, onde as obras estão penduradas como gravuras emolduradas. Tem uma página inicial, coleções com uma página para cada obra, Sobre, Encomendas e um formulário de contacto que chega como um e-mail com a sua imagem. Um painel privado permite-lhe adicionar e reordenar obras, alterar textos e publicar. Também configurámos o domínio, o alojamento, o e-mail e a presença nos motores de busca.',
+      glance: [
+        { label: 'Tipo', value: 'Portefólio de artista' },
+        { label: 'Coleções', value: '4 no lançamento' },
+        { label: 'Edição', value: 'O seu próprio painel' },
+        { label: 'Tecnologias', value: 'Astro, React, Sanity, Cloudflare' },
+      ],
+      decisions: [
+        { label: 'Primeiro a arte', value: 'As obras estão penduradas como gravuras emolduradas em paredes discretas, para que nada concorra com elas.' },
+        { label: 'É ele quem gere', value: 'Um painel feito para este site permite-lhe adicionar obras, reordená-las, alterar textos e publicar, sem tocar em código.' },
+        { label: 'Pedidos que começam na obra', value: 'Quem pede informações a partir de uma obra envia essa peça com a mensagem.' },
+        { label: 'É tudo dele', value: 'O domínio, o alojamento e o conteúdo estão nas suas próprias contas.' },
+      ],
+    },
     'gloria-may-byron': {
       type: 'Site de artista', status: 'Site online', role: 'Design e desenvolvimento',
       line: 'Site de uma cantora e compositora independente, com música, notícias, prémios e dezasseis idiomas.',

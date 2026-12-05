@@ -74,6 +74,7 @@ export const fr: Dict = {
       live: 'Site en ligne',
       dev: 'En développement',
       lines: {
+        'joshua-lindenblatt': 'Portfolio d’un artiste et graphiste, avec son propre tableau de bord.',
         'gloria-may-byron': 'Site web d’une chanteuse et auteure-compositrice indépendante, en seize langues.',
         'velora-beauty': 'Boutique de beauté en ligne avec un créateur de routine et un panier.',
         'hearthline-realty': 'Site immobilier avec recherche de biens, carte et demandes de visite.',

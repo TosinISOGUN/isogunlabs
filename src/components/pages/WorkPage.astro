@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Icon from '../Icon.astro';
+import { screens } from '../../data/screens';
+import { fill } from '../../i18n';
 import { contact } from '../../data/nav';
 import { dict } from '../../i18n';
 import { workFor } from '../../i18n/work';
@@ -45,11 +47,11 @@ const path = l(lang, '/work/');
 
 <section class="section-tight" style="padding-top:0">
   <div class="wrap">
-    <div class="work-grid">
-      {projects.map((p) => (
+    <div class="work-grid work-long">
+      {projects.map((p, i) => (
         <article class="proj reveal">
           <a class="shot" href={l(lang, `/work/${p.slug}/`)} aria-label={ui.caseAria.replace('{name}', p.name)} style="display:block">
-            <img src={`/assets/work/${p.slug}.webp`} alt={p.alt} width="1280" height="800" loading="lazy" decoding="async" />
+            <img src={`/assets/work/${p.slug}/long-800.webp`} srcset={`/assets/work/${p.slug}/long-800.webp 800w, /assets/work/${p.slug}/long.webp 1600w`} sizes={i === 0 ? '(min-width: 1240px) 1200px, 92vw' : '(min-width: 800px) 46vw, 92vw'} alt={fill(ui.longAlt, { name: p.name })} width={screens[p.slug].long.width} height={screens[p.slug].long.height} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
           </a>
           <h3><a href={l(lang, `/work/${p.slug}/`)} style="text-decoration:none">{p.name}</a></h3>
           <p class="meta"><span class="status">{p.status}.</span>{p.line}</p>

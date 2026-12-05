@@ -29,6 +29,46 @@ export interface CaseStudy {
 
 export const caseStudies: CaseStudy[] = [
   {
+    slug: 'joshua-lindenblatt',
+    name: 'Joshua Lindenblatt',
+    type: 'Artist portfolio',
+    status: 'Live site',
+    role: 'Design and development',
+    url: 'https://joshstudio.org/',
+    line: 'Portfolio for an artist and graphic designer, with a gallery, commission enquiries and a private dashboard.',
+    alt: 'Joshua Lindenblatt portfolio homepage: framed artworks arranged in a ring above the artist’s name.',
+    brief: 'An artist and graphic designer needed a gallery for his work that he could run himself: separate collections, a clear way to ask for a commission, and no code when something changes.',
+    built: 'A gallery-wall portfolio where works hang as framed prints. It has a home page, collections with a page for each work, About, Commissions and an enquiry form that arrives as a branded email. A private dashboard lets him add and reorder work, change text and publish. We also set up his domain, hosting, email and search listing.',
+    glance: [
+      { label: 'Type', value: 'Artist portfolio' },
+      { label: 'Collections', value: '4 at launch' },
+      { label: 'Editing', value: 'His own dashboard' },
+      { label: 'Built with', value: 'Astro, React, Sanity, Cloudflare' },
+    ],
+    decisions: [
+      { label: 'The art comes first', value: 'Works hang as framed prints against plain walls, so nothing competes with them.' },
+      { label: 'He runs it himself', value: 'A dashboard made for this site lets him add work, reorder it, change text and publish, without touching code.' },
+      { label: 'Enquiries that start with the piece', value: 'Someone who enquires from a work sends that piece along with the message.' },
+      { label: 'It is all his', value: 'The domain, hosting and content sit in his own accounts.' },
+    ],
+    story: {
+      problem: 'Joshua’s work covers creature and character design, illustration and graphic design. He needed one gallery that keeps each body of work in its own collection, makes asking for a commission easy, and that he can keep up to date himself.',
+      approach: [
+        { h: 'The art comes first', p: 'Works hang as framed prints against plain walls, and the home page opens on a ring of them. Collections can set their own mood, such as the night theme for WYLD.' },
+        { h: 'He runs it himself', p: 'A private dashboard made for this site lets him add work, reorder it, change text and publish, without touching code.' },
+        { h: 'Enquiries that start with the piece', p: 'Someone who enquires from a work sends that piece along with the message, and it reaches him as a branded email.' },
+        { h: 'It is all his', p: 'We set up the domain, hosting, email and search listing, with the domain, hosting and content in his own accounts.' },
+      ],
+      screens: [
+        { n: 1, alt: 'A single work page showing a framed dinosaur illustration with its year and medium.', caption: 'Every work has its own page with its details and a way to enquire.' },
+        { n: 2, alt: 'The Work page listing the collections in large type.', caption: 'Work: each collection has its own place, with the number of works beside it.' },
+        { n: 3, alt: 'Joshua Lindenblatt home page: a ring of framed artworks above the artist’s name.', caption: 'The home page opens on a ring of framed works, with a clear way to see more or enquire.' },
+        { n: 4, alt: 'The WYLD collection on a dark background with creature illustrations.', caption: 'WYLD, a speculative biology project, has its own night theme.' },
+      ],
+      outcome: 'Joshua now has a gallery on his own domain that he can change and publish himself, with commission enquiries arriving by email.',
+    },
+  },
+  {
     slug: 'gloria-may-byron',
     name: 'Gloria May Byron',
     type: 'Artist website',

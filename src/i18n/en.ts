@@ -75,6 +75,7 @@ export const en = {
       live: 'Live site',
       dev: 'In development',
       lines: {
+        'joshua-lindenblatt': 'Portfolio for an artist and graphic designer, with its own editing dashboard.',
         'gloria-may-byron': 'Website for an independent singer and songwriter, in sixteen languages.',
         'velora-beauty': 'Online beauty shop with a routine builder and a shopping bag.',
         'hearthline-realty': 'Real estate site with home search, a map and showing requests.',

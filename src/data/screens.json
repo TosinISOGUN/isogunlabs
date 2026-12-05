@@ -1,0 +1,148 @@
+{
+  "joshua-lindenblatt": {
+    "long": {
+      "width": 1600,
+      "height": 2330
+    },
+    "phones": [
+      {
+        "n": 1,
+        "top": "#d9dad5",
+        "topLight": true,
+        "bottomLight": true
+      },
+      {
+        "n": 2,
+        "top": "#0d1716",
+        "topLight": false,
+        "bottomLight": false
+      },
+      {
+        "n": 3,
+        "top": "#eeefeb",
+        "topLight": true,
+        "bottomLight": true
+      }
+    ]
+  },
+  "gloria-may-byron": {
+    "long": {
+      "width": 1600,
+      "height": 3566
+    },
+    "phones": [
+      {
+        "n": 1,
+        "top": "#50463f",
+        "topLight": false,
+        "bottomLight": false
+      },
+      {
+        "n": 2,
+        "top": "#2e3435",
+        "topLight": false,
+        "bottomLight": false
+      }
+    ]
+  },
+  "velora-beauty": {
+    "long": {
+      "width": 1600,
+      "height": 2389
+    },
+    "phones": [
+      {
+        "n": 1,
+        "top": "#30170d",
+        "topLight": false,
+        "bottomLight": false
+      },
+      {
+        "n": 2,
+        "top": "#7f6758",
+        "topLight": false,
+        "bottomLight": false
+      }
+    ]
+  },
+  "hearthline-realty": {
+    "long": {
+      "width": 1600,
+      "height": 2309
+    },
+    "phones": [
+      {
+        "n": 1,
+        "top": "#26130f",
+        "topLight": false,
+        "bottomLight": false
+      },
+      {
+        "n": 2,
+        "top": "#f6f5ee",
+        "topLight": true,
+        "bottomLight": false
+      }
+    ]
+  },
+  "juniper-ember": {
+    "long": {
+      "width": 1600,
+      "height": 3555
+    },
+    "phones": [
+      {
+        "n": 1,
+        "top": "#48605d",
+        "topLight": false,
+        "bottomLight": false
+      },
+      {
+        "n": 2,
+        "top": "#2d291b",
+        "topLight": false,
+        "bottomLight": false
+      }
+    ]
+  },
+  "everwell": {
+    "long": {
+      "width": 1600,
+      "height": 2382
+    },
+    "phones": [
+      {
+        "n": 1,
+        "top": "#315051",
+        "topLight": false,
+        "bottomLight": false
+      },
+      {
+        "n": 2,
+        "top": "#315051",
+        "topLight": false,
+        "bottomLight": true
+      }
+    ]
+  },
+  "weseeu": {
+    "long": {
+      "width": 1600,
+      "height": 2910
+    },
+    "phones": [
+      {
+        "n": 1,
+        "top": "#f2f6fc",
+        "topLight": true,
+        "bottomLight": true
+      },
+      {
+        "n": 2,
+        "top": "#e1eaf7",
+        "topLight": true,
+        "bottomLight": true
+      }
+    ]
+  }
+}

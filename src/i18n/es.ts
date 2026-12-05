@@ -74,6 +74,7 @@ export const es: Dict = {
       live: 'Sitio en línea',
       dev: 'En desarrollo',
       lines: {
+        'joshua-lindenblatt': 'Portafolio de un artista y diseñador gráfico, con su propio panel de edición.',
         'gloria-may-byron': 'Sitio web de una cantante y compositora independiente, en dieciséis idiomas.',
         'velora-beauty': 'Tienda de belleza online con creador de rutinas y carrito de compra.',
         'hearthline-realty': 'Sitio inmobiliario con búsqueda de viviendas, mapa y solicitudes de visita.',

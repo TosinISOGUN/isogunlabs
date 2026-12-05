@@ -9,6 +9,8 @@ import { l, type Locale } from '../../i18n/config';
 import { caseStudyBySlug } from '../../data/caseStudies';
 import { testimonials } from '../../data/testimonials';
 import Testimonials from '../Testimonials.astro';
+import Phone from '../Phone.astro';
+import { screens } from '../../data/screens';
 
 interface Props { lang: Locale; slug: string }
 const { lang, slug } = Astro.props;
@@ -22,6 +24,7 @@ const story = lang === 'en' ? caseStudyBySlug(slug).story : undefined;
 const quotes = testimonials.filter((q) => q.caseSlug === slug);
 const path = l(lang, `/work/${c.slug}/`);
 const url = `https://isogunlabs.com${path}`;
+const shots = screens[c.slug];
 ---
 <BaseLayout
   title={fill(ui.caseTitle, { name: c.name, type: c.type })}
@@ -142,6 +145,28 @@ const url = `https://isogunlabs.com${path}`;
       </div>
     </div>
   </section>
+)}
+
+{shots && (
+  <>
+    <section class="section-tight">
+      <div class="wrap">
+        <h2 class="h2 reveal">{ui.phonesH}</h2>
+        <div class={`phone-stage reveal${shots.phones.length > 2 ? ' three' : ''}`}>
+          {shots.phones.map((p) => <Phone slug={c.slug} shot={p} alt={fill(ui.phoneAlt, { name: c.name, n: String(p.n) })} />)}
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="wrap">
+        <h2 class="h2 reveal">{ui.longH}</h2>
+        <div class="long-shot">
+          <img src={`/assets/work/${c.slug}/long-800.webp`} srcset={`/assets/work/${c.slug}/long-800.webp 800w, /assets/work/${c.slug}/long.webp 1600w`} sizes="(min-width: 1040px) 1000px, 92vw" alt={fill(ui.longAlt, { name: c.name })} width={shots.long.width} height={shots.long.height} loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </section>
+  </>
 )}
 
 <Testimonials items={quotes} lang={lang} compact />
