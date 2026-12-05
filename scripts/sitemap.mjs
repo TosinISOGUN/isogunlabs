@@ -25,7 +25,7 @@ const posts = readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => {
 }).filter((p) => !p.draft).sort((a, b) => b.date.localeCompare(a.date));
 
 const blogPages = Math.max(1, Math.ceil((posts.length - 1) / 8));
-const trPosts = ['how-much-does-a-business-website-cost', 'website-redesign-checklist-signs-its-time', 'what-local-businesses-should-put-on-their-first-screen', 'hidden-cost-of-cheap-websites', 'what-to-have-ready-before-you-hire-a-web-designer'];
+const trPosts = ['how-much-does-a-business-website-cost', 'website-redesign-checklist-signs-its-time', 'what-local-businesses-should-put-on-their-first-screen', 'hidden-cost-of-cheap-websites', 'what-to-have-ready-before-you-hire-a-web-designer', 'social-media-is-not-a-website'];
 const latest = posts[0] ? posts[0].date : today;
 const url = (loc, lastmod, priority, freq = 'monthly') =>
   `  <url>\n    <loc>${origin}${loc}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${priority}</priority>\n  </url>\n`;
