@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://isogunlabs.com/blog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -176,21 +176,27 @@
   </url>
   <url>
     <loc>https://isogunlabs.com/blog/page/2/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://isogunlabs.com/blog/page/3/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://isogunlabs.com/blog/page/4/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://isogunlabs.com/blog/social-media-is-not-a-website/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://isogunlabs.com/blog/why-website-text-flickers-when-it-loads/</loc>
@@ -451,6 +457,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://isogunlabs.com/fr/blog/social-media-is-not-a-website/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://isogunlabs.com/fr/work/joshua-lindenblatt/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -632,6 +644,12 @@
   </url>
   <url>
     <loc>https://isogunlabs.com/es/blog/what-to-have-ready-before-you-hire-a-web-designer/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://isogunlabs.com/es/blog/social-media-is-not-a-website/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -823,6 +841,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://isogunlabs.com/de/blog/social-media-is-not-a-website/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://isogunlabs.com/de/work/joshua-lindenblatt/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -1004,6 +1028,12 @@
   </url>
   <url>
     <loc>https://isogunlabs.com/pt/blog/what-to-have-ready-before-you-hire-a-web-designer/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://isogunlabs.com/pt/blog/social-media-is-not-a-website/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

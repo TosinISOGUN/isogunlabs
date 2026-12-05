@@ -23,6 +23,7 @@ export const blogSlugs = [
   'what-local-businesses-should-put-on-their-first-screen',
   'hidden-cost-of-cheap-websites',
   'what-to-have-ready-before-you-hire-a-web-designer',
+  'social-media-is-not-a-website',
 ];
 
 export const industrySlugs = [
