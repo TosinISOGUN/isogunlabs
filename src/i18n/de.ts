@@ -200,7 +200,7 @@ export const de: Dict = {
     founderKicker: 'Gründer und CTO',
     founderAlt: 'Oluwatomisin Isogun, Gründer und CTO von Isogun Labs',
     founder1: 'Oluwatomisin hat Isogun Labs gegründet und leitet als CTO Design und Entwicklung jedes Projekts. Er baut Websites und Web-Apps und hat Recap, Field Hygiene und Passdown von der Idee bis zu genehmigten Einträgen im Atlassian Marketplace gebracht.',
-    founder2: 'Isogun Labs ist heute ein kleines Team. Olayinka, Client Success Manager bei Isogun Labs, ist Ihre Anlaufstelle vom ersten Gespräch bis zum Launch, und Olaoluwa betreut unsere Social-Media-Kanäle und Inhalte.',
+    founder2: 'Seitdem ist Isogun Labs zu einem Team gewachsen. Olayinka, Client Success Manager bei Isogun Labs, ist Ihre Anlaufstelle vom ersten Gespräch bis zum Launch, und Olaoluwa betreut unsere Social-Media-Kanäle und Inhalte.',
     teamKicker: 'Das Team',
     teamH2: 'Mit wem Sie arbeiten',
     team: [

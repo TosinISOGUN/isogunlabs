@@ -200,7 +200,7 @@ export const es: Dict = {
     founderKicker: 'Fundador y CTO',
     founderAlt: 'Oluwatomisin Isogun, fundador y CTO de Isogun Labs',
     founder1: 'Oluwatomisin fundó Isogun Labs y, como CTO, dirige el diseño y el desarrollo de cada proyecto. Construye sitios web y aplicaciones web, y llevó Recap, Field Hygiene y Passdown desde la idea hasta fichas aprobadas en Atlassian Marketplace.',
-    founder2: 'Isogun Labs es ahora un equipo pequeño. Olayinka, responsable de éxito del cliente, es tu punto de contacto desde la primera llamada hasta el lanzamiento, y Olaoluwa se encarga de nuestras redes sociales y contenidos.',
+    founder2: 'Desde entonces, Isogun Labs ha crecido hasta formar un equipo. Olayinka, responsable de éxito del cliente, es tu punto de contacto desde la primera llamada hasta el lanzamiento, y Olaoluwa se encarga de nuestras redes sociales y contenidos.',
     teamKicker: 'El equipo',
     teamH2: 'Con quién trabajarás',
     team: [
