@@ -62,8 +62,8 @@ const industries = industriesFor(lang);
     <div class="foot-bottom">
       <span>{f.rights} <span class="foot-loc">Ibadan, Oyo State, Nigeria, 200132</span></span>
       <span class="foot-legal">
-        <a href="/privacy/">{f.privacy}</a>
-        <a href="/terms/">{pl.terms}</a>
+        <a href={l(lang, "/privacy/")}>{f.privacy}</a>
+        <a href={l(lang, "/terms/")}>{pl.terms}</a>
         <button type="button" class="link-btn" data-cookie-settings>{f.cookieSettings}</button>
       </span>
     </div>

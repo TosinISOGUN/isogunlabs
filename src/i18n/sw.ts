@@ -32,7 +32,7 @@ export const sw: Dict = {
       bookCall: 'Weka miadi ya simu',
       appSupport: 'Msaada wa programu',
       rights: '© 2026 Isogun Labs. Haki zote zimehifadhiwa.',
-      privacy: 'Faragha na vidakuzi (kwa Kiingereza)',
+      privacy: 'Faragha na vidakuzi',
       cookieSettings: 'Mipangilio ya vidakuzi',
       cookie: { title: 'Mapendeleo ya vidakuzi', text: 'Tunatumia vidakuzi kuboresha uzoefu wako wa kuvinjari na kuchambua trafiki ya tovuti. Data yako inatusaidia kuunda bidhaa bora zaidi.', accept: 'Kubali', decline: 'Kataa', close: 'Funga na kataa' },
     },

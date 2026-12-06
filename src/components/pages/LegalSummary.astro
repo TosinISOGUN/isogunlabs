@@ -1,0 +1,49 @@
+---
+// Plain-language summary of the Privacy or Terms page in the visitor's language.
+// The English page is the full text and the one that governs (copy in src/i18n/legal.ts).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { legal } from '../../i18n/legal';
+import { contact } from '../../data/nav';
+import { l, type Locale } from '../../i18n/config';
+
+interface Props { lang: Exclude<Locale, 'en'>; kind: 'privacy' | 'terms' }
+const { lang, kind } = Astro.props;
+const t = legal[lang];
+const page = t[kind];
+const path = l(lang, `/${kind}/`);
+const mail = `<a href="mailto:${contact.supportEmail}">${contact.supportEmail}</a>`;
+const withMail = (s: string) => s.replace('{email}', mail);
+// "Enquiries. If you use…" shows the first sentence as a bold label
+const label = (s: string) => {
+  const i = s.indexOf('. ');
+  return i > 0 && i < 40 ? `<strong>${s.slice(0, i + 1)}</strong> ${withMail(s.slice(i + 2))}` : withMail(s);
+};
+---
+<BaseLayout title={page.title} description={page.description} path={path} breadcrumbs={[{ name: page.crumb, path }]}>
+
+<header class="page-head">
+  <div class="wrap">
+    <h1>{page.h1}</h1>
+    <p class="lead">{page.lead}</p>
+  </div>
+</header>
+
+<section class="section-tight" style="padding-top:0">
+  <div class="wrap legal">
+    <p class="updated">{t.updated}</p>
+    <p><strong>{t.notice}</strong> <a href={`/${kind}/`} hreflang="en" lang="en">{t.fullLink}</a>.</p>
+
+    {page.sections.map((s) => (
+      <>
+        <h2>{s.h}</h2>
+        {s.p && <p set:html={withMail(s.p)} />}
+        {s.items && <ul>{s.items.map((i) => <li set:html={label(i)} />)}</ul>}
+        {kind === 'privacy' && s.items && <p><button type="button" class="btn btn-ink btn-sm" data-cookie-settings>{t.cookieBtn}</button></p>}
+      </>
+    ))}
+
+    <p><a href={`/${kind}/`} hreflang="en" lang="en">{t.fullLink}</a></p>
+  </div>
+</section>
+
+</BaseLayout>

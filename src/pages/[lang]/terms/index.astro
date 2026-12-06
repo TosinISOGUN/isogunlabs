@@ -1,0 +1,10 @@
+---
+import LegalSummary from '../../../components/pages/LegalSummary.astro';
+import { otherLocales } from '../../../i18n/config';
+
+export function getStaticPaths() {
+  return otherLocales.map((lang) => ({ params: { lang } }));
+}
+const { lang } = Astro.params;
+---
+<LegalSummary lang={lang as any} kind="terms" />
