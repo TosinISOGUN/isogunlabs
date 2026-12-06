@@ -7,8 +7,9 @@ import { industriesFr } from './industries-fr';
 import { industriesEs } from './industries-es';
 import { industriesDe } from './industries-de';
 import { industriesPt } from './industries-pt';
+import { industriesSw } from './industries-sw';
 
-const pages: Record<Exclude<Locale, 'en'>, Record<string, IndustryText>> = { fr: industriesFr, es: industriesEs, de: industriesDe, pt: industriesPt };
+const pages: Record<Exclude<Locale, 'en'>, Record<string, IndustryText>> = { fr: industriesFr, es: industriesEs, de: industriesDe, pt: industriesPt, sw: industriesSw };
 
 type Label = { name: string; anchor: string; menuText: string; tag: string; title: string };
 
@@ -48,6 +49,15 @@ const labels: Record<Exclude<Locale, 'en'>, Record<string, Label>> = {
     'beauty-brand-website-design': { name: 'Marcas de beleza', anchor: 'Design de sites para marcas de beleza', menuText: 'Lojas online com produtos por tom', tag: 'Para marcas de beleza', title: 'Produtos por tom e um pagamento simples' },
     'startup-website-design': { name: 'Startups', anchor: 'Desenvolvimento de MVP e sites para startups', menuText: 'Páginas de lançamento, listas de espera e primeiras versões', tag: 'Para startups', title: 'Uma página de lançamento, uma lista de espera e a primeira versão do seu produto' },
     'website-redesign': { name: 'Remodelação de sites', anchor: 'Serviços de remodelação de sites', menuText: 'Renove um site lento ou desatualizado sem perder posicionamento', tag: 'Remodelação', title: 'Um site mais claro e rápido que mantém o seu posicionamento' },
+  },
+  sw: {
+    'restaurant-website-design': { name: 'Migahawa', anchor: 'Usanifu wa tovuti za migahawa', menuText: 'Menyu, oda mtandaoni na uhifadhi wa meza', tag: 'Kwa migahawa', title: 'Menyu, oda mtandaoni na uhifadhi wa meza' },
+    'clinic-website-design': { name: 'Kliniki', anchor: 'Usanifu wa tovuti za madaktari wa meno na kliniki', menuText: 'Kurasa za matibabu na maombi ya miadi', tag: 'Kwa kliniki', title: 'Kurasa za matibabu zilizo wazi na maombi rahisi ya miadi' },
+    'realtor-website-design': { name: 'Mawakala wa mali', anchor: 'Usanifu wa tovuti za mawakala wa mali isiyohamishika', menuText: 'Utafutaji wa mali, miongozo ya mitaa na tathmini', tag: 'Kwa mawakala wa mali', title: 'Utafutaji wa mali, miongozo ya mitaa na maombi ya tathmini' },
+    'gym-website-design': { name: 'Jimu', anchor: 'Usanifu wa tovuti za jimu na mazoezi', menuText: 'Ratiba za madarasa, uanachama na majaribio', tag: 'Kwa jimu', title: 'Ratiba ya madarasa, uanachama na usajili wa darasa la majaribio la bure' },
+    'beauty-brand-website-design': { name: 'Chapa za urembo', anchor: 'Usanifu wa tovuti za chapa za urembo', menuText: 'Maduka ya mtandaoni yenye bidhaa kwa rangi ya ngozi', tag: 'Kwa chapa za urembo', title: 'Bidhaa kwa rangi ya ngozi na malipo rahisi' },
+    'startup-website-design': { name: 'Kampuni changa', anchor: 'Uundaji wa MVP na tovuti za kampuni changa', menuText: 'Kurasa za uzinduzi, orodha za kusubiri na matoleo ya kwanza', tag: 'Kwa kampuni changa', title: 'Ukurasa wa uzinduzi, orodha ya kusubiri na toleo la kwanza la bidhaa yako' },
+    'website-redesign': { name: 'Kusanifu upya tovuti', anchor: 'Huduma za kusanifu upya tovuti', menuText: 'Boresha tovuti ya polepole au ya zamani bila kupoteza nafasi yako', tag: 'Kusanifu upya', title: 'Tovuti iliyo wazi na ya haraka zaidi inayohifadhi nafasi yako' },
   },
 };
 

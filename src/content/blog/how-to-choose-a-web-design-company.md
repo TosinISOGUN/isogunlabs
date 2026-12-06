@@ -129,7 +129,7 @@ Launch is the start of the site's life, not the end of the project. Ask who fixe
 
 Many good studios work remotely, and your studio may be in a different country. That can work very well, provided communication is planned. Ask how updates are shared, how often you will see progress, which language and channels are used, and whether calls can happen at hours that suit you.
 
-**A good answer:** a named contact, written updates, a working preview you can open any time, and calls at times that suit your time zone.
+**A good answer:** a named contact, written updates, a working preview you can open any time, and $1, including East Africa Time.
 
 **Pause if:** you are not sure who to message when something goes wrong.
 
@@ -150,7 +150,7 @@ You should hold us to the same standard. Here is how we approach the points abov
 - **A working preview, early and often:** you see the real site as it takes shape and can ask for changes while they are still easy to make.
 - **Built to be handed over:** clean code, a clear launch, and a handover that shows you how to run the site yourself.
 - **One point of contact:** our Client Success Manager guides you from the first call to launch and works closely with the person building your project.
-- **Remote and in English:** we work with clients in the USA, Canada, the UK, Europe and Nigeria, with calls at times that suit your time zone.
+- **Remote and in English:** we work with clients in the USA, Canada, the UK, Europe, Nigeria, Kenya and Tanzania, with $1, including East Africa Time.
 
 You can see our [selected work](/work/) and what we offer on our [services page](/services/). If you would like to run your project past us, send a short brief through the [contact page](/contact/) or book a free call.
 

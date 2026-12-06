@@ -20,6 +20,7 @@ const headings: Record<Locale, [all: string, one: string]> = {
   es: ['Lo que dicen nuestros clientes', 'Lo que dijo el cliente'],
   de: ['Was Kunden sagen', 'Die Kundenstimme'],
   pt: ['O que dizem os clientes', 'O que disse o cliente'],
+  sw: ['Wateja wanasema nini', 'Mteja alichosema'],
 };
 const heading = headings[lang][compact ? 1 : 0];
 const { ui } = workFor(lang);
@@ -32,6 +33,7 @@ const arrows: Record<Locale, [string, string]> = {
   es: ['Página anterior', 'Página siguiente'],
   de: ['Vorherige Seite', 'Nächste Seite'],
   pt: ['Página anterior', 'Página seguinte'],
+  sw: ['Ukurasa uliotangulia', 'Ukurasa unaofuata'],
 };
 const tabbed = !compact && items.length > 1;
 ---

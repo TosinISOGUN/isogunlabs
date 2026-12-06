@@ -1,7 +1,7 @@
 // Languages, URL helpers and which pages exist in which language.
 // English lives at the site root (/about/). Every other language lives under its own prefix (/fr/about/).
 
-export const locales = ['en', 'fr', 'es', 'de', 'pt'] as const;
+export const locales = ['en', 'fr', 'es', 'de', 'pt', 'sw'] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = 'en';
 export const otherLocales = locales.filter((l) => l !== 'en') as Exclude<Locale, 'en'>[];
@@ -12,6 +12,7 @@ export const localeInfo: Record<Locale, { name: string; region: string; short: s
   es: { name: 'Español', region: 'España, Latinoamérica', short: 'ES', htmlLang: 'es', ogLocale: 'es_ES', flag: '/assets/flags/es.svg' },
   de: { name: 'Deutsch', region: 'Deutschland, Österreich', short: 'DE', htmlLang: 'de', ogLocale: 'de_DE', flag: '/assets/flags/de.svg' },
   pt: { name: 'Português', region: 'Portugal, Brasil', short: 'PT', htmlLang: 'pt', ogLocale: 'pt_PT', flag: '/assets/flags/pt.svg' },
+  sw: { name: 'Kiswahili', region: 'Tanzania, Kenya', short: 'SW', htmlLang: 'sw', ogLocale: 'sw_KE', flag: '/assets/flags/sw.svg' },
 };
 
 export const caseSlugs = ['joshua-lindenblatt', 'gloria-may-byron', 'velora-beauty', 'hearthline-realty', 'juniper-ember', 'everwell', 'weseeu'];
@@ -58,7 +59,7 @@ export const translatedPaths = new Set<string>([
 
 /** Splits "/fr/about/" into { lang: 'fr', path: '/about/' }. Paths without a prefix are English. */
 export function splitLocale(pathname: string): { lang: Locale; path: string } {
-  const m = pathname.match(/^\/(fr|es|de|pt)(\/.*)?$/);
+  const m = pathname.match(/^\/(fr|es|de|pt|sw)(\/.*)?$/);
   if (!m) return { lang: 'en', path: pathname };
   return { lang: m[1] as Locale, path: m[2] || '/' };
 }

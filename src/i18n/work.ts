@@ -5,6 +5,7 @@ import { workFr } from './work-fr';
 import { workEs } from './work-es';
 import { workDe } from './work-de';
 import { workPt } from './work-pt';
+import { workSw } from './work-sw';
 
 const enUi: WorkUi = {
   indexTitle: 'Web Design Portfolio and Case Studies | Isogun Labs',
@@ -36,7 +37,7 @@ const enUi: WorkUi = {
   ctaH2: 'Have a project in mind?',
 };
 
-const texts: Record<Exclude<Locale, 'en'>, WorkText> = { fr: workFr, es: workEs, de: workDe, pt: workPt };
+const texts: Record<Exclude<Locale, 'en'>, WorkText> = { fr: workFr, es: workEs, de: workDe, pt: workPt, sw: workSw };
 
 /** The Work page copy and the case studies in the given language. */
 export function workFor(lang: Locale): { ui: WorkUi; cases: CaseStudy[] } {
