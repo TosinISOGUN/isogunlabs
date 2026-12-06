@@ -79,7 +79,7 @@ Routes in `src/pages/`:
 
 ## Languages
 
-The site is in English (at the root) and in French, Spanish, German and Portuguese (under `/fr/`, `/es/`, `/de/` and `/pt/`).
+The site is in English (at the root) and in French, Spanish, German, Portuguese and Swahili (under `/fr/`, `/es/`, `/de/`, `/pt/` and `/sw/`).
 
 - Page copy lives in `src/i18n/<lang>.ts` (home, services, about, contact, thank-you), `industries-<lang>.ts`, `work-<lang>.ts` and `more-<lang>.ts` (Atlassian products, documentation, support). English is the first file in each set.
 - Pages are shared components in `src/components/pages/`; `src/pages/[lang]/` renders them for each language.

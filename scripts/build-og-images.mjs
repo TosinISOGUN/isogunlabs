@@ -21,7 +21,7 @@ const dist = path.join(site, 'dist');
 const outDir = path.join(site, 'public/assets/og');
 fs.mkdirSync(outDir, { recursive: true });
 
-const LOCALES = ['fr', 'es', 'de', 'pt'];
+const LOCALES = ['fr', 'es', 'de', 'pt', 'sw'];
 const KICKER = {
   blog: 'From the blog', services: 'Services', work: 'Our work', about: 'About us', contact: 'Contact',
   pricing: 'Packages', 'how-we-work': 'How we work', 'care-plans': 'Care plans', checklist: 'Free checklist',

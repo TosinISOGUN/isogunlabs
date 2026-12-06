@@ -23,9 +23,10 @@ import Icon from '../components/Icon.astro';
       fr: ['Erreur 404', 'Cette page s’est égarée', 'La page que vous cherchez n’existe pas ou a été déplacée.', 'Retour à l’accueil', 'Voir nos réalisations'],
       es: ['Error 404', 'Esta página se ha perdido', 'La página que buscas no existe o se ha movido.', 'Volver al inicio', 'Ver nuestros proyectos'],
       de: ['Fehler 404', 'Diese Seite ist verloren gegangen', 'Die gesuchte Seite existiert nicht oder wurde verschoben.', 'Zurück zur Startseite', 'Unsere Projekte ansehen'],
-      pt: ['Erro 404', 'Esta página perdeu-se', 'A página que procura não existe ou foi movida.', 'Voltar ao início', 'Ver os nossos projetos']
+      pt: ['Erro 404', 'Esta página perdeu-se', 'A página que procura não existe ou foi movida.', 'Voltar ao início', 'Ver os nossos projetos'],
+      sw: ['Hitilafu 404', 'Ukurasa huu umepotea', 'Ukurasa unaoutafuta haupo au umehamishwa.', 'Rudi mwanzo', 'Tazama miradi yetu']
     };
-    var m = location.pathname.match(/^\/(fr|es|de|pt)(\/|$)/);
+    var m = location.pathname.match(/^\/(fr|es|de|pt|sw)(\/|$)/);
     var lang = m ? m[1] : null;
     if (!lang) {
       var nav = ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').slice(0, 2).toLowerCase();
