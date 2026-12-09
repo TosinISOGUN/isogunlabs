@@ -46,17 +46,15 @@ const path = l(lang, '/concepts/');
     <ul class="concept-grid">
       {concepts.map((c, i) => (
         <li class="concept reveal">
-          <a class="concept-shot" href={`/concepts/${c.slug}/`} target="_blank" rel="noopener" aria-label={fill(ui.openAria, { name: c.name })}>
+          <div class="concept-shot">
             <img src={`/assets/concepts/${c.slug}-480.webp`} srcset={`/assets/concepts/${c.slug}-480.webp 480w, /assets/concepts/${c.slug}-960.webp 960w`} sizes="(min-width: 1100px) 390px, (min-width: 700px) 46vw, 92vw" alt={fill(ui.shotAlt, { name: c.name })} width="960" height="600" loading={i < 3 ? 'eager' : 'lazy'} decoding="async" />
-          </a>
-          <h2 class="concept-name"><a href={`/concepts/${c.slug}/`} target="_blank" rel="noopener">{c.name}</a></h2>
+          </div>
+          <h2 class="concept-name">{c.name}</h2>
           <p class="concept-meta">{ui.trades[c.trade]} · {c.city}</p>
           <p class="concept-fx"><span>{ui.signature}</span>{ui.effects[c.effect]}</p>
-          <a class="link-arrow" href={`/concepts/${c.slug}/`} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{ui.open} <Icon name="arrow-up-right" /></a>
         </li>
       ))}
     </ul>
-    <p class="work-note">{ui.note}</p>
   </div>
 </section>
 

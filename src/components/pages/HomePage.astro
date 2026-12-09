@@ -7,7 +7,9 @@ import { contact } from '../../data/nav';
 import { testimonials } from '../../data/testimonials';
 import { pagesFor } from '../../i18n/pages';
 import Testimonials from '../Testimonials.astro';
-import { dict } from '../../i18n';
+import { dict, fill } from '../../i18n';
+import { concepts } from '../../data/concepts';
+import { conceptsUI } from '../../i18n/concepts';
 import { industriesFor } from '../../i18n/industry-labels';
 import { l, type Locale } from '../../i18n/config';
 
@@ -16,6 +18,7 @@ const { lang } = Astro.props;
 const t = dict[lang];
 const h = t.home;
 const ui = t.ui;
+const cui = conceptsUI[lang];
 
 const latestPosts = lang === 'en' ? (await postsFor('en')).slice(0, 3) : [];
 
@@ -270,6 +273,28 @@ const ctaHref = l(lang, '/contact/');
   </div>
   <div class="wrap head-actions">
     <a class="btn btn-ink" href={l(lang, '/work/')}>{h.work.all} <Icon name="arrow-right" /></a>
+  </div>
+</section>
+
+<section class="section concept-band" id="concepts" aria-labelledby="concepts-h">
+  <div class="wrap reveal">
+    <h2 class="h2" id="concepts-h">{cui.h1}</h2>
+    <p class="lead">{cui.lead}</p>
+  </div>
+  {[concepts.filter((_, i) => i % 2 === 0), concepts.filter((_, i) => i % 2 === 1)].map((row, r) => (
+    <div class={`cband-row${r ? ' cband-rev' : ''}`}>
+      <ul class="cband-track">
+        {[...row, ...row].map((c, i) => (
+          <li aria-hidden={i >= row.length ? 'true' : undefined}>
+            <img src={`/assets/concepts/${c.slug}-480.webp`} srcset={`/assets/concepts/${c.slug}-480.webp 480w, /assets/concepts/${c.slug}-960.webp 960w`} sizes="(min-width: 700px) 360px, 70vw" alt={i >= row.length ? '' : fill(cui.shotAlt, { name: c.name })} width="960" height="600" loading="lazy" decoding="async" draggable="false" />
+            <span>{c.name}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  ))}
+  <div class="wrap head-actions">
+    <a class="btn btn-ink" href={l(lang, '/concepts/')}>{cui.workLink[1]} <Icon name="arrow-right" /></a>
   </div>
 </section>
 
