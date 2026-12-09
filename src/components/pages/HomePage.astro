@@ -276,23 +276,25 @@ const ctaHref = l(lang, '/contact/');
   </div>
 </section>
 
-<section class="section concept-band" id="concepts" aria-labelledby="concepts-h">
+<section class="section" id="concepts" aria-labelledby="concepts-h">
   <div class="wrap reveal">
     <h2 class="h2" id="concepts-h">{cui.h1}</h2>
     <p class="lead">{cui.lead}</p>
   </div>
-  {[concepts.filter((_, i) => i % 2 === 0), concepts.filter((_, i) => i % 2 === 1)].map((row, r) => (
-    <div class={`cband-row${r ? ' cband-rev' : ''}`}>
-      <ul class="cband-track">
-        {[...row, ...row].map((c, i) => (
-          <li aria-hidden={i >= row.length ? 'true' : undefined}>
-            <img src={`/assets/concepts/${c.slug}-480.webp`} srcset={`/assets/concepts/${c.slug}-480.webp 480w, /assets/concepts/${c.slug}-960.webp 960w`} sizes="(min-width: 700px) 360px, 70vw" alt={i >= row.length ? '' : fill(cui.shotAlt, { name: c.name })} width="960" height="600" loading="lazy" decoding="async" draggable="false" />
-            <span>{c.name}</span>
-          </li>
-        ))}
-      </ul>
-    </div>
-  ))}
+  <div class="wrap">
+    <ul class="concept-grid">
+      {concepts.slice(0, 6).map((c) => (
+        <li class="concept reveal">
+          <div class="concept-shot">
+            <img src={`/assets/concepts/${c.slug}-480.webp`} srcset={`/assets/concepts/${c.slug}-480.webp 480w, /assets/concepts/${c.slug}-960.webp 960w`} sizes="(min-width: 1100px) 390px, (min-width: 700px) 46vw, 92vw" alt={fill(cui.shotAlt, { name: c.name })} width="960" height="600" loading="lazy" decoding="async" />
+          </div>
+          <h3 class="concept-name">{c.name}</h3>
+          <p class="concept-meta">{cui.trades[c.trade]} · {c.city}</p>
+          <p class="concept-fx"><span>{cui.signature}</span>{cui.effects[c.effect]}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
   <div class="wrap head-actions">
     <a class="btn btn-ink" href={l(lang, '/concepts/')}>{cui.workLink[1]} <Icon name="arrow-right" /></a>
   </div>
