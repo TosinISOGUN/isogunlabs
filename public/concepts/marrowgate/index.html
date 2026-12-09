@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Marrowgate, bespoke tailors, London</title>
+<meta name="description" content="Choose the cloth, take the measure, cut the pattern and try it on. A bespoke suit, built as you scroll.">
+<meta name="theme-color" content="#ece5d6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/prata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/alegreya-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/man.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm'); else if (!location.hash) document.documentElement.classList.add('curtained');</script>
+</head>
+<body>
+
+<div class="curtain" aria-hidden="true"><i></i><i></i></div>
+
+<header class="top">
+  <a class="mark" href="#top">Marrowgate</a>
+  <nav aria-label="Sections"><a href="#measure">Measure</a><a href="#cloth">Cloth</a><a href="#cut">Cut</a><a href="#mirror">Mirror</a></nav>
+  <a class="book" href="#book">Book a fitting</a>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h1">
+  <p class="giant" aria-hidden="true"><span>Marrow</span><span>gate</span></p>
+  <div class="hero-man"><canvas class="suit" width="540" height="1560" role="img" aria-label="A man in a double breasted suit. The suit changes with the cloth you choose."></canvas></div>
+  <div class="hero-copy">
+    <h1 id="h1">Cut for <br>one man.</h1>
+    <p>Pick a cloth and watch it fall onto him. Then scroll, and we will make it yours.</p>
+    <a class="btn" href="#measure">Start with the tape</a>
+  </div>
+  <div class="rail">
+    <p class="rail-name" aria-live="polite"></p>
+    <div class="swatches" data-swatches></div>
+  </div>
+</section>
+
+<section class="say" aria-label="Why bespoke">
+  <p id="say">A suit off the peg is cut for nobody in particular. Yours starts as a blank sheet of paper, your shoulders and a very patient person with a piece of chalk.</p>
+</section>
+
+<section class="measure" id="measure" aria-labelledby="h-ms">
+  <div class="ms-copy">
+    <p class="chapter">The first visit</p>
+    <h2 id="h-ms">Stand still.<br>Pull the tape.</h2>
+    <p>Draw out each tape until it matches you. The form changes shape as you go, and so will your paper pattern further down.</p>
+    <div class="tapes" id="tapes"></div>
+  </div>
+  <div class="form-wrap">
+    <svg id="form" viewBox="0 0 400 640" role="img" aria-label="A dress form that follows your measurements">
+      <path id="formBody" class="body"/>
+      <path class="seam" id="formSeam"/>
+      <g class="marks">
+        <path id="mChest"/><path id="mWaist"/><path id="mSleeve"/><path id="mLeg"/>
+      </g>
+      <path class="stand" d="M200 392V610M140 622h120"/>
+      <circle cx="200" cy="52" r="17" class="knob"/>
+    </svg>
+    <p class="chalk-note" id="formNote">a fine block. we can work with this.</p>
+  </div>
+</section>
+
+<section class="cloth" id="cloth" aria-labelledby="h-cl">
+  <div class="cl-head">
+    <p class="chapter">The cloth books</p>
+    <h2 id="h-cl">Get your nose in it.</h2>
+    <p>Choose a colour and a weave. Move the glass over the bolt to see the threads.</p>
+  </div>
+  <div class="bolt">
+    <canvas id="bolt" width="1200" height="760" role="img" aria-label="The chosen cloth"></canvas>
+    <div class="loupe" id="loupe" aria-hidden="true"></div>
+    <p class="bolt-tag"><b id="boltName"></b><span id="boltNote"></span></p>
+  </div>
+  <div class="picks">
+    <div class="swatches big" data-swatches></div>
+    <div class="weaves" id="weaves" role="group" aria-label="Weave"></div>
+  </div>
+</section>
+
+<section class="photo-break" aria-label="In the workroom">
+  <img src="img/cloths.webp" alt="Folded suiting samples in navy, green check and grey plaid" loading="lazy" width="1300" height="866">
+  <p>Every bolt has been argued about.</p>
+</section>
+
+<section class="cut" id="cut" aria-labelledby="h-ct">
+  <div class="ct-head">
+    <p class="chapter">The cutting table</p>
+    <h2 id="h-ct">Follow the chalk.</h2>
+    <p id="cutHelp">Drag the shears along the chalk line, all the way round.</p>
+  </div>
+  <div class="table">
+    <svg id="pattern" viewBox="0 0 600 640" role="img" aria-label="A jacket front chalked on your cloth">
+      <defs><pattern id="clothFill" patternUnits="userSpaceOnUse" width="240" height="240"><image id="clothImg" width="240" height="240"/></pattern></defs>
+      <rect width="600" height="640" fill="url(#clothFill)"/>
+      <g id="piece"><path id="pieceFill" fill="url(#clothFill)"/><path id="chalkLine" class="chalk-line"/><path id="cutLine" class="cut-line"/>
+        <text id="pieceText" class="piece-text" x="300" y="330"></text></g>
+      <g id="shears" class="shears"><path d="M-26 -14L18 4M-26 14L18 -4"/><circle cx="-33" cy="-18" r="10"/><circle cx="-33" cy="18" r="10"/></g>
+    </svg>
+  </div>
+  <div class="ct-foot">
+    <p class="progress" aria-live="polite"><b id="cutPct">0%</b> cut</p>
+    <button type="button" class="link" id="autoCut">Let the cutter do it</button>
+    <button type="button" class="link" id="reCut">New length of cloth</button>
+  </div>
+</section>
+
+<section class="details" aria-labelledby="h-dt">
+  <div class="dt-copy">
+    <p class="chapter">The small decisions</p>
+    <h2 id="h-dt">Where a suit becomes yours.</h2>
+    <div id="options"></div>
+    <label class="field">Initials for the inside pocket<input type="text" id="initials" maxlength="3" autocomplete="off" placeholder="e.g. A.J."></label>
+    <button type="button" class="btn ghost" id="openJacket" aria-pressed="false">Open the jacket</button>
+  </div>
+  <div class="jacket-wrap">
+    <svg id="jacket" viewBox="0 0 500 580" role="img" aria-label="A drawing of your jacket"></svg>
+  </div>
+</section>
+
+<section class="fittings" aria-labelledby="h-ft">
+  <h2 id="h-ft">Sewn over four visits.</h2>
+  <div class="thread-run">
+    <svg class="thread" aria-hidden="true"><path id="threadGhost"/><path id="threadPath"/></svg>
+    <article><figure><img src="img/fitting.webp" alt="A tailor measuring a man's arm in a studio" loading="lazy" width="1300" height="866"></figure><div><h3>The measure</h3><p>An hour of talking and a long tape. We note how you stand, which shoulder drops and where you keep your phone.</p></div></article>
+    <article><figure><img src="img/chalk.webp" alt="Hands chalking construction lines onto dark cloth" loading="lazy" width="1300" height="1948"></figure><div><h3>The basting</h3><p>Your paper pattern is chalked, cut and tacked together with loose white thread. It looks unfinished because it is.</p></div></article>
+    <article><figure><img src="img/tape.webp" alt="A tape measure held across a checked waistcoat" loading="lazy" width="1300" height="1950"></figure><div><h3>The forward fitting</h3><p>We pull it apart and put it back closer. Sleeves are pitched, the collar is made to sit and stay.</p></div></article>
+    <article><figure><img src="img/shears.webp" alt="Tailor's shears, chalk and paper pattern pieces on black cloth" loading="lazy" width="1300" height="868"></figure><div><h3>The finish</h3><p>Buttonholes by hand, a last press and your initials where only you will look.</p></div></article>
+  </div>
+</section>
+
+<section class="mirror" id="mirror" aria-labelledby="h-mr">
+  <p class="chapter">The three way mirror</p>
+  <h2 id="h-mr">There you are.</h2>
+  <div class="glass-row">
+    <div class="pane side left" aria-hidden="true"><canvas class="suit" width="540" height="1560"></canvas></div>
+    <div class="pane"><canvas class="suit" width="540" height="1560" role="img" aria-label="Your finished suit"></canvas></div>
+    <div class="pane side right" aria-hidden="true"><canvas class="suit" width="540" height="1560"></canvas></div>
+  </div>
+  <div class="docket">
+    <p class="d-head">Order docket</p>
+    <dl id="docket"></dl>
+    <p class="d-price"><span>Two piece, from</span><b id="price">£1,450</b></p>
+    <a class="btn" href="#book">Take this to a fitting</a>
+  </div>
+</section>
+
+<section class="labels" aria-label="What clients say">
+  <figure><blockquote>I did not know I stood like that until the jacket stopped arguing with it.</blockquote><figcaption>Daniel O.</figcaption></figure>
+  <figure><blockquote>They talked me out of the loud lining. Then into a louder one.</blockquote><figcaption>Tom H.</figcaption></figure>
+  <figure><blockquote>My father asked who made it before he said hello.</blockquote><figcaption>Rafi K.</figcaption></figure>
+</section>
+
+<section class="booking" id="book" aria-labelledby="h-bk">
+  <figure><img src="img/threads.webp" alt="Dozens of spools of thread with a pair of shears" loading="lazy" width="1300" height="860"></figure>
+  <form id="bookForm" novalidate>
+    <h2 id="h-bk">Come and be measured.</h2>
+    <label class="field">Your name<input type="text" id="name" autocomplete="name"></label>
+    <label class="field">Email<input type="email" id="email" autocomplete="email"></label>
+    <label class="field">What is it for?<select id="why"><option>A wedding</option><option>Work</option><option>No reason at all</option></select></label>
+    <label class="field">Notes<textarea id="notes" rows="3"></textarea></label>
+    <button type="submit" class="btn">Ask for a time</button>
+    <p id="sent" role="status"></p>
+  </form>
+</section>
+
+</main>
+
+<footer class="tape-foot">
+  <div class="tape-clip">
+    <div class="tape-strip" id="tapeStrip">
+      <p><b>Marrowgate</b>Bespoke tailors</p>
+      <p><b>Find us</b>11 Pennywhistle Court, London W1</p>
+      <p><b>Hours</b>Tue to Sat, by appointment</p>
+      <p><b>Ring</b>020 7946 0382</p>
+      <p><b>Write</b>fittings@marrowgate.example</p>
+      <p><b>Again</b><a href="#top">Back to the first cloth</a></p>
+    </div>
+  </div>
+  <p class="foot-small">© 2026 Marrowgate. Pull the tape sideways.</p>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="main.js" defer></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

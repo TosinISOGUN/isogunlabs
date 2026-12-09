@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hollowmere Clay Studio, Asheville</title>
+<meta name="description" content="Throw a pot on the wheel, dip it in glaze and fire it. Wheel classes and open studio in Asheville.">
+<meta name="theme-color" content="#efe5d6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/shadows-into-light-two-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm'); else if (!location.hash) document.documentElement.classList.add('cutting');</script>
+</head>
+<body>
+
+<div class="wire" aria-hidden="true">
+  <div class="half t"><p>Hollowmere</p></div>
+  <div class="half b"><p>Hollowmere</p></div>
+  <i class="line"></i><b class="tg l"></b><b class="tg r"></b>
+</div>
+
+<header class="top">
+  <a class="mark" href="#top">Hollowmere <small>clay studio</small></a>
+  <nav aria-label="Sections"><a href="#dip">Glaze</a><a href="#kiln">The kiln</a><a href="#classes">Classes</a></nav>
+  <a class="btn small" href="#book">Save a wheel</a>
+</header>
+
+<main id="top">
+
+<section class="wheel" aria-labelledby="h1">
+  <h1 id="h1">Throw <br>one.</h1>
+  <canvas id="wheelCv" width="1000" height="1000" role="img" aria-label="A lump of wet clay spinning on a potter's wheel that you can shape"></canvas>
+  <div class="note">
+    <p class="lede">The wheel is spinning and the clay is wet. Your hands are the tools.</p>
+    <p class="status" id="status" aria-live="polite">Press your thumb into the middle.</p>
+  </div>
+  <div class="controls">
+    <p>Or let the clay find a shape</p>
+    <div class="shapes" id="shapes"></div>
+    <button type="button" class="link" id="wedge">Squash it and start again</button>
+  </div>
+</section>
+
+<section class="dip" id="dip" aria-labelledby="h-dip">
+  <div class="dip-copy">
+    <h2 id="h-dip">Dip it.</h2>
+    <p>It came out of the first firing pale and dry. Glaze goes on chalky and dull. Pick a bucket and drag your pot down into it. Go deep for full cover, or shallow for a dipped rim. Dip twice and the colours run into each other.</p>
+    <div class="buckets" id="buckets" role="group" aria-label="Glaze"></div>
+    <p class="dip-note" id="dipNote" aria-live="polite">The swatch shows how it looks after the kiln.</p>
+    <p class="dip-btns"><button type="button" class="btn ghost" id="dipHalf">Dip it halfway</button><button type="button" class="link" id="wipe">Wipe it clean</button></p>
+  </div>
+  <canvas id="dipCv" width="1000" height="1000" role="img" aria-label="Your pot held upside down over a bucket of glaze"></canvas>
+</section>
+
+<section class="photo-break">
+  <img src="img/spin.webp" alt="A clay bowl spinning on a wheel between a potter's hands" loading="lazy" width="1300" height="2308">
+  <p>Every pot starts as a lump that will not sit still.</p>
+</section>
+
+<section class="kiln" id="kiln" aria-labelledby="h-kiln">
+  <div class="kiln-pin">
+    <div class="kiln-read">
+      <h2 id="h-kiln">Fire it.</h2>
+      <p class="kiln-sub">Keep scrolling to turn the kiln up. Watch the little cones on the right.</p>
+      <p class="temp"><b id="temp">68</b><span>°F</span></p>
+      <p class="hour" id="hour">Hour 0</p>
+      <ol class="log" id="log">
+        <li data-t="100">The last water steams out. Lid propped open.</li>
+        <li data-t="573">Quartz shifts inside the clay. Slow and steady here.</li>
+        <li data-t="900">Anything organic burns away.</li>
+        <li data-t="1093">The glaze starts to melt and go glassy.</li>
+        <li data-t="1220">Cone 6 bends over. Hold it there.</li>
+        <li data-t="cool">Two days later, cool enough to touch. Open it.</li>
+      </ol>
+    </div>
+    <div class="peep"><canvas id="kilnCv" width="1000" height="1000" role="img" aria-label="Looking through the kiln peephole at your pot and three firing cones"></canvas></div>
+  </div>
+</section>
+
+<section class="shelf" aria-labelledby="h-sh">
+  <h2 id="h-sh">Pick it up Thursday.</h2>
+  <p>Everything comes out of the kiln onto the same shelf. Yours is the one with your tag on it.</p>
+  <div class="shelf-scroll" id="shelfScroll" tabindex="0" aria-label="The pick-up shelf, scrolls sideways"><canvas id="shelfCv" width="1600" height="620" role="img" aria-label="A shelf of fired pots from the class, with yours in the middle"></canvas></div>
+</section>
+
+<section class="classes" id="classes" aria-labelledby="h-cl">
+  <h2 id="h-cl">Pick your way in.</h2>
+  <ul>
+    <li><h3>Taster night</h3><p>Two hours, one wheel, one pot to take home.</p><b>$65</b></li>
+    <li><h3>Six-week wheel course</h3><p>Tuesday or Thursday evenings. Clay and firing included.</p><b>$340</b></li>
+    <li><h3>Open studio</h3><p>For people who already know which way the wheel turns.</p><b>$25 <small>a visit</small></b></li>
+    <li><h3>Kids clay club</h3><p>Saturday mornings, ages 7 to 12. Aprons provided.</p><b>$30</b></li>
+    <li><h3>Membership</h3><p>Your own shelf, a door code and unlimited open studio.</p><b>$160 <small>a month</small></b></li>
+  </ul>
+</section>
+
+<section class="studio" aria-label="Inside the studio">
+  <figure class="a"><img src="img/workshop.webp" alt="Shelves of drying pots above rows of wheels and work tables" loading="lazy" width="1300" height="976"><figcaption>The back room. Do not touch the greenware.</figcaption></figure>
+  <figure class="b"><img src="img/kiln.webp" alt="A potter loading work into an open electric kiln" loading="lazy" width="1300" height="866"><figcaption>Loading night</figcaption></figure>
+  <figure class="c"><img src="img/class.webp" alt="Four people of different ages throwing pots at wheels in a bright class" loading="lazy" width="1300" height="732"><figcaption>Saturday class</figcaption></figure>
+  <figure class="d"><img src="img/bowls.webp" alt="Glazed bowls in earthy browns and greens" loading="lazy" width="1300" height="866"><figcaption>Out of the kiln</figcaption></figure>
+</section>
+
+<section class="words" aria-label="What students say">
+  <figure class="tile celadon"><blockquote>I came for one taster night. I now own an apron with my name on it.</blockquote><figcaption>Priya K.</figcaption></figure>
+  <figure class="tile tenmoku"><blockquote>My first mug leans to the left. I love it more than anything I own.</blockquote><figcaption>Sam O.</figcaption></figure>
+  <figure class="tile cobalt"><blockquote>Opening the kiln is better than Christmas morning.</blockquote><figcaption>Jordan T.</figcaption></figure>
+</section>
+
+<section class="book" id="book" aria-labelledby="h-bk">
+  <h2 id="h-bk">Save a wheel.</h2>
+  <p class="pick">What are you coming for?</p>
+  <div class="chips" id="kinds" role="group" aria-label="Class"></div>
+  <p class="pick">When?</p>
+  <div class="chips" id="days" role="group" aria-label="Time"></div>
+  <form id="form" novalidate>
+    <label>Your name<input type="text" id="name" autocomplete="name"></label>
+    <button type="submit" class="btn">Hold my wheel</button>
+    <p id="sent" role="status"></p>
+  </form>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p class="turn">Turn it over. Every pot here is signed on the bottom.</p>
+  <svg class="stamp" viewBox="0 0 400 400" aria-hidden="true">
+    <defs>
+      <path id="ring" d="M200,200 m-150,0 a150,150 0 1,1 300,0 a150,150 0 1,1 -300,0"/>
+      <radialGradient id="bq" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#ecd2b3"/><stop offset="1" stop-color="#c99f78"/></radialGradient>
+    </defs>
+    <circle cx="200" cy="200" r="196" fill="url(#bq)"/>
+    <g class="spiral" fill="none" stroke="rgba(90,55,30,.16)"><circle cx="200" cy="200" r="182"/><circle cx="200" cy="200" r="120"/><circle cx="200" cy="200" r="96"/><circle cx="200" cy="200" r="70"/><circle cx="200" cy="200" r="44"/></g>
+    <circle cx="200" cy="200" r="128" fill="none" stroke="rgba(90,55,30,.35)" stroke-width="4"/>
+    <g class="ring-text"><text><textPath href="#ring" textLength="930">HOLLOWMERE CLAY STUDIO · 88 WEDGING ROW · ASHEVILLE, NC ·</textPath></text></g>
+    <g class="seal"><rect x="160" y="160" width="80" height="80" rx="8"/><path d="M182 178v44M218 178v44M182 200h36"/></g>
+  </svg>
+  <div class="info">
+    <p><a href="tel:+18285550163">(828) 555-0163</a><br>hello@hollowmere.example</p>
+    <p>Tue to Fri, 10am to 9pm<br>Sat, 9am to 5pm</p>
+    <p><a href="#top">Back to the wheel</a><br>© 2026 Hollowmere Clay Studio</p>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="main.js" defer></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

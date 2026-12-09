@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glasshall Strength Club</title>
+<meta name="description" content="Glasshall is a strength club in East London. Coached strength, small-group classes, an open floor and a sauna. Open 5am to 11pm, every day.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#11130f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anybody-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-1800.webp" media="(min-width: 700px)">
+<link rel="preload" as="image" href="img/hero-portrait.webp" media="(max-width: 699px)">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
+</head>
+<body>
+
+<div class="loader" aria-hidden="true">
+  <div class="loader__num"><span class="loader__count">0</span></div>
+  <div class="loader__panel loader__panel--a"></div>
+  <div class="loader__panel loader__panel--b"></div>
+</div>
+
+<header class="nav">
+  <a class="nav__logo" href="#top" aria-label="Glasshall home">GLASSHALL</a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#training">Training</a>
+    <a href="#floor">The floor</a>
+    <a href="#day">Hours</a>
+    <a href="#join">Memberships</a>
+  </nav>
+  <div class="nav__actions">
+    <a class="nav__call" href="tel:+442079460718">Call</a>
+    <a class="btn btn--lime nav__cta" href="#visit">Free week</a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="#training">Training</a>
+    <a href="#floor">The floor</a>
+    <a href="#day">Hours</a>
+    <a href="#join">Memberships</a>
+    <a href="#visit">Visit</a>
+  </nav>
+</div>
+
+<main id="top">
+
+  <!-- Pinned stage: the hero pane shatters to reveal the statement behind it -->
+  <section class="stage" aria-label="Glasshall Strength Club">
+    <div class="reveal">
+      <picture>
+        <source media="(max-width: 699px)" srcset="img/deadlift-portrait.webp">
+        <img class="reveal__img" src="img/deadlift-1800.webp" width="1800" height="1196" alt="An athlete sets up for a heavy deadlift in a dark gym">
+      </picture>
+      <div class="reveal__copy">
+        <h2 class="reveal__title"><span>Break</span> <span>your</span> <span class="lime">ceiling.</span></h2>
+        <p class="reveal__text">Every plateau is a pane of glass. Coaches who write your programme, a floor with room to lift, and a sauna for after.</p>
+      </div>
+    </div>
+
+    <div class="pane">
+      <picture>
+        <source media="(max-width: 699px)" srcset="img/hero-portrait.webp">
+        <img class="pane__img" src="img/hero-1800.webp" width="1800" height="1196" alt="A lifter holds a front squat at the bottom of the lift" fetchpriority="high">
+      </picture>
+      <div class="pane__scrim"></div>
+      <div class="pane__copy">
+        <p class="pane__line">Strength club. Open 5am to 11pm.</p>
+        <h1 class="pane__word">GLASSHALL</h1>
+      </div>
+    </div>
+
+    <canvas class="shards" aria-hidden="true"></canvas>
+  </section>
+
+  <section class="training" id="training">
+    <div class="wrap">
+      <h2 class="h-big">Five ways<br>to train.</h2>
+      <ul class="tlist">
+        <li class="tlist__row" data-img="img/coaching-900.webp">
+          <span class="tlist__name">Strength coaching</span>
+          <span class="tlist__desc">One coach, your programme, reviewed every four weeks.</span>
+          <img class="tlist__thumb" src="img/coaching-900.webp" alt="" loading="lazy" width="900" height="600">
+        </li>
+        <li class="tlist__row" data-img="img/classes-900.webp">
+          <span class="tlist__name">Small-group classes</span>
+          <span class="tlist__desc">Eight people at most. Barbell, conditioning and mobility.</span>
+          <img class="tlist__thumb" src="img/classes-900.webp" alt="" loading="lazy" width="900" height="600">
+        </li>
+        <li class="tlist__row" data-img="img/floor-900.webp">
+          <span class="tlist__name">Open floor</span>
+          <span class="tlist__desc">Platforms, racks and dumbbells. Bring your own plan.</span>
+          <img class="tlist__thumb" src="img/floor-900.webp" alt="" loading="lazy" width="900" height="600">
+        </li>
+        <li class="tlist__row" data-img="img/boxing-900.webp">
+          <span class="tlist__name">Fight conditioning</span>
+          <span class="tlist__desc">Pads, bags and footwork. No sparring, all sweat.</span>
+          <img class="tlist__thumb" src="img/boxing-900.webp" alt="" loading="lazy" width="900" height="1350">
+        </li>
+        <li class="tlist__row" data-img="img/sauna-900.webp">
+          <span class="tlist__name">Recovery</span>
+          <span class="tlist__desc">Sauna, cold shower and a quiet stretch room.</span>
+          <img class="tlist__thumb" src="img/sauna-900.webp" alt="" loading="lazy" width="900" height="600">
+        </li>
+      </ul>
+    </div>
+    <img class="follow" alt="" aria-hidden="true">
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track"><span>LIFT</span><span>PULL</span><span>PUSH</span><span>CARRY</span><span>BREATHE</span><span>LIFT</span><span>PULL</span><span>PUSH</span><span>CARRY</span><span>BREATHE</span></div>
+  </div>
+
+  <section class="floor" id="floor">
+    <div class="floor__pin">
+      <div class="floor__head wrap">
+        <h2 class="h-big">The floor.</h2>
+        <p class="lead">One long hall, lit low, with room between every rack.</p>
+      </div>
+      <div class="floor__rail">
+        <figure><img src="img/rack-900.webp" alt="Rows of black hex dumbbells on a rack" width="900" height="599"><figcaption>Dumbbell wall</figcaption></figure>
+        <figure><img src="img/cable-900.webp" alt="A man trains on a cable machine" width="900" height="600"><figcaption>Cables and machines</figcaption></figure>
+        <figure><img src="img/floor-900.webp" alt="A lifter steps onto a box holding two kettlebells" width="900" height="600"><figcaption>Functional zone</figcaption></figure>
+        <figure><img src="img/rest-900.webp" alt="A man rests between sets beside a rack" width="900" height="1350"><figcaption>Rest between sets</figcaption></figure>
+        <figure><img src="img/sauna-900.webp" alt="A wooden sauna with warm wall lights" width="900" height="600"><figcaption>Sauna</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="day" id="day">
+    <div class="wrap day__grid">
+      <div class="day__clock" aria-hidden="true"><span class="day__time">05:00</span></div>
+      <ol class="day__list">
+        <li data-time="05:00"><h3>Doors open</h3><p>The floor is yours before work. Coffee at the desk from half past.</p></li>
+        <li data-time="06:15"><h3>First class</h3><p>Barbell basics, eight people, forty-five minutes.</p></li>
+        <li data-time="12:10"><h3>Lunch strength</h3><p>A short, heavy session that fits a lunch hour, showers included.</p></li>
+        <li data-time="17:30"><h3>Coaches on the floor</h3><p>The busiest hour has the most coaches. Ask anything.</p></li>
+        <li data-time="21:00"><h3>Sauna hour</h3><p>Lights go low, music goes quiet, the sauna is hot.</p></li>
+        <li data-time="23:00"><h3>Lights out</h3><p>Every day of the week, holidays included.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="join" id="join">
+    <div class="wrap">
+      <h2 class="h-big">Memberships.</h2>
+      <div class="tiers">
+        <article class="tier">
+          <h3 class="tier__name">Open Floor</h3>
+          <p class="tier__for">For people with a plan.</p>
+          <ul><li>Full floor, 5am to 11pm</li><li>Sauna and showers</li><li>One coach check-in a month</li></ul>
+        </article>
+        <article class="tier tier--main">
+          <h3 class="tier__name">Coached</h3>
+          <p class="tier__for">For people who want a plan.</p>
+          <ul><li>Everything in Open Floor</li><li>A written programme, reviewed monthly</li><li>Unlimited small-group classes</li></ul>
+        </article>
+        <article class="tier">
+          <h3 class="tier__name">All Access</h3>
+          <p class="tier__for">For people all in.</p>
+          <ul><li>Everything in Coached</li><li>Two one-to-one sessions a month</li><li>Fight conditioning and recovery room</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="words" aria-label="What members say">
+    <div class="wrap words__grid">
+      <figure class="quote quote--big">
+        <blockquote>&ldquo;I came for the sauna and stayed for the deadlifts. First time a programme has stuck past February.&rdquo;</blockquote>
+        <figcaption><span class="avatar">PO</span>Priya O., member</figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote>&ldquo;The coaches notice when you are tired and change the session. Small thing, big difference.&rdquo;</blockquote>
+        <figcaption><span class="avatar">DK</span>Daniel K., member</figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote>&ldquo;Five in the morning and the floor is calm, warm and nobody is filming.&rdquo;</blockquote>
+        <figcaption><span class="avatar">AM</span>Amara M., member</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="visit__img"><img src="img/boxing-900.webp" alt="A boxer throws a kick at a pad" loading="lazy" width="900" height="1350"></div>
+    <div class="visit__body">
+      <h2 class="h-big">Your first week<br>is on <span class="lime">us.</span></h2>
+      <p class="lead">Leave your details and we will call to book a time to show you round.</p>
+      <form class="form" novalidate>
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Best time to call
+          <select name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select>
+        </label>
+        <button class="btn btn--lime" type="submit">Book my free week</button>
+        <p class="form__ok" role="status" hidden>Thanks. We will call you to book your first session.</p>
+      </form>
+      <dl class="facts">
+        <div><dt>Where</dt><dd>Kiln Yard, East London</dd></div>
+        <div><dt>Hours</dt><dd>5am to 11pm, every day</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+442079460718">020 7946 0718</a></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__word" aria-hidden="true">GLASSHALL</p>
+  <div class="wrap foot__row">
+    <p>&copy; <span class="yr">2026</span> Glasshall Strength Club</p>
+    <p><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+<div class="bar" aria-label="Quick actions">
+  <a href="tel:+442079460718">Call</a>
+  <a class="bar__main" href="#visit">Free week</a>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="main.js"></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sloe and Silk, salon and spa in Portland, Maine</title>
+<meta name="description" content="Sloe and Silk is a salon and spa in Portland, Maine. Take one afternoon off and follow it hour by hour, from the first cup of tea to the walk home.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f8f0ea">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bodoni-moda-latin-standard-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/mirror-900.webp">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
+</head>
+<body data-mood="quiet">
+
+<header class="nav">
+  <a class="logo" href="#top">Sloe <i>&amp;</i> Silk</a>
+  <p class="clock" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path class="clock__h" d="M12 12V7"/><path class="clock__m" d="M12 12V4"/></svg><span class="clock__t">2:00</span></p>
+  <a class="nav__book" href="#book">Book</a>
+  <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Sections">
+    <a href="#arrive">Arriving</a>
+    <a href="#hours">Hour by hour</a>
+    <a href="#mirror">The mirror</a>
+    <a href="#shade">Pick a shade</a>
+    <a href="#services">Services</a>
+    <a href="#room">The quiet room</a>
+    <a href="#gift">Gift cards</a>
+    <a href="#book">Book</a>
+  </nav>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero__box">
+      <figure class="hero__img"><img src="img/mirror-900.webp" srcset="img/mirror-900.webp 900w, img/mirror-1800.webp 1800w" sizes="(max-width: 899px) 100vw, 46vw" width="900" height="1350" alt="A woman with her eyes closed while her hair is dried" fetchpriority="high"></figure>
+      <div class="hero__copy">
+        <p class="kicker">Portland, Maine. A Thursday.</p>
+        <h1>Two o&rsquo;clock, and the rest of the day <em>is yours.</em></h1>
+        <p class="hero__sub">This page is one afternoon with us. Tell us what kind you need and it goes that way.</p>
+        <div class="moods" role="group" aria-label="What kind of afternoon?">
+          <button type="button" data-mood="quiet" aria-pressed="true">A quiet one</button>
+          <button type="button" data-mood="chatty" aria-pressed="false">A chatty one</button>
+          <button type="button" data-mood="fresh" aria-pressed="false">A fresh start</button>
+        </div>
+        <a class="btn" href="#arrive">Come in</a>
+      </div>
+      <span class="curtain curtain--l" aria-hidden="true"></span>
+      <span class="curtain curtain--r" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <section class="say">
+    <p class="say__text">You have moved this appointment three times. Today you did not. Your phone goes in your bag, your coat goes on a hook, and somebody asks how you take your tea.</p>
+  </section>
+
+  <section class="drink" id="arrive" data-time="0">
+    <div class="wrap drink__grid">
+      <div>
+        <p class="kicker">2:00, the front desk</p>
+        <h2 class="h2">First, <em>something to hold.</em></h2>
+        <div class="drinks" role="group" aria-label="Choose a drink">
+          <button type="button" data-drink="mint">Mint tea</button>
+          <button type="button" data-drink="black">Black tea</button>
+          <button type="button" data-drink="coffee">Coffee</button>
+          <button type="button" data-drink="lemon">Iced lemon water</button>
+        </div>
+        <p class="drink__line" role="status">Pick one. The kettle is already on.</p>
+      </div>
+      <div class="cup" aria-hidden="true">
+        <svg viewBox="0 0 320 300">
+          <g class="cup__steam"><path d="M122 92c-22-26 18-34 0-64"/><path d="M164 86c-22-26 18-34 0-66"/><path d="M206 92c-22-26 18-34 0-64"/></g>
+          <defs><clipPath id="bowl"><path d="M62 108h200c0 82-38 130-100 130S62 190 62 108z"/></clipPath></defs>
+          <g clip-path="url(#bowl)"><rect class="cup__liq" x="56" y="108" width="212" height="140"/></g>
+          <path class="cup__line" d="M62 108h200c0 82-38 130-100 130S62 190 62 108z"/>
+          <path class="cup__line" d="M258 130c40-6 46 52-14 56"/>
+          <path class="cup__line" d="M30 262h264"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="hours" id="hours">
+    <div class="wrap">
+      <header class="head">
+        <p class="kicker">Hour by hour</p>
+        <h2 class="h2">The afternoon, <em>one card at a time.</em></h2>
+      </header>
+      <ol class="stack">
+        <li class="card" style="--i:0" data-time="5"><div class="card__s"><article class="card__t">
+          <figure><img src="img/arrive-900.webp" width="900" height="500" alt="The salon floor with a wooden desk and styling chairs" loading="lazy"></figure>
+          <div><p class="card__time">2:05</p><h3>Your coat, your chair</h3><p>A few minutes to sit before anything starts. We talk through what you booked and what you actually want.</p><p class="card__mood" data-line="0"></p></div>
+        </article></div></li>
+        <li class="card" style="--i:1" data-time="15"><div class="card__s"><article class="card__t">
+          <figure><img src="img/facial-900.webp" width="900" height="1350" alt="A woman wrapped in a towel with a clay mask on" loading="lazy"></figure>
+          <div><p class="card__time">2:15</p><h3>The facial</h3><p>Cleanse, a warm towel, a mask that sits while your shoulders come down from around your ears.</p><p class="card__mood" data-line="1"></p></div>
+        </article></div></li>
+        <li class="card" style="--i:2" data-time="55"><div class="card__s"><article class="card__t">
+          <figure><img src="img/brows-900.webp" width="900" height="1350" alt="A brow artist shaping a client's eyebrow" loading="lazy"></figure>
+          <div><p class="card__time">2:55</p><h3>Brows</h3><p>Mapped first, then shaped a little at a time, with a mirror in your hand so you can say stop.</p><p class="card__mood" data-line="2"></p></div>
+        </article></div></li>
+        <li class="card" style="--i:3" data-time="70"><div class="card__s"><article class="card__t">
+          <figure><img src="img/nails-900.webp" width="900" height="1350" alt="A hand with a soft neutral manicure resting on knitwear" loading="lazy"></figure>
+          <div><p class="card__time">3:10</p><h3>Hands</h3><p>Soak, shape, a slow hand massage, and the colour you pick further down this page.</p><p class="card__mood" data-line="3"></p></div>
+        </article></div></li>
+        <li class="card" style="--i:4" data-time="95"><div class="card__s"><article class="card__t">
+          <figure><img src="img/cut-900.webp" width="900" height="600" alt="A stylist drying and brushing long dark hair" loading="lazy"></figure>
+          <div><p class="card__time">3:35</p><h3>The cut</h3><p>Dry look first, so we see how your hair behaves when nobody is fussing with it.</p><p class="card__mood" data-line="4"></p></div>
+        </article></div></li>
+        <li class="card" style="--i:5" data-time="125"><div class="card__s"><article class="card__t">
+          <figure><img src="img/blow-900.webp" width="900" height="1200" alt="A round brush and dryer finishing a blow-dry" loading="lazy"></figure>
+          <div><p class="card__time">4:05</p><h3>The blow-dry</h3><p>Round brush, warm air, and the part where you start catching yourself in the glass.</p><p class="card__mood" data-line="5"></p></div>
+        </article></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="mirror" id="mirror" data-time="135">
+    <div class="wrap mirror__grid">
+      <div>
+        <p class="kicker">4:15, still steamy</p>
+        <h2 class="h2">Wipe the mirror.</h2>
+        <p>Swipe across the glass, side to side, and have a look.</p>
+        <button type="button" class="link wipe">Wipe it for me</button>
+        <button type="button" class="link refog">Fog it up again</button>
+        <p class="mirror__msg" role="status"></p>
+      </div>
+      <div class="glass">
+        <img src="img/mirror-900.webp" width="900" height="1350" alt="The finished look in the mirror" loading="lazy">
+        <canvas aria-hidden="true"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <section class="shade" id="shade" data-time="137">
+    <div class="wrap">
+      <header class="head">
+        <p class="kicker">Back at the hands</p>
+        <h2 class="h2">Pick a shade <em>you will not regret by Sunday.</em></h2>
+      </header>
+      <div class="shade__grid">
+        <svg class="hand" viewBox="0 0 520 300" role="img" aria-label="Five nail tips showing the chosen polish">
+          <g transform="translate(46 70) rotate(-16 40 120)"><path class="finger" d="M6 70a34 34 0 0 1 68 0v190H6z"/><path class="nail" d="M16 70a24 30 0 0 1 48 0v44q-24 12-48 0z"/><path class="shine" d="M26 62v38"/></g>
+          <g transform="translate(130 28)"><path class="finger" d="M6 70a34 34 0 0 1 68 0v220H6z"/><path class="nail" d="M16 70a24 30 0 0 1 48 0v48q-24 12-48 0z"/><path class="shine" d="M26 62v42"/></g>
+          <g transform="translate(220 8)"><path class="finger" d="M6 70a34 34 0 0 1 68 0v240H6z"/><path class="nail" d="M16 70a24 30 0 0 1 48 0v50q-24 12-48 0z"/><path class="shine" d="M26 62v44"/></g>
+          <g transform="translate(310 28)"><path class="finger" d="M6 70a34 34 0 0 1 68 0v220H6z"/><path class="nail" d="M16 70a24 30 0 0 1 48 0v48q-24 12-48 0z"/><path class="shine" d="M26 62v42"/></g>
+          <g transform="translate(398 86) rotate(15 40 100)"><path class="finger" d="M10 66a30 30 0 0 1 60 0v180H10z"/><path class="nail" d="M19 66a21 27 0 0 1 42 0v36q-21 11-42 0z"/><path class="shine" d="M28 58v32"/></g>
+        </svg>
+        <div>
+          <div class="bottles" role="group" aria-label="Polish shades">
+            <button type="button" data-shade="Sloe" style="--c:#3d1d4a" aria-pressed="true"><i></i>Sloe</button>
+            <button type="button" data-shade="Bare silk" style="--c:#e7bfae" aria-pressed="false"><i></i>Bare silk</button>
+            <button type="button" data-shade="Beach rose" style="--c:#c4496a" aria-pressed="false"><i></i>Beach rose</button>
+            <button type="button" data-shade="Harbor fog" style="--c:#8f99a8" aria-pressed="false"><i></i>Harbor fog</button>
+            <button type="button" data-shade="Kettle red" style="--c:#8e1f24" aria-pressed="false"><i></i>Kettle red</button>
+            <button type="button" data-shade="Late August" style="--c:#c98a2e" aria-pressed="false"><i></i>Late August</button>
+          </div>
+          <p class="shade__line" role="status">Sloe. The house colour, and a very good Thursday.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" data-time="139">
+    <div class="wrap services__grid">
+      <header class="head">
+        <p class="kicker">While the polish dries</p>
+        <h2 class="h2">Build <em>your own.</em></h2>
+        <p>Tap anything you would like. It goes on your slip at the bottom and into the booking form.</p>
+        <p class="services__count" role="status">Nothing added yet.</p>
+      </header>
+      <div class="lists">
+        <div><h3>Hair</h3><ul>
+          <li><button type="button" aria-pressed="false" data-svc="Cut and blow-dry">Cut and blow-dry<small>About an hour</small></button></li>
+          <li><button type="button" aria-pressed="false" data-svc="Blow-dry only">Blow-dry only<small>About 40 minutes</small></button></li>
+          <li><button type="button" aria-pressed="false" data-svc="Gloss">Gloss<small>About 45 minutes</small></button></li>
+        </ul></div>
+        <div><h3>Skin</h3><ul>
+          <li><button type="button" aria-pressed="false" data-svc="Quiet facial">Quiet facial<small>About an hour</small></button></li>
+          <li><button type="button" aria-pressed="false" data-svc="Express facial">Express facial<small>About 30 minutes</small></button></li>
+        </ul></div>
+        <div><h3>Hands and feet</h3><ul>
+          <li><button type="button" aria-pressed="false" data-svc="Manicure">Manicure<small>About 45 minutes</small></button></li>
+          <li><button type="button" aria-pressed="false" data-svc="Pedicure">Pedicure<small>About an hour</small></button></li>
+        </ul></div>
+        <div><h3>Brows and lashes</h3><ul>
+          <li><button type="button" aria-pressed="false" data-svc="Brow shape">Brow shape<small>About 20 minutes</small></button></li>
+          <li><button type="button" aria-pressed="false" data-svc="Lash lift">Lash lift<small>About an hour</small></button></li>
+        </ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="drift" aria-label="Around the salon">
+    <div class="drift__col drift__col--a">
+      <img src="img/towels-900.webp" width="900" height="600" alt="Rolled towels on a dark shelf" loading="lazy">
+      <img src="img/nails-900.webp" width="900" height="1350" alt="A fresh manicure" loading="lazy">
+      <img src="img/cut-900.webp" width="900" height="600" alt="A stylist at work" loading="lazy">
+      <img src="img/brows-900.webp" width="900" height="1350" alt="Brows being shaped" loading="lazy">
+    </div>
+    <p class="drift__word"><em>Nobody</em> is hurrying you.</p>
+    <div class="drift__col drift__col--b">
+      <img src="img/blow-900.webp" width="900" height="1200" alt="A blow-dry in progress" loading="lazy">
+      <img src="img/arrive-900.webp" width="900" height="500" alt="The salon floor" loading="lazy">
+      <img src="img/facial-900.webp" width="900" height="1350" alt="A facial in progress" loading="lazy">
+      <img src="img/towels-900.webp" width="900" height="600" alt="" loading="lazy">
+    </div>
+  </section>
+
+  <section class="room" id="room" data-time="141">
+    <div class="room__view">
+      <img src="img/room-900.webp" srcset="img/room-900.webp 900w, img/room-1800.webp 1800w" sizes="(max-width: 899px) 100vw, 50vw" width="900" height="1350" alt="The treatment room with a candle, bottles and a rolled towel" loading="lazy">
+    </div>
+    <div class="room__notes">
+      <article data-x="22" data-y="64"><p class="kicker">The quiet room</p><h3>The candle</h3><p>Lit before you arrive. No strong scent if you would rather not, just say.</p></article>
+      <article data-x="68" data-y="63"><p class="kicker">The quiet room</p><h3>The shelf</h3><p>We tell you what is going on your skin and why. Bring the list of what you already use.</p></article>
+      <article data-x="58" data-y="82"><p class="kicker">The quiet room</p><h3>The towel</h3><p>Warm. There is a blanket too, because lying still gets cold.</p></article>
+    </div>
+  </section>
+
+  <section class="rules">
+    <div class="wrap rules__grid">
+      <header class="head"><p class="kicker">House manners</p><h2 class="h2">Ours, <em>mostly.</em></h2></header>
+      <div>
+        <details><summary>Can I fall asleep?</summary><p>Please do. We will wake you gently and nobody will mention the snoring.</p></details>
+        <details><summary>What if I am running late?</summary><p>Call us. We will fit what we can into the time left and move the rest, without a lecture.</p></details>
+        <details><summary>Do I have to talk?</summary><p>No. Choose a quiet one when you book and we will keep it to what we need to ask.</p></details>
+        <details><summary>I do not know what I want</summary><p>That is a perfectly good booking. Start with ten minutes of talking and decide in the chair.</p></details>
+        <details><summary>Allergies and sensitivities</summary><p>Tell us before we start. Some colour and lash services need a patch test a couple of days ahead.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="words" aria-label="What guests say">
+    <div class="wrap quotes">
+      <figure><blockquote>&ldquo;I asked for quiet and I got it. I heard the towels being folded.&rdquo;</blockquote><figcaption>Dana L.</figcaption></figure>
+      <figure><blockquote>&ldquo;She held up the mirror twice before touching my brows. Twice.&rdquo;</blockquote><figcaption>Priya N.</figcaption></figure>
+      <figure><blockquote>&ldquo;I came for a trim and left having planned my whole spring.&rdquo;</blockquote><figcaption>Marcy T.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="gift" id="gift" data-time="145">
+    <div class="wrap gift__grid">
+      <div>
+        <p class="kicker">4:25, thinking of someone</p>
+        <h2 class="h2">Give an afternoon <em>to somebody.</em></h2>
+        <label class="gift__in">Who is it for?<input type="text" maxlength="22" placeholder="Their first name" autocomplete="off"></label>
+        <p>Gift cards are at the desk, or ask when you call.</p>
+      </div>
+      <div class="gcard"><div class="gcard__in">
+        <p class="gcard__brand">Sloe <i>&amp;</i> Silk</p>
+        <p class="gcard__for">One afternoon off, for</p>
+        <p class="gcard__name">somebody tired</p>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="booking" id="book" data-time="150">
+    <div class="wrap booking__grid">
+      <div>
+        <p class="kicker">4:30, at the desk</p>
+        <h2 class="h2">Same time <em>next month?</em></h2>
+        <p>Your choices are filled in. Send it and we will reply with times.</p>
+      </div>
+      <form class="form" novalidate>
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone or email<input name="contact" autocomplete="email" required></label>
+        <label class="form__wide">What you would like<textarea name="wants" rows="3"></textarea></label>
+        <button class="btn form__wide" type="submit">Send</button>
+        <p class="form__ok form__wide" role="status" hidden>Thank you. We will be in touch with times.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__lead">Your slip, <em>on the way out.</em></p>
+  <div class="slot" aria-hidden="true"></div>
+  <div class="paper">
+    <div class="receipt">
+      <p class="receipt__brand">SLOE &amp; SILK</p>
+      <p class="receipt__sm">14 Lantern Row, Portland, Maine<br><a href="tel:+12075550148">(207) 555-0148</a></p>
+      <dl>
+        <div><dt>Afternoon</dt><dd class="r-mood">a quiet one</dd></div>
+        <div><dt>In your cup</dt><dd class="r-drink">still deciding</dd></div>
+        <div><dt>On your nails</dt><dd class="r-shade">Sloe</dd></div>
+      </dl>
+      <ul class="r-svc"><li>Nothing added yet</li></ul>
+      <p class="receipt__sm">Tuesday to Friday, 9 to 7<br>Saturday, 9 to 5</p>
+      <p class="receipt__links"><a href="#hours">Hour by hour</a><a href="#services">Services</a><a href="#top">Start again</a></p>
+      <p class="receipt__bye">Walk home slowly.</p>
+      <p class="receipt__sm">&copy; <span class="yr">2026</span> Sloe and Silk</p>
+    </div>
+  </div>
+</footer>
+
+<div class="bar" aria-label="Quick actions">
+  <a href="tel:+12075550148">Call</a>
+  <a class="bar__main" href="#book">Book an afternoon</a>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="main.js"></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

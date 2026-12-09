@@ -1,0 +1,10 @@
+---
+import ConceptsPage from '../../../components/pages/ConceptsPage.astro';
+import { otherLocales } from '../../../i18n/config';
+
+export function getStaticPaths() {
+  return otherLocales.map((lang) => ({ params: { lang } }));
+}
+const { lang } = Astro.params;
+---
+<ConceptsPage lang={lang as any} />

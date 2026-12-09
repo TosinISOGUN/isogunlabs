@@ -25,7 +25,7 @@ const LOCALES = ['fr', 'es', 'de', 'pt', 'sw'];
 const KICKER = {
   blog: 'From the blog', services: 'Services', work: 'Our work', about: 'About us', contact: 'Contact',
   pricing: 'Packages', 'how-we-work': 'How we work', 'care-plans': 'Care plans', checklist: 'Free checklist',
-  terms: 'Terms', privacy: 'Privacy', support: 'Support', documentation: 'Documentation', 'get-started': 'Get started',
+  terms: 'Terms', privacy: 'Privacy', support: 'Support', documentation: 'Documentation', 'get-started': 'Get started', concepts: 'Concept designs',
 };
 const DARK = new Set(['blog', 'work', 'checklist']);
 
@@ -42,6 +42,7 @@ const pages = [];
     if (!e.isDirectory()) continue;
     if (rel === '' && (LOCALES.includes(e.name) || ['_astro', 'assets', 'page'].includes(e.name))) continue;
     if (e.name === 'page') continue;
+    if (rel === 'concepts') continue; // the copied concept pages are noindex and need no share card
     const r = rel ? rel + '/' + e.name : e.name;
     const f = path.join(dir, e.name, 'index.html');
     if (fs.existsSync(f)) pages.push({ rel: r, file: f });

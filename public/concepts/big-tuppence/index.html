@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Big Tuppence, smash burgers, Austin</title>
+<meta name="description" content="Smash the patty, stack it your way, squeeze the sauce and take the first bite.">
+<meta name="theme-color" content="#cd2a17">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/dela-gothic-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-semi-condensed-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm'); else if (!location.hash) document.documentElement.classList.add('bunned');</script>
+</head>
+<body>
+
+<div class="clap" aria-hidden="true">
+  <div class="clap-top"><svg viewBox="0 0 400 200" preserveAspectRatio="none"><path d="M0 0H400V190Q200 215 0 190Z"/><g class="seeds"></g></svg></div>
+  <div class="clap-bot"><svg viewBox="0 0 400 200" preserveAspectRatio="none"><path d="M0 200H400V10Q200 -12 0 10Z"/></svg></div>
+</div>
+
+<header class="top">
+  <a class="mark" href="#top">Big<br>Tuppence</a>
+  <nav aria-label="Sections"><a href="#smash">Smash</a><a href="#build">Build</a><a href="#menu">Menu</a><a href="#visit">Visit</a></nav>
+  <a class="bag" href="#order">Ticket <b id="topTotal">$0.00</b></a>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h1">
+  <h1 id="h1"><span>Smashed</span><span>Stacked</span><span>Gone</span></h1>
+  <button type="button" class="hero-stack" id="heroStack" aria-label="Drop the burger again"></button>
+  <div class="hero-foot">
+    <p>Two coppers of beef, crisp at the edges, on a buttered potato bun. Scroll and cook one yourself.</p>
+    <a class="btn" href="#smash">Get on the griddle</a>
+  </div>
+  <p class="sticker" aria-hidden="true">Open late<br>Austin TX</p>
+</section>
+
+<div class="band" aria-hidden="true"><div class="band-run" id="bandRun"></div></div>
+
+<section class="smash" id="smash" aria-labelledby="h-sm">
+  <div class="sm-copy">
+    <p class="step">Step one</p>
+    <h2 id="h-sm">Lean on it</h2>
+    <p id="smashHelp">Press and hold the ball of beef. Do not be polite about it.</p>
+    <div class="sm-acts">
+      <button type="button" class="btn dark" id="flip" disabled>Flip it</button>
+      <button type="button" class="btn dark" id="cheeseIt" disabled>Cheese it</button>
+      <button type="button" class="btn" id="toBun" disabled>Onto the bun</button>
+    </div>
+    <p class="patty-count" id="pattyCount" aria-live="polite">No patties yet.</p>
+  </div>
+  <div class="griddle">
+    <canvas id="grill" width="720" height="720" aria-label="A griddle with a ball of beef on it" role="img"></canvas>
+    <div class="slice" id="slice" aria-hidden="true"></div>
+    <button type="button" class="press" id="press">Hold to smash</button>
+  </div>
+</section>
+
+<section class="crust" aria-label="About the griddle">
+  <img src="img/griddle.webp" alt="Thin patties sizzling on a steel griddle in a cloud of steam" loading="lazy" width="1400" height="933">
+  <p>The brown lacy edge is the whole point.</p>
+</section>
+
+<section class="build" id="build" aria-labelledby="h-bd">
+  <div class="bd-head">
+    <p class="step">Step two</p>
+    <h2 id="h-bd">Stack it your way</h2>
+  </div>
+  <div class="pantry" id="pantry"></div>
+  <div class="bd-stage">
+    <div class="stack-box" id="buildStack"></div>
+    <div class="plate" aria-hidden="true"></div>
+  </div>
+  <div class="bd-side">
+    <p class="bname" id="bname" aria-live="polite">The Plain Truth</p>
+    <p class="height"><span>Height</span><b id="tall">2.1 in</b></p>
+    <p id="jaw">Easy bite.</p>
+    <p class="bprice" id="bprice">$7.50</p>
+    <button type="button" class="link" id="undo">Take the last one off</button>
+  </div>
+</section>
+
+<section class="sauce" aria-labelledby="h-sc">
+  <div>
+    <p class="step">Step three</p>
+    <h2 id="h-sc">Draw on the bun</h2>
+    <p>Pick a bottle and squeeze with your finger. Faces are encouraged.</p>
+    <div class="bottles" id="bottles"></div>
+    <button type="button" class="link" id="wipe">Wipe it off</button>
+  </div>
+  <canvas id="bun" width="600" height="600" role="img" aria-label="The inside of the top bun, ready for sauce"></canvas>
+</section>
+
+<section class="eat" id="eat" aria-labelledby="h-eat">
+  <p class="step">Step four</p>
+  <h2 id="h-eat">Unwrap. Bite.</h2>
+  <div class="eat-stage" id="eatStage">
+    <div class="stack-box" id="eatStack"></div>
+    <div class="paper left" aria-hidden="true"></div>
+    <div class="paper right" aria-hidden="true"></div>
+  </div>
+  <p class="eat-note" id="eatNote" aria-live="polite">Tap the paper to open it.</p>
+  <button type="button" class="btn dark" id="eatBtn">Unwrap it</button>
+</section>
+
+<section class="fries" aria-labelledby="h-fr">
+  <div class="fry-box" id="fryBox" aria-hidden="true"><div class="sticks" id="sticks"></div><div class="carton"><span>Tuppence<br>fries</span></div></div>
+  <div class="fr-copy">
+    <h2 id="h-fr">Salt like you mean it</h2>
+    <p>Cut in the morning, fried twice, tossed in the box. Give it a shake.</p>
+    <button type="button" class="btn" id="shakeFries">Shake the salt</button>
+    <p id="saltNote" aria-live="polite">Unsalted. Tragic.</p>
+    <button type="button" class="link" data-add="Fries,4.00">Add fries, $4.00</button>
+  </div>
+</section>
+
+<section class="shake" aria-labelledby="h-sh">
+  <div class="sh-copy">
+    <h2 id="h-sh">Pour to the line</h2>
+    <p>Hold the lever. Stop when the shake kisses the dotted line.</p>
+    <div class="flavors" id="flavors"></div>
+    <button type="button" class="btn dark" id="lever">Hold to pour</button>
+    <p id="pourNote" aria-live="polite">Empty glass.</p>
+  </div>
+  <div class="glass-wrap" aria-hidden="true">
+    <div class="spout"></div><div class="stream" id="stream"></div>
+    <div class="glass"><div class="milk" id="milk"></div><div class="line"></div></div>
+    <div class="cream" id="cream"></div>
+  </div>
+</section>
+
+<section class="menu" id="menu" aria-labelledby="h-mn">
+  <h2 id="h-mn">The board</h2>
+  <p>Tap a line to put it on your ticket.</p>
+  <ul class="board" id="board">
+    <li><button type="button" data-add="The Tuppence,7.50"><span>The Tuppence</span><em>two patties, cheese, pickle, house sauce</em><b>7.50</b></button></li>
+    <li><button type="button" data-add="The Big One,10.50"><span>The Big One</span><em>three patties, onions, double cheese</em><b>10.50</b></button></li>
+    <li><button type="button" data-add="Hot Penny,9.00"><span>Hot Penny</span><em>jalapeño, pepper jack, hot sauce</em><b>9.00</b></button></li>
+    <li><button type="button" data-add="Green Coin,8.50"><span>Green Coin</span><em>mushroom patty, lettuce, tomato</em><b>8.50</b></button></li>
+    <li><button type="button" data-add="Fries,4.00"><span>Fries</span><em>twice fried, shaken</em><b>4.00</b></button></li>
+    <li><button type="button" data-add="Shake,5.50"><span>Shake</span><em>poured to the line</em><b>5.50</b></button></li>
+  </ul>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="h-vs">
+  <figure><img src="img/room.webp" alt="A diner counter with red stools under warm lamps" loading="lazy" width="1400" height="933"></figure>
+  <div class="vs-card">
+    <h2 id="h-vs">Pull up a stool</h2>
+    <p>418 Pecan Hollow Road, Austin, TX</p>
+    <dl>
+      <div><dt>Tue to Thu</dt><dd>11am to 11pm</dd></div>
+      <div><dt>Fri and Sat</dt><dd>11am to 2am</dd></div>
+      <div><dt>Sunday</dt><dd>Noon to 9pm</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="napkins" aria-label="What people say">
+  <figure><blockquote>I came for one patty and got talked into three. No notes.</blockquote><figcaption>Marcus D.</figcaption></figure>
+  <figure><blockquote>The edges. I think about the edges at work.</blockquote><figcaption>Priya S.</figcaption></figure>
+  <figure><blockquote>My kid drew a face in sauce and they served it with a straight face.</blockquote><figcaption>Luis G.</figcaption></figure>
+</section>
+
+<section class="order" id="order" aria-labelledby="h-or">
+  <div>
+    <h2 id="h-or">Fire the ticket</h2>
+    <p>Your build and anything you tapped are on it.</p>
+    <label>Name for the shout<input type="text" id="who" maxlength="20" autocomplete="off"></label>
+    <button type="button" class="btn" id="fire">Order up</button>
+    <p id="fired" role="status"></p>
+  </div>
+  <div class="spike-area">
+    <div class="ticket" id="ticket">
+      <p class="t-head">Big Tuppence</p>
+      <ul id="lines"></ul>
+      <p class="t-total"><span>Total at the counter</span><b id="total">$0.00</b></p>
+    </div>
+    <div class="spike" aria-hidden="true"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="liner">
+  <div class="mat">
+    <p class="mat-name">Big Tuppence</p>
+    <p class="mat-sub">Burgers vs fries while you wait. You are burgers.</p>
+    <div class="xo" id="xo" role="group" aria-label="Noughts and crosses, burgers against fries"></div>
+    <p class="xo-note" id="xoNote" aria-live="polite">Your move.</p>
+    <div class="mat-info">
+      <p>418 Pecan Hollow Road<br>Austin, TX</p>
+      <p>(512) 555-0164<br>hello@bigtuppence.example</p>
+      <p><a href="#smash">Smash again</a><br><a href="#menu">The board</a></p>
+      <p>© 2026<br>Big Tuppence</p>
+    </div>
+    <i class="ring" aria-hidden="true"></i>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="main.js" defer></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

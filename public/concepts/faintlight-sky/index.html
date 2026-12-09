@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Faintlight Sky Tours | Night sky tours in Torrey, Utah</title>
+<meta name="description" content="Guided night sky tours out past the last porch light near Torrey, Utah. Telescopes, warm cocoa, red lights only.">
+<meta name="theme-color" content="#0f1426">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/castoro-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/castoro-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/rethink-sans-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.webp" as="image" media="(min-width: 761px)">
+<link rel="preload" href="img/hero-720.webp" as="image" media="(max-width: 760px)">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm'); else if (!location.hash) document.documentElement.classList.add('opening');</script>
+</head>
+<body>
+
+<header class="top">
+  <a class="mark" href="#top" aria-label="Faintlight Sky Tours, home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5c.7 6.2 3.3 8.8 10.5 10.5-7.2 1.7-9.8 4.3-10.5 10.5-.7-6.2-3.3-8.8-10.5-10.5C8.7 10.3 11.3 7.7 12 1.5Z"/></svg>Faintlight</a>
+  <nav aria-label="Sections"><a href="#sky">The sky</a><a href="#nights">Nights</a><a href="#how">How it goes</a><a href="#book">Book</a></nav>
+  <a class="btn small" href="#book">Book a night</a>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-copy">
+    <p class="kicker">Night sky tours · Torrey, Utah</p>
+    <h1 id="h1">The dark is <em>the whole point.</em></h1>
+    <p class="lede">Guided nights out past the last porch light in Wayne County. Telescopes, warm cocoa, red lights only, and someone beside you who knows where to point.</p>
+    <p class="cta"><a class="btn" href="#book">Book a night</a><a class="btn ghost" href="#sky">Watch the sky change</a></p>
+    <ul class="facts" aria-label="Every tour">
+      <li><b>Meet at dusk</b>at our yard east of town</li>
+      <li><b>Lights off</b>ten minutes' drive out</li>
+      <li><b>Scopes and layers</b>we bring both</li>
+    </ul>
+  </div>
+  <figure class="hero-pic">
+    <picture><source media="(max-width: 760px)" srcset="img/hero-720.webp"><img src="img/hero.webp" alt="Red sandstone lit by a red lamp under a sky full of stars" width="1200" height="1600" fetchpriority="high"></picture>
+    <div class="blinds" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <figcaption>Red light on the rocks, so nobody loses their night eyes.</figcaption>
+  </figure>
+</section>
+
+<section class="sky" id="sky" aria-labelledby="sky-h">
+  <div class="stage">
+    <canvas id="stars" role="img" aria-label="Stars gathering into four constellations in turn: the Big Dipper, Scorpius, Cygnus and Orion"></canvas>
+    <div class="sky-copy">
+      <p class="kicker">What's up there</p>
+      <h2 id="sky-h">Same sky, <em>four seasons.</em></h2>
+      <ol id="seasons">
+        <li data-season="Spring"><span class="when">Spring · Mar to May · look north</span><b>The Big Dipper, standing high.</b><span class="what">Follow the arc of the handle to the next bright star. That is the first trick we teach.</span></li>
+        <li data-season="Summer"><span class="when">Summer · Jun to Aug · look south</span><b>Scorpius, low over the rocks.</b><span class="what">Red Antares at its heart, and the brightest stretch of the Milky Way rising behind its tail.</span></li>
+        <li data-season="Autumn"><span class="when">Autumn · Sep to Nov · look up</span><b>Cygnus, flying down the Milky Way.</b><span class="what">Albireo, the swan's beak, splits into a gold star and a blue one in the telescope.</span></li>
+        <li data-season="Winter"><span class="when">Winter · Dec to Feb · look south</span><b>Orion, over the ridge by nine.</b><span class="what">Cold, steady air and a soft glow under the belt: a nebula you can see from a folding chair.</span></li>
+      </ol>
+      <div class="sky-ctrl">
+        <div class="pills" role="group" aria-label="Jump to a season">
+          <button type="button" data-i="0">Spr</button><button type="button" data-i="1">Sum</button><button type="button" data-i="2">Aut</button><button type="button" data-i="3">Win</button>
+        </div>
+        <button type="button" class="btn red" id="pick">Book this season</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="nights" id="nights" aria-labelledby="n-h">
+  <div class="n-head">
+    <p class="kicker">Three ways to spend a night</p>
+    <h2 id="n-h">Pick how late <em>you want to stay.</em></h2>
+  </div>
+  <div class="n-body">
+    <figure class="n-pic"><img src="img/scope.webp" srcset="img/scope-900.webp 900w, img/scope.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="A person bent over a telescope on a tripod, outlined against a starry sky" width="1600" height="1067" loading="lazy"></figure>
+    <ol class="tours">
+      <li><span class="len">90 min</span><div><h3>First Dark</h3><p>Watch the first stars come out, learn three constellations by eye, and be home by bedtime. Made with kids in mind.</p></div></li>
+      <li><span class="len">3 hrs</span><div><h3>Deep Sky</h3><p>Two telescopes, star clusters, a galaxy or two, and a planet whenever one is up. Questions encouraged, however small.</p></div></li>
+      <li><span class="len">3 hrs</span><div><h3>Milky Way Shoot</h3><p>Bring a camera and a tripod. We set the exposure together, frame the rocks, and you leave with one long shot that is yours.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="how" id="how" aria-labelledby="h-h">
+  <img class="how-bg" src="img/fire.webp" srcset="img/fire-900.webp 900w, img/fire.webp 1600w" sizes="100vw" alt="" width="1600" height="900" loading="lazy">
+  <div class="how-in">
+    <p class="kicker">How a night goes</p>
+    <h2 id="h-h">Counted from <em>sunset.</em></h2>
+    <ol class="clock">
+      <li><time>+0:30</time><p>Meet at the yard. Borrow a coat, a blanket, a red headlamp.</p></li>
+      <li><time>+0:50</time><p>Ten minutes out on a dirt road. Engines off, lights off.</p></li>
+      <li><time>+1:10</time><p>Your eyes catch up. The first patterns, no gear needed.</p></li>
+      <li><time>+1:40</time><p>Telescopes. Take your time at each one.</p></li>
+      <li><time>+2:40</time><p>Cocoa, last questions, then a slow drive back.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="red" aria-labelledby="r-h">
+  <figure class="r-pic"><img src="img/red.webp" srcset="img/red-900.webp 900w, img/red.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="A person in a hat standing on a foggy path, a red headlamp glowing" width="1400" height="824" loading="lazy"></figure>
+  <div class="r-copy">
+    <p class="kicker">One house rule</p>
+    <h2 id="r-h">Red lights <em>only.</em></h2>
+    <p>White light undoes your night vision in a second, and it takes a long while to come back. Everyone gets a red headlamp at the yard. Phones go on night mode, or in a pocket.</p>
+    <ul class="bring" aria-label="What to bring">
+      <li>Warm layers, even in July</li>
+      <li>Closed shoes</li>
+      <li>Water</li>
+      <li>A camera, if you like</li>
+    </ul>
+  </div>
+</section>
+
+<section class="words" aria-labelledby="w-h">
+  <h2 id="w-h" class="kicker">Said on the drive back</h2>
+  <ul>
+    <li><blockquote>My son found the Big Dipper himself on the way to the car and would not stop pointing at it.</blockquote><p class="who"><span class="av" aria-hidden="true">MR</span>Maya R.</p></li>
+    <li><blockquote>I did not know you could see that many stars. We sat in silence for a good ten minutes.</blockquote><p class="who"><span class="av" aria-hidden="true">TB</span>Theo B.</p></li>
+    <li><blockquote>The cocoa was hot, the guide was patient, and my photo of the rocks is now my lock screen.</blockquote><p class="who"><span class="av" aria-hidden="true">LA</span>Lena A.</p></li>
+  </ul>
+</section>
+
+<section class="book" id="book" aria-labelledby="b-h">
+  <div class="b-head">
+    <p class="kicker">Book a night</p>
+    <h2 id="b-h">Tell us when <em>you'll be here.</em></h2>
+    <p>We pick dates around the new moon, when the sky is at its darkest, and send them with the weather outlook.</p>
+  </div>
+  <form id="form" novalidate>
+    <fieldset><legend>Season</legend>
+      <div class="chips" data-name="season"><button type="button" aria-pressed="true">Spring</button><button type="button" aria-pressed="false">Summer</button><button type="button" aria-pressed="false">Autumn</button><button type="button" aria-pressed="false">Winter</button></div>
+    </fieldset>
+    <fieldset><legend>Night</legend>
+      <div class="chips" data-name="tour"><button type="button" aria-pressed="false">First Dark</button><button type="button" aria-pressed="true">Deep Sky</button><button type="button" aria-pressed="false">Milky Way Shoot</button></div>
+    </fieldset>
+    <div class="row">
+      <label>How many of you<select id="size"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 or more</option></select></label>
+      <label>First name<input id="name" autocomplete="given-name" placeholder="Your first name"></label>
+    </div>
+    <button class="btn" type="submit">Send</button>
+    <p id="sent" role="status" aria-live="polite"></p>
+  </form>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wheel" id="wheel" aria-hidden="true">
+    <svg viewBox="0 0 600 600">
+      <defs>
+        <clipPath id="discclip"><circle cx="300" cy="300" r="292"/></clipPath>
+      </defs>
+      <rect x="150" y="530" width="300" height="70" fill="#141b33"/>
+      <g class="disc" id="disc">
+        <circle cx="300" cy="300" r="292" fill="#141b33"/>
+        <circle cx="300" cy="300" r="250" fill="none" stroke="#2b365a" stroke-width="1"/>
+        <g id="discstars" clip-path="url(#discclip)"></g>
+        <g id="months" font-family="Red Hat Mono, monospace" font-size="15" fill="#e9dfcc" letter-spacing="2"></g>
+      </g>
+      <path class="holder" fill-rule="evenodd" d="M20 0H580A20 20 0 0 1 600 20V580A20 20 0 0 1 580 600H20A20 20 0 0 1 0 580V20A20 20 0 0 1 20 0Z M300 70a228 178 0 1 0 0.01 0Z M170 546h260v44h-260Z"/>
+      <g class="print" font-family="Red Hat Mono, monospace" fill="#3a2f2a">
+        <text x="300" y="40" text-anchor="middle" font-size="15" letter-spacing="4">FAINTLIGHT STAR WHEEL · 38° NORTH</text>
+        <text x="300" y="64" text-anchor="middle" font-size="11" letter-spacing="3">NORTH</text>
+        <text x="300" y="440" text-anchor="middle" font-size="11" letter-spacing="3">SOUTH</text>
+        <text x="62" y="252" text-anchor="middle" font-size="11" letter-spacing="3">E</text>
+        <text x="538" y="252" text-anchor="middle" font-size="11" letter-spacing="3">W</text>
+        <text x="300" y="490" text-anchor="middle" font-size="12" letter-spacing="2">TURN THE WHEEL TO TONIGHT</text>
+        <text x="300" y="538" text-anchor="middle" font-size="10" letter-spacing="2">▼ MONTH ▼</text>
+      </g>
+    </svg>
+  </div>
+  <div class="foot-info">
+    <p class="foot-mark">Faintlight <em>Sky Tours</em></p>
+    <dl>
+      <div><dt>Where</dt><dd>Our yard, east of Torrey, Utah. Directions come with your booking.</dd></div>
+      <div><dt>Call</dt><dd><a href="tel:+14355550147">(435) 555-0147</a>, 10 to 4</dd></div>
+      <div><dt>Write</dt><dd><a href="mailto:nights@faintlight.example">nights@faintlight.example</a></dd></div>
+      <div><dt>Out</dt><dd>Most nights from dusk, weather allowing</dd></div>
+    </dl>
+    <p class="fine">© <span id="yr">2026</span> Faintlight Sky Tours. Drag the wheel, or scroll, to turn it.</p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

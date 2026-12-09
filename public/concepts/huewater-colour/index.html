@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Huewater Colour Studio, Fremantle</title>
+<meta name="description" content="Huewater is a hair colour studio in Fremantle. Bring the colour you keep thinking about and follow it from the saved screenshot to six weeks later.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/shrikhand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/chivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/reveal-900.webp" imagesrcset="img/reveal-900.webp 900w, img/reveal-1800.webp 1800w" imagesizes="100vw">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#top">Huewater</a>
+  <p class="nav__shade"><i aria-hidden="true"></i><span data-shade-name>No colour yet</span></p>
+  <a class="nav__book" href="#book">Book</a>
+  <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Sections">
+    <a href="#bloom">Try it on</a>
+    <a href="#saved">Your screenshots</a>
+    <a href="#consult">The consult</a>
+    <a href="#patch">Patch test</a>
+    <a href="#chair">In the chair</a>
+    <a href="#fade">Six weeks later</a>
+    <a href="#book">Book</a>
+  </nav>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero__tiles" aria-hidden="true"></div>
+    <figure class="hero__img"><img src="img/reveal-900.webp" srcset="img/reveal-900.webp 900w, img/reveal-1800.webp 1800w" sizes="100vw" width="900" height="1350" alt="Long copper red hair swinging in warm evening light" fetchpriority="high"></figure>
+    <div class="hero__glass">
+      <p class="kicker">Hair colour studio, Fremantle</p>
+      <h1>The colour you keep <em>thinking about.</em></h1>
+      <p>You have saved it eleven times. This is what happens if you actually do it.</p>
+      <a class="btn" href="#bloom">Try it on</a>
+    </div>
+  </section>
+
+  <section class="bloom" id="bloom">
+    <div class="bloom__stage">
+      <div class="bloom__frame">
+        <canvas class="bloom__canvas" role="img" aria-label="A portrait that floods with the colour you pick"></canvas>
+        <p class="bloom__hint">Tap the hair</p>
+      </div>
+      <div class="bloom__side">
+        <p class="kicker">Chapter one: just looking</p>
+        <h2 class="h2">Pour one on.</h2>
+        <div class="swatches" role="group" aria-label="Choose a colour">
+          <button type="button" data-c="copper" aria-pressed="false"><i style="--c:#d9531e"></i>Copper kettle</button>
+          <button type="button" data-c="rose" aria-pressed="false"><i style="--c:#e6317f"></i>Hot rose</button>
+          <button type="button" data-c="teal" aria-pressed="false"><i style="--c:#00897b"></i>Deep tide</button>
+          <button type="button" data-c="blue" aria-pressed="false"><i style="--c:#2456e6"></i>Cobalt</button>
+          <button type="button" data-c="honey" aria-pressed="false"><i style="--c:#d99a1b"></i>Honey</button>
+          <button type="button" data-c="plum" aria-pressed="false"><i style="--c:#6d2ea8"></i>Night plum</button>
+        </div>
+        <p class="bloom__line" role="status">Tap a colour, or tap the hair. A screen is a sketch, your hair will have its own say.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="saved" id="saved">
+    <div class="wrap">
+      <header class="head">
+        <p class="kicker">Chapter two: the evidence</p>
+        <h2 class="h2">Your screenshots, <em>all of them.</em></h2>
+        <p>Drag them about. Tap the one that is closest and bring it with you.</p>
+      </header>
+      <div class="pile">
+        <button type="button" class="pola" data-c="copper" style="--x:4;--y:6;--r:-9"><img src="img/copper-900.webp" width="900" height="1198" alt="A sleek copper bob with a fringe" loading="lazy" draggable="false"><span>the bob, 11.48 pm</span></button>
+        <button type="button" class="pola" data-c="rose" style="--x:28;--y:34;--r:6"><img src="img/pink-900.webp" width="900" height="1350" alt="Bright pink shoulder length hair from behind" loading="lazy" draggable="false"><span>too much? (saved)</span></button>
+        <button type="button" class="pola" data-c="blue" style="--x:52;--y:4;--r:-4"><img src="img/blue-900.webp" width="900" height="600" alt="Layered bright blue hair from behind" loading="lazy" draggable="false"><span>summer self</span></button>
+        <button type="button" class="pola" data-c="honey" style="--x:72;--y:28;--r:8"><img src="img/honey-900.webp" width="900" height="1288" alt="Long honey blonde waves beside yellow flowers" loading="lazy" draggable="false"><span>the safe one</span></button>
+        <button type="button" class="pola" data-c="teal" style="--x:44;--y:50;--r:-7"><img src="img/teal-900.webp" width="900" height="1350" alt="Wind blown teal hair against a blue sky" loading="lazy" draggable="false"><span>sent to nobody</span></button>
+      </div>
+      <p class="pile__line" role="status">Five screenshots. Be honest about which one you open most.</p>
+    </div>
+  </section>
+
+  <section class="consult" id="consult">
+    <div class="wrap">
+      <header class="head">
+        <p class="kicker">Chapter three: Saturday, 10 am</p>
+        <h2 class="h2">Three questions <em>before any bowl comes out.</em></h2>
+      </header>
+      <div class="consult__grid">
+        <figure><img src="img/consult-900.webp" width="900" height="1350" alt="A colourist painting a foil section while a client sits" loading="lazy"></figure>
+        <div>
+          <fieldset data-q="history"><legend>What is already on your hair?</legend>
+            <button type="button" data-v="virgin">Nothing, ever</button>
+            <button type="button" data-v="box">A box dye or two</button>
+            <button type="button" data-v="salon">Salon colour</button>
+          </fieldset>
+          <fieldset data-q="upkeep"><legend>How often will you come back?</legend>
+            <button type="button" data-v="often">Every six weeks</button>
+            <button type="button" data-v="some">A few times a year</button>
+            <button type="button" data-v="rare">When I remember</button>
+          </fieldset>
+          <fieldset data-q="nerve"><legend>How brave is this?</legend>
+            <button type="button" data-v="peek">A peek underneath</button>
+            <button type="button" data-v="half">Lengths and ends</button>
+            <button type="button" data-v="all">All of it</button>
+          </fieldset>
+          <div class="plan" aria-live="polite">
+            <p class="plan__top">Your colourist&rsquo;s note</p>
+            <p class="plan__text">Answer the three and we will write what we would suggest.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="patch" id="patch">
+    <div class="wrap patch__grid">
+      <div>
+        <p class="kicker">Chapter four: the sensible bit</p>
+        <h2 class="h2">A dab behind the ear.</h2>
+        <p>Colour needs a patch test at least 48 hours before your appointment. It takes two minutes. Tap the button and we will skip to Monday.</p>
+        <button type="button" class="btn patch__go">Do the dab</button>
+        <p class="patch__msg" role="status">Nothing on your skin yet.</p>
+      </div>
+      <div class="dial">
+        <svg viewBox="0 0 240 240" aria-hidden="true"><circle class="dial__bg" cx="120" cy="120" r="104"/><circle class="dial__fg" cx="120" cy="120" r="104" pathLength="1"/><circle class="dial__dab" cx="120" cy="190" r="10"/></svg>
+        <p><b class="dial__n">48</b><span>hours</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="chair" id="chair">
+    <div class="wrap">
+      <header class="head">
+        <p class="kicker">Chapter five: the day</p>
+        <h2 class="h2">In the chair, <em>hands on.</em></h2>
+      </header>
+      <ol class="steps">
+        <li>
+          <figure><img src="img/mix-900.webp" width="900" height="1350" alt="Colour squeezed from a tube into a bowl on a scale" loading="lazy"></figure>
+          <div><p class="steps__n">Mix</p><h3>Weighed, not guessed</h3><p>Every bowl goes on the scale and into your notes, so next time starts where this one worked.</p></div>
+        </li>
+        <li>
+          <figure><img src="img/apply-900.webp" width="900" height="1180" alt="A colourist in black gloves brushing colour through curly hair" loading="lazy"></figure>
+          <div><p class="steps__n">Paint</p><h3>Section by section</h3><p>Roots, lengths and ends take colour differently, so they are painted differently. Curls get their own plan.</p></div>
+        </li>
+        <li>
+          <figure><img src="img/rinse-900.webp" width="900" height="1200" alt="A client with colour processing in sectioned hair" loading="lazy"></figure>
+          <div><p class="steps__n">Wait</p><h3>The long middle</h3><p>This is where you read, or stare at yourself in the lights. Hold the button to pass the time.</p>
+            <button type="button" class="hold" data-hold="wait"><span class="hold__fill"></span><b>Hold to wait</b></button>
+            <p class="hold__msg" role="status">Magazine, anyone?</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="wrap reveal__grid">
+      <div>
+        <p class="kicker">Chapter six: the turn of the chair</p>
+        <h2 class="h2">Eyes shut. <em>Hold.</em></h2>
+        <button type="button" class="hold hold--big" data-hold="reveal"><span class="hold__fill"></span><b>Hold to look</b></button>
+        <p class="reveal__msg" role="status">Keep your thumb down until it is all there.</p>
+      </div>
+      <figure class="reveal__fig"><img src="img/pink-900.webp" width="900" height="1350" alt="The finished colour, seen from behind" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="fade" id="fade">
+    <div class="wrap">
+      <header class="head">
+        <p class="kicker">Chapter seven: afterwards</p>
+        <h2 class="h2">Six weeks, <em>sped up.</em></h2>
+        <p>Colour softens. Drag along and see roughly how, then what slows it down.</p>
+      </header>
+      <div class="fade__grid">
+        <div class="fade__chips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <label class="fade__range">Week <output>0</output><input type="range" min="0" max="6" step="1" value="0"></label>
+        <p class="fade__line" role="status">Day of. You will catch yourself in shop windows.</p>
+      </div>
+      <ul class="care">
+        <li><h3>Cool water</h3><p>Hot showers take colour with them. Lukewarm, then a cold last rinse if you can stand it.</p></li>
+        <li><h3>Wash less</h3><p>Two or three times a week is kinder to a fresh shade than every morning.</p></li>
+        <li><h3>Mind the heat</h3><p>A protectant before the straightener, every time.</p></li>
+        <li><h3>The pool</h3><p>Wet your hair with tap water first, and rinse it after. Same goes for the beach.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap faq__grid">
+      <header class="head"><p class="kicker">Asked at the basin</p><h2 class="h2">Fair questions.</h2></header>
+      <div>
+        <details><summary>Can dark hair go bright in one visit?</summary><p>Often it takes more than one. We will tell you honestly after seeing it, and we would rather stage it than rush it.</p></details>
+        <details><summary>What does a first colour cost?</summary><p>It depends on length, thickness and history. You get a figure at the consult, before anything is mixed.</p></details>
+        <details><summary>What if I do not love it?</summary><p>Tell us in the chair, while we can still adjust. If it sinks in at home, ring us that week.</p></details>
+        <details><summary>Should I wash my hair before coming?</summary><p>A day or two unwashed is ideal. Please leave heavy oils off.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="words" aria-label="What clients say">
+    <div class="wrap quotes">
+      <figure><blockquote>&ldquo;She asked how often I would really come back. I told the truth for once.&rdquo;</blockquote><figcaption>Tess K.</figcaption></figure>
+      <figure><blockquote>&ldquo;They wrote down the mix. I did not have to describe it twice.&rdquo;</blockquote><figcaption>Amara D.</figcaption></figure>
+      <figure><blockquote>&ldquo;Started with a strip underneath. We all know where this is going.&rdquo;</blockquote><figcaption>Jo W.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="booking" id="book">
+    <div class="wrap booking__grid">
+      <div>
+        <p class="kicker">Last chapter: yours</p>
+        <h2 class="h2">So, <em><span data-shade-low>which one</span>?</em></h2>
+        <p>What you picked on the way down is already in the form.</p>
+      </div>
+      <form class="form" novalidate>
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone or email<input name="contact" autocomplete="email" required></label>
+        <label class="form__wide">Your note to us<textarea name="note" rows="4"></textarea></label>
+        <button class="btn form__wide" type="submit">Send</button>
+        <p class="form__ok form__wide" role="status" hidden>Got it. We will reply with a consult time.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__name">Huewater</p>
+  <div class="fan">
+    <div class="chip" style="--c:#b5430f;--n:0"><p>Visit</p><b>7 Pilot&rsquo;s Lane<br>Fremantle WA</b></div>
+    <div class="chip" style="--c:#c01c66;--n:1"><p>Call</p><b><a href="tel:+61855500162">08 5550 0162</a></b></div>
+    <div class="chip" style="--c:#6d2ea8;--n:2"><p>Open</p><b>Tue to Fri 9 to 6<br>Sat 8.30 to 4</b></div>
+    <div class="chip" style="--c:#2456e6;--n:3"><p>Go back</p><b><a href="#bloom">Try it on</a><br><a href="#consult">The consult</a></b></div>
+    <div class="chip" style="--c:#006b60;--n:4"><p>Or</p><b><a href="#book">Book a consult</a><br><a href="#top">Start over</a></b></div>
+  </div>
+  <p class="foot__small">&copy; <span class="yr">2026</span> Huewater Colour Studio</p>
+</footer>
+
+<div class="bar" aria-label="Quick actions">
+  <a href="tel:+61855500162">Call</a>
+  <a class="bar__main" href="#book">Book a consult</a>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="main.js"></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

@@ -7,6 +7,7 @@ import { contact } from '../../data/nav';
 import { dict } from '../../i18n';
 import { workFor } from '../../i18n/work';
 import { l, type Locale } from '../../i18n/config';
+import { conceptsUI } from '../../i18n/concepts';
 
 interface Props { lang: Locale }
 const { lang } = Astro.props;
@@ -63,6 +64,7 @@ const path = l(lang, '/work/');
       ))}
     </div>
     <p class="work-note">{ui.note[0]}<a href="https://portfolio.isogunlabs.com" target="_blank" rel="noopener">{ui.note[1]}</a>{ui.note[2]}<a href={l(lang, '/get-started/')}>{ui.note[3]}</a>{ui.note[4]}</p>
+    <p class="work-note work-concepts">{conceptsUI[lang].workLink[0]}<a href={l(lang, '/concepts/')}>{conceptsUI[lang].workLink[1]}</a>.</p>
   </div>
 </section>
 

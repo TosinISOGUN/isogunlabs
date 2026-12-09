@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Silverfen Studio, photographs on film and digital, Edinburgh</title>
+<meta name="description" content="Focus, press the shutter, develop your own print. Portraits, weddings and families, photographed in Edinburgh.">
+<meta name="theme-color" content="#14110f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gilda-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/courier-prime-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/window.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm'); else if (!location.hash) document.documentElement.classList.add('shut');</script>
+</head>
+<body>
+
+<div class="iris" aria-hidden="true">
+  <svg viewBox="-50 -50 100 100" preserveAspectRatio="xMidYMid slice">
+    <defs><mask id="hole"><rect x="-200" y="-200" width="400" height="400" fill="#fff"/><polygon class="ap" points="10,0 7.07,7.07 0,10 -7.07,7.07 -10,0 -7.07,-7.07 0,-10 7.07,-7.07" fill="#000"/></mask></defs>
+    <rect x="-200" y="-200" width="400" height="400" fill="#14110f" mask="url(#hole)"/>
+    <g class="blades"></g>
+  </svg>
+  <p>Silverfen</p>
+</div>
+
+<header class="top">
+  <a class="mark" href="#roll">Silverfen <em>studio</em></a>
+  <nav aria-label="Sections"><a href="#light">Light</a><a href="#darkroom">Darkroom</a><a href="#work">Sessions</a><a href="#book">Book</a></nav>
+  <a class="counter" href="#sheet" title="Your contact sheet"><b id="frameN">00</b><span>/12 on the roll</span></a>
+</header>
+
+<main>
+
+<section class="finder" id="roll" aria-labelledby="h1">
+  <div class="view" id="view">
+    <img class="scene" id="scene" src="img/window.webp" alt="A woman beside a tall window in late light" width="1067" height="1600">
+    <div class="frame-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="focus-box" id="focusBox" aria-hidden="true"></div>
+    <div class="flash" id="flash" aria-hidden="true"></div>
+  </div>
+  <div class="hud">
+    <div class="hud-copy">
+      <h1 id="h1">You take the first one.</h1>
+      <p>Turn the focus ring until it snaps sharp, then press the shutter. You have a roll of twelve.</p>
+    </div>
+    <div class="controls">
+      <label class="ring">
+        <span class="ring-label">Focus <output id="focusState">soft</output></span>
+        <input id="focus" type="range" aria-label="Focus" min="0" max="100" value="12">
+      </label>
+      <button type="button" class="shutter" id="shoot" aria-label="Take the photograph"><i></i></button>
+    </div>
+    <p class="exif" aria-hidden="true"><span>f/2.0</span><span>1/250</span><span>ISO 400</span><span id="sceneName">Window, 4pm</span></p>
+  </div>
+  <p class="say-shot" id="shotNote" aria-live="polite"></p>
+</section>
+
+<section class="say">
+  <p class="lit">I photograph the half second before people remember there is a camera. The laugh that is not finished. The hand reaching back. The face you make when nobody asked you to make one.</p>
+</section>
+
+<section class="aperture" aria-labelledby="h-ap">
+  <div class="ap-stage" id="apStage">
+    <img class="ap-bg" src="img/window.webp" alt="" loading="lazy" width="1067" height="1600">
+    <img class="ap-fg" src="img/window-cut.webp" alt="The same woman, kept sharp while the window behind her softens" loading="lazy" width="1067" height="1600">
+  </div>
+  <div class="ap-side">
+    <h2 id="h-ap">Lose the room, keep the person</h2>
+    <p>This is the aperture. Open it wide and the world behind her melts. Close it down and every windowpane comes back.</p>
+    <svg class="dial-iris" viewBox="-60 -60 120 120" aria-hidden="true"><circle r="56"/><g id="leaves"></g></svg>
+    <label class="stops">Aperture <output id="fOut">f/1.4</output>
+      <input id="fstop" type="range" aria-label="Aperture" min="0" max="7" value="0">
+    </label>
+  </div>
+</section>
+
+<section class="speed" aria-labelledby="h-sp">
+  <div class="speed-stage">
+    <img src="img/rain.webp" alt="Someone under an umbrella crossing a street in heavy rain" loading="lazy" width="1067" height="1600">
+    <canvas id="rain" aria-hidden="true"></canvas>
+  </div>
+  <div class="speed-side">
+    <h2 id="h-sp">Stop the rain, or let it run</h2>
+    <p>Edinburgh gives me plenty to practise on. The shutter decides whether a drop is a bead or a long silver line.</p>
+    <div class="stops-row" id="speeds" role="group" aria-label="Shutter speed"></div>
+    <p class="speed-note" id="speedNote" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="light" id="light" aria-labelledby="h-li">
+  <div class="light-photo" id="lightPhoto">
+    <img src="img/beach.webp" alt="A family walking hand in hand along wet sand" loading="lazy" width="1600" height="1067">
+    <i class="wash"></i><i class="sun" id="sun"></i>
+  </div>
+  <div class="light-bar">
+    <h2 id="h-li">Pick your hour</h2>
+    <label class="hour"><output id="hourOut">18:00</output>
+      <input id="hour" type="range" aria-label="Hour of the day" min="7" max="21" step="0.5" value="18">
+    </label>
+    <p id="hourNote" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="darkroom" id="darkroom" aria-labelledby="h-dk">
+  <div class="safelight" aria-hidden="true"></div>
+  <h2 id="h-dk">Into the darkroom</h2>
+  <p class="dk-lead">These are your frames. Rub the paper to bring the picture up.</p>
+  <ul class="trays" id="trays"></ul>
+  <button type="button" class="ghost-btn" id="developAll">Develop them for me</button>
+</section>
+
+<section class="sheet" id="sheet" aria-labelledby="h-sh">
+  <h2 id="h-sh">The contact sheet</h2>
+  <p>Circle the keepers with the grease pencil. They follow you to the wall and into your booking.</p>
+  <div class="table">
+    <ol id="contact"></ol>
+    <div class="loupe" id="loupe" aria-hidden="true"></div>
+  </div>
+  <p class="sheet-note" id="sheetNote" aria-live="polite"></p>
+</section>
+
+<section class="work" id="work" aria-labelledby="h-wk">
+  <h2 id="h-wk">Three kinds of day</h2>
+  <div class="packs">
+    <article class="pack" data-pics="window,profile,yellow">
+      <button type="button" aria-expanded="false"><span class="stock">400</span><span class="pname">Portraits</span><span class="pinfo">One person, one window, an hour and a half. £240</span></button>
+      <div class="fan"></div>
+    </article>
+    <article class="pack" data-pics="petals,confetti,umbrella">
+      <button type="button" aria-expanded="false"><span class="stock">800</span><span class="pname">Weddings</span><span class="pinfo">From the buttons to the last dance. From £1,650</span></button>
+      <div class="fan"></div>
+    </article>
+    <article class="pack" data-pics="kite,dusk,beach">
+      <button type="button" aria-expanded="false"><span class="stock">200</span><span class="pname">Families</span><span class="pinfo">A walk at Portobello with whoever turns up. £210</span></button>
+      <div class="fan"></div>
+    </article>
+  </div>
+</section>
+
+<section class="wall" aria-labelledby="h-wl">
+  <div class="room" id="room">
+    <div class="hung" id="hung"><img id="hungImg" src="img/window.webp" alt="Your chosen photograph, framed" loading="lazy"></div>
+    <div class="sofa" aria-hidden="true"><i></i><i></i></div>
+    <div class="lamp" aria-hidden="true"></div>
+  </div>
+  <div class="wall-side">
+    <h2 id="h-wl">Put one on the wall</h2>
+    <p>A photograph on a phone gets seen once. Choose the frame it deserves.</p>
+    <fieldset><legend>Picture</legend><div class="thumbs" id="thumbs"></div></fieldset>
+    <fieldset><legend>Frame</legend><div class="opts" id="frames"><button type="button" data-v="oak" aria-pressed="true">Oak</button><button type="button" data-v="black" aria-pressed="false">Black</button><button type="button" data-v="white" aria-pressed="false">White</button></div></fieldset>
+    <fieldset><legend>Size</legend><div class="opts" id="sizes"><button type="button" data-v="0.62" data-p="£45" aria-pressed="false">A3</button><button type="button" data-v="0.82" data-p="£80" aria-pressed="true">A2</button><button type="button" data-v="1.05" data-p="£140" aria-pressed="false">A1</button></div></fieldset>
+    <p class="print-price">Framed print <b id="printPrice">£80</b></p>
+  </div>
+</section>
+
+<section class="about" aria-labelledby="h-ab">
+  <figure><img src="img/hands.webp" alt="Hands loading an old film camera" loading="lazy" width="1067" height="1600"></figure>
+  <div>
+    <h2 id="h-ab">Mara, mostly behind it</h2>
+    <p>I started with a camera that had no battery and no light meter, so I learned to look first. I still shoot film when the day allows and digital when it will not.</p>
+    <p>I will not ask you to say cheese. I might ask you to walk to that wall and back.</p>
+    <dl>
+      <div><dt>In the bag</dt><dd>Two bodies, three primes, spare gaffer tape</dd></div>
+      <div><dt>Never in the bag</dt><dd>Pose cards</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="notes" aria-label="What people say">
+  <button type="button" class="post" aria-pressed="false"><span class="face"><img src="img/petals.webp" alt="" loading="lazy"><em>turn over</em></span><span class="back"><span>I forgot she was there, then found forty pictures of my grandad laughing.</span><b>Isla R.</b></span></button>
+  <button type="button" class="post" aria-pressed="false"><span class="face"><img src="img/dusk.webp" alt="" loading="lazy"><em>turn over</em></span><span class="back"><span>Our toddler ran the whole session. Nobody tried to stop him.</span><b>Callum F.</b></span></button>
+  <button type="button" class="post" aria-pressed="false"><span class="face"><img src="img/profile.webp" alt="" loading="lazy"><em>turn over</em></span><span class="back"><span>I hate having my photo taken. We talked about soup for an hour instead.</span><b>Nadia K.</b></span></button>
+</section>
+
+<section class="book" id="book" aria-labelledby="h-bk">
+  <h2 id="h-bk">Book the next roll</h2>
+  <form id="form">
+    <fieldset><legend>What is it</legend><div class="opts" id="kinds"><button type="button" aria-pressed="true">Portrait</button><button type="button" aria-pressed="false">Wedding</button><button type="button" aria-pressed="false">Family</button></div></fieldset>
+    <fieldset><legend>Which month</legend><div class="opts" id="months"></div></fieldset>
+    <label>Your name<input type="text" id="name" autocomplete="off" maxlength="40"></label>
+    <label>What I should know<textarea id="msg" rows="5"></textarea></label>
+    <button type="submit" class="solid">Pencil me in</button>
+    <p class="sent" id="sent" role="status"></p>
+  </form>
+</section>
+
+</main>
+
+<footer class="reel">
+  <p class="reel-hint">Pull the film out of the canister</p>
+  <div class="reel-row">
+    <div class="canister" aria-hidden="true"><span>SILVERFEN<small>400 · 12 EXP</small></span></div>
+    <div class="strip-window">
+      <div class="strip" id="strip">
+        <div class="cell"><small>01</small><p class="big">Silverfen</p><p>Photographs, Edinburgh</p></div>
+        <div class="cell"><small>02</small><p>3 Dunlin Close<br>Leith, Edinburgh</p></div>
+        <div class="cell"><small>03</small><p>0131 496 0347</p><p>hello@silverfen.example</p></div>
+        <div class="cell"><small>04</small><p>Studio days<br>Wed to Sat</p></div>
+        <div class="cell"><small>05</small><p><a href="#roll">Shoot another</a><br><a href="#book">Book a date</a></p></div>
+        <div class="cell"><small>06</small><p>© 2026<br>Silverfen Studio</p></div>
+      </div>
+    </div>
+  </div>
+  <input class="pull" id="pull" type="range" min="0" max="100" value="0" aria-label="Pull the film strip">
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="main.js" defer></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>
