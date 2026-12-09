@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tideturn Physio, Dún Laoghaire</title>
+<meta name="description" content="Tideturn Physio is a physiotherapy practice by the sea in Dún Laoghaire. Every patient leaves with a written plan, week by week, that they can actually follow.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f7f3ec">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/swim-900.webp">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="nav__logo" href="#top" aria-label="Tideturn Physio, home">
+    <svg viewBox="0 0 32 20" aria-hidden="true"><path d="M1 13 C5 5, 9 5, 12 11 S19 17, 22 9 S28 3, 31 7" /></svg>
+    <span>Tideturn <b>Physio</b></span>
+  </a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#treat">What we treat</a>
+    <a href="#plan">The plan</a>
+    <a href="#words">Patients</a>
+  </nav>
+  <a class="nav__book" href="#book">Book a session</a>
+  <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="#treat">What we treat</a>
+    <a href="#plan">The plan</a>
+    <a href="#how">How we work</a>
+    <a href="#words">Patients</a>
+    <a href="#book">Book a session</a>
+  </nav>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero__copy">
+      <p class="hero__tag"><span class="dot"></span>Physiotherapy &middot; Dún Laoghaire</p>
+      <h1 class="hero__title" data-slide>A plan you can hold, <em>one week at a time.</em></h1>
+      <p class="hero__sub">Hands-on physio by the harbour, and a small printed booklet to take home: what to do this week, what to leave alone, and when to come back.</p>
+      <div class="hero__row">
+        <a class="btn" href="#book">Book a first session</a>
+        <a class="btn btn--line" href="#plan">See a plan</a>
+      </div>
+      <ul class="hero__chips" aria-label="Common reasons people come in">
+        <li>Running and sport</li><li>Knees and ankles</li><li>Back and neck</li><li>After surgery</li>
+      </ul>
+    </div>
+    <figure class="hero__img">
+      <img src="img/swim-900.webp" srcset="img/swim-900.webp 900w, img/swim-1800.webp 1800w" sizes="(max-width: 899px) 100vw, 46vw" width="900" height="1350" alt="A swimmer's head above calm grey-green sea water" fetchpriority="high">
+      <figcaption>Sea swimmers, runners on the pier, and people who just want to sit at a desk without aching.</figcaption>
+    </figure>
+  </section>
+
+  <section class="treat" id="treat">
+    <div class="wrap treat__grid">
+      <div class="treat__head">
+        <p class="label">What we treat</p>
+        <h2 class="h2" data-slide>Most of what walks <em>through the door.</em></h2>
+        <figure class="treat__img"><img src="img/physio-900.webp" width="900" height="600" alt="A physiotherapist smoothing blue support tape onto a woman's shoulder" loading="lazy"></figure>
+      </div>
+      <ol class="rows">
+        <li><span class="rows__n">01</span><div><h3>Running and sport</h3><p>Shins, calves, hamstrings and the niggle that only shows up at the 5k mark.</p></div></li>
+        <li><span class="rows__n">02</span><div><h3>Knees and ankles</h3><p>Sprains, stiff knees, and the slow return to stairs and slopes.</p></div></li>
+        <li><span class="rows__n">03</span><div><h3>Back and neck</h3><p>Desk backs, driving necks, and the morning stiffness that takes an hour to ease.</p></div></li>
+        <li><span class="rows__n">04</span><div><h3>After surgery</h3><p>Working alongside your surgeon's plan, from the first careful steps onwards.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="plan" id="plan" aria-label="An example recovery plan">
+    <div class="plan__stage">
+      <div class="plan__head">
+        <p class="label">The plan</p>
+        <h2 class="h2 h2--sm">Every patient leaves <em>with a booklet.</em></h2>
+        <p class="plan__hint"><span class="hint--fine">Scroll, or drag a page, to turn it</span><span class="hint--touch">Scroll, or swipe the page, to turn it</span></p>
+      </div>
+      <div class="book" role="group" aria-label="Example plan booklet, five pages">
+        <div class="book__base book__base--l page page--intro">
+          <p class="page__kicker">Tideturn Physio</p>
+          <p class="page__big">Your plan</p>
+          <p class="page__hand">for: a sore right knee, after a slip on the steps</p>
+          <dl class="page__meta"><div><dt>Started</dt><dd>Week 1</dd></div><div><dt>Next visit</dt><dd>In 7 days</dd></div></dl>
+          <figure class="page__snap" aria-hidden="true"><img src="img/band-900.webp" width="900" height="1598" alt="" loading="lazy"><span></span></figure>
+          <p class="page__foot">Keep this somewhere you will see it.</p>
+        </div>
+        <div class="book__base book__base--r page page--end">
+          <p class="page__kicker">Last page</p>
+          <p class="page__big page__big--sm">Your notes go here.</p>
+          <p class="page__hand">What felt better this week? What felt worse? Bring it next time.</p>
+          <div class="page__lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <a class="btn btn--small" href="#book">Book a first session</a>
+        </div>
+
+        <div class="leaf" style="--i:0">
+          <div class="leaf__face leaf__front page">
+            <figure class="page__img page__img--m"><img src="img/band-900.webp" width="900" height="1598" alt="" loading="lazy"></figure>
+            <p class="page__kicker">Week 1</p>
+            <p class="page__big">Settle it down.</p>
+            <ul class="page__list"><li>Band around the foot, ten slow pulls, twice a day</li><li>Short walks on the flat, not the pier steps yet</li><li>Ice if it is hot after a walk</li></ul>
+            <p class="page__hand">Ache is fine. Sharp is not. Stop on sharp.</p>
+            <span class="page__no">1</span>
+          </div>
+          <div class="leaf__face leaf__back page page--photo"><img src="img/knee-900.webp" width="640" height="900" alt="" loading="lazy"><span class="page__cap">Weeks 2 and 3: checking the bend</span></div>
+        </div>
+        <div class="leaf" style="--i:1">
+          <div class="leaf__face leaf__front page">
+            <figure class="page__img page__img--m"><img src="img/knee-900.webp" width="640" height="900" alt="" loading="lazy"></figure>
+            <p class="page__kicker">Weeks 2 and 3</p>
+            <p class="page__big">Load it gently.</p>
+            <ul class="page__list"><li>Sit to stand from a kitchen chair, three sets of eight</li><li>Step-ups on the bottom stair, holding the rail</li><li>We check the bend at your second visit</li></ul>
+            <p class="page__hand">If it is worse the next morning, do half.</p>
+            <span class="page__no">2</span>
+          </div>
+          <div class="leaf__face leaf__back page page--photo"><img src="img/stretch-900.webp" width="900" height="1350" alt="" loading="lazy"><span class="page__cap">Weeks 4 to 6: the full check-in</span></div>
+        </div>
+        <div class="leaf" style="--i:2">
+          <div class="leaf__face leaf__front page">
+            <figure class="page__img page__img--m"><img src="img/stretch-900.webp" width="900" height="1350" alt="" loading="lazy"></figure>
+            <p class="page__kicker">Weeks 4 to 6</p>
+            <p class="page__big">Build it back.</p>
+            <ul class="page__list"><li>Split squats, holding the wall at first</li><li>Walk the length of the East Pier and back</li><li>A gentle jog on the grass if walking is easy</li></ul>
+            <p class="page__hand">Stairs feel normal? Tick it off.</p>
+            <span class="page__no">3</span>
+          </div>
+          <div class="leaf__face leaf__back page page--photo"><img src="img/run-900.webp" width="900" height="600" alt="" loading="lazy"><span class="page__cap">Week 7 onwards: the beach</span></div>
+        </div>
+        <div class="leaf" style="--i:3">
+          <div class="leaf__face leaf__front page">
+            <figure class="page__img page__img--m"><img src="img/run-900.webp" width="900" height="600" alt="" loading="lazy"></figure>
+            <p class="page__kicker">Week 7 onwards</p>
+            <p class="page__big">Your call.</p>
+            <ul class="page__list"><li>Keep two of the exercises you liked</li><li>Run, swim or walk, a little more each week</li><li>Come back if it grumbles, no need to wait for a referral</li></ul>
+            <p class="page__hand">This page is the one to keep.</p>
+            <span class="page__no">4</span>
+          </div>
+          <div class="leaf__face leaf__back page page--photo"><img src="img/pier-900.webp" width="900" height="600" alt="" loading="lazy"><span class="page__cap">See you on the pier</span></div>
+        </div>
+      </div>
+      <div class="plan__nav">
+        <button class="plan__btn" type="button" data-dir="-1" aria-label="Previous page">&larr;</button>
+        <span class="plan__count" aria-live="polite">Page <b>1</b> of 5</span>
+        <button class="plan__btn" type="button" data-dir="1" aria-label="Next page">&rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="wrap how__grid">
+      <figure class="how__img"><img src="img/pier-900.webp" srcset="img/pier-900.webp 900w, img/pier-1800.webp 1800w" sizes="(max-width: 899px) 100vw, 55vw" width="900" height="600" alt="A long wooden pier with rocks along one side and a small red lighthouse at the end" loading="lazy"></figure>
+      <div class="how__copy">
+        <p class="label">How we work</p>
+        <h2 class="h2" data-slide>Hands first, <em>then homework.</em></h2>
+        <p>Forty-five minutes for a first session, so there is time to look properly. Some hands-on work, then the exercises, which we do together before you leave so you know they are right.</p>
+        <p>The booklet is printed while you put your shoes back on. Most people stick it on the fridge.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="words" id="words" aria-label="What patients say">
+    <div class="wrap">
+      <p class="label">Patients</p>
+      <div class="words__grid">
+        <figure class="q"><blockquote>&ldquo;The booklet lives on my fridge. My kids quiz me on week three.&rdquo;</blockquote><figcaption><span class="av">SM</span>Siobhán M.</figcaption></figure>
+        <figure class="q"><blockquote>&ldquo;They watched me do every exercise once before I left, and fixed two of them.&rdquo;</blockquote><figcaption><span class="av">DK</span>Darragh K.</figcaption></figure>
+        <figure class="q"><blockquote>&ldquo;Straight answers, and a plan I could actually follow on my own.&rdquo;</blockquote><figcaption><span class="av">NO</span>Niamh O.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="booking" id="book">
+    <div class="wrap booking__grid">
+      <div>
+        <p class="label">Book</p>
+        <h2 class="h2" data-slide>Book a <em>first session.</em></h2>
+        <p class="booking__text">Leave your details and a line about what is going on. We will get back to you to pick a time. No referral needed.</p>
+      </div>
+      <form class="form" novalidate>
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone or email<input name="contact" autocomplete="email" required></label>
+        <label>What is bothering you
+          <select name="area"><option>Running or sport injury</option><option>Knee or ankle</option><option>Back or neck</option><option>After surgery</option><option>Something else</option></select>
+        </label>
+        <label>Best time
+          <select name="time"><option>Mornings</option><option>Lunchtime</option><option>Evenings</option><option>Any time</option></select>
+        </label>
+        <button class="btn" type="submit">Send</button>
+        <p class="form__ok" role="status" hidden>Thanks. We will be in touch to find a time.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="ticket">
+      <div class="ticket__main">
+        <p class="ticket__kicker">Appointment card</p>
+        <p class="ticket__name">Tideturn <b>Physio</b></p>
+        <dl class="ticket__fields">
+          <div><dt>Where</dt><dd>7 Harbour Steps, Dún Laoghaire, Co. Dublin</dd></div>
+          <div><dt>Call</dt><dd><a href="tel:+353209140263">020 914 0263</a></dd></div>
+          <div><dt>Open</dt><dd>Monday to Friday, 8 to 8 &middot; Saturday mornings</dd></div>
+          <div><dt>Getting here</dt><dd>A short walk from the DART and the East Pier</dd></div>
+        </dl>
+      </div>
+      <div class="ticket__perf" aria-hidden="true"></div>
+      <div class="ticket__stub">
+        <p class="ticket__kicker">Bring with you</p>
+        <ul><li>Shorts or loose trousers</li><li>Any scans or letters</li><li>Your questions</li></ul>
+        <a class="ticket__btn" href="#book">Book</a>
+      </div>
+    </div>
+    <div class="foot__base">
+      <nav aria-label="Footer"><a href="#treat">What we treat</a><a href="#plan">The plan</a><a href="#book">Book</a></nav>
+      <span>&copy; <span class="yr">2026</span> Tideturn Physio</span>
+      <a href="#top">Back to the top</a>
+    </div>
+  </div>
+</footer>
+
+<div class="bar" aria-label="Quick actions">
+  <a href="tel:+353209140263">Call</a>
+  <a class="bar__main" href="#book">Book a session</a>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="main.js"></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

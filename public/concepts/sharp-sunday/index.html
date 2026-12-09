@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sharp Sunday Barbershop, Atlanta</title>
+<meta name="description" content="Six weeks overdue. Pick up the clippers and cut it yourself, then sweep the floor.">
+<meta name="theme-color" content="#cfe3da">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/alfa-slab-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cabin-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/man.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm'); else if (!location.hash) document.documentElement.classList.add('poled');</script>
+</head>
+<body>
+
+<div class="pole-screen" aria-hidden="true"><i></i><i></i><p>Sharp Sunday</p></div>
+
+<header class="top">
+  <a class="mark" href="#top">Sharp Sunday</a>
+  <nav aria-label="Sections"><a href="#floor">The floor</a><a href="#strop">The strop</a><a href="#mirror">The mirror</a></nav>
+  <a class="btn small" href="#book">Get in the chair</a>
+</header>
+
+<main id="top">
+
+<section class="chair" aria-labelledby="h1">
+  <div class="intro">
+    <h1 id="h1">Six weeks <br>overdue.</h1>
+    <p>Pick up the clippers. Drag over the hair and beard and take it down.</p>
+    <p class="status" id="status" aria-live="polite">Untouched. Bold of him.</p>
+    <p class="sound-row"><button type="button" class="link" id="sound" aria-pressed="false">Clipper sound: off</button></p>
+  </div>
+  <div class="seat">
+    <div class="tile-sun" aria-hidden="true"></div>
+    <canvas id="head" width="1000" height="1300" role="img" aria-label="A man in a barber's cape with overgrown hair and beard that you can cut"></canvas>
+  </div>
+  <div class="tray">
+    <div class="tools" id="tools" role="group" aria-label="Tools"></div>
+    <p class="wall-title">Or pick one off the wall</p>
+    <div class="styles" id="styles"></div>
+    <button type="button" class="link" id="regrow">Come back in six weeks</button>
+  </div>
+</section>
+
+<section class="floor" id="floor" aria-labelledby="h-fl">
+  <h2 id="h-fl">Sweep up after yourself</h2>
+  <p>Everything you cut is on the floor. Drag the broom through it.</p>
+  <canvas id="tiles" width="1200" height="560" role="img" aria-label="Cut hair on a tiled floor"></canvas>
+  <p class="swept" aria-live="polite"><b id="swept">0</b>% swept</p>
+</section>
+
+<section class="photo-break">
+  <img src="img/fade.webp" alt="A barber finishing a close fade with trimmers" loading="lazy" width="1300" height="1110">
+  <p>A fade is just patience you can see.</p>
+</section>
+
+<section class="strop" id="strop" aria-labelledby="h-st">
+  <h2 id="h-st">Strop the razor</h2>
+  <p>Drag it along the leather, one way then the other. No shortcuts.</p>
+  <div class="leather" id="leather">
+    <div class="razor" id="razor" role="slider" tabindex="0" aria-label="Straight razor on the strop" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><i class="blade"></i><i class="handle"></i></div>
+  </div>
+  <div class="edge" aria-hidden="true"><i id="edgeFill"></i></div>
+  <p class="edge-note" id="edgeNote" aria-live="polite">Dull as a butter knife.</p>
+</section>
+
+<section class="menu" aria-labelledby="h-mn">
+  <h2 id="h-mn">The board</h2>
+  <ul>
+    <li><span>Cut</span><i></i><b>$35</b></li>
+    <li><span>Skin fade</span><i></i><b>$42</b></li>
+    <li><span>Beard shape</span><i></i><b>$20</b></li>
+    <li><span>Hot towel shave</span><i></i><b>$30</b></li>
+    <li><span>Line design</span><i></i><b>$10</b></li>
+    <li><span>Little ones</span><i></i><b>$22</b></li>
+  </ul>
+</section>
+
+<section class="room" aria-label="Inside the shop">
+  <figure><img src="img/shop.webp" alt="A vintage barbershop with a chair on a chequered floor" loading="lazy" width="1300" height="2312"></figure>
+  <figure><img src="img/chair.webp" alt="A classic leather and chrome barber chair" loading="lazy" width="1300" height="1950"></figure>
+  <figure><img src="img/clippers.webp" alt="Hands guiding clippers along a client's hairline" loading="lazy" width="1300" height="1950"></figure>
+</section>
+
+<section class="mirror" id="mirror" aria-labelledby="h-mr">
+  <h2 id="h-mr">Hold the mirror up</h2>
+  <div class="mirrors">
+    <figure><div class="glass"><canvas id="before" width="500" height="560" role="img" aria-label="Before the cut"></canvas></div><figcaption>Walked in</figcaption></figure>
+    <figure><div class="glass"><canvas id="after" width="500" height="560" role="img" aria-label="Your cut"></canvas></div><figcaption>Walked out</figcaption></figure>
+  </div>
+  <p class="verdict" id="verdict" aria-live="polite"></p>
+</section>
+
+<section class="words" aria-label="What regulars say">
+  <figure><blockquote>My own mother did a double take.</blockquote><figcaption>Malik J.</figcaption></figure>
+  <figure><blockquote>I came in for a trim and stayed for the argument about the Falcons.</blockquote><figcaption>Devon W.</figcaption></figure>
+  <figure><blockquote>First barber my son did not cry at.</blockquote><figcaption>Tasha R.</figcaption></figure>
+</section>
+
+<section class="book" id="book" aria-labelledby="h-bk">
+  <h2 id="h-bk">Who is cutting you?</h2>
+  <div class="barbers" id="barbers" role="group" aria-label="Barber"></div>
+  <div class="slots" id="slots" role="group" aria-label="Time"></div>
+  <form id="form" novalidate>
+    <label>Your name<input type="text" id="name" autocomplete="name"></label>
+    <button type="submit" class="btn">Save my chair</button>
+    <p id="sent" role="status"></p>
+  </form>
+</section>
+
+</main>
+
+<footer class="door">
+  <div class="hang">
+    <svg class="cord" viewBox="0 0 300 90" aria-hidden="true"><path d="M20 90L150 12L280 90"/><circle cx="150" cy="12" r="9"/></svg>
+    <button type="button" class="sign" id="sign" aria-pressed="false">
+      <span class="face front"><b>Open</b><em>come on in</em><small>flip me for hours</small></span>
+      <span class="face back"><b>Hours</b><em>Tue to Sat</em><small>9am to 7pm</small></span>
+    </button>
+  </div>
+  <p>731 Auburn Row, Atlanta, GA<br>(404) 555-0142<br>chair@sharpsunday.example</p>
+  <p><a href="#top">Back in the chair</a> · © 2026 Sharp Sunday</p>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="main.js" defer></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plumbline Pain and Injury, Bristol</title>
+<meta name="description" content="Plumbline is a pain and injury clinic in Bristol. Tell us where it hurts and follow what happens next, from the first twinge to a week later.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f4f1ea">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/libre-caslon-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/libre-franklin-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-900.webp">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="Plumbline Pain and Injury, home"><i aria-hidden="true"></i>Plumbline</a>
+  <p class="nav__where" aria-hidden="true"><span class="nav__chap">The twinge</span></p>
+  <a class="nav__book" href="#book">Book</a>
+  <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu">Chapters</button>
+  <span class="nav__prog" aria-hidden="true"></span>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Chapters">
+    <a href="#day">A day with it</a>
+    <a href="#where">Where, exactly</a>
+    <a href="#tried">What you tried</a>
+    <a href="#message">The message</a>
+    <a href="#move">We watch you move</a>
+    <a href="#notes">Your notes</a>
+    <a href="#week">The week after</a>
+    <a href="#book">Book</a>
+  </nav>
+</div>
+
+<main id="top">
+  <section class="hero" data-chap="The twinge">
+    <div class="hero__copy">
+      <p class="chap">A short story about a sore something</p>
+      <h1 class="hero__title">It started as <em>a twinge.</em></h1>
+      <p class="hero__sub">You carried on, as people do. This page is what happens next. First, pick the spot, and the story will follow it.</p>
+      <div class="pick" role="group" aria-label="Where does it hurt?">
+        <button type="button" data-area="neck">Neck</button>
+        <button type="button" data-area="shoulder">Shoulder</button>
+        <button type="button" data-area="elbow">Elbow</button>
+        <button type="button" data-area="wrist">Wrist</button>
+        <button type="button" data-area="back">Lower back</button>
+        <button type="button" data-area="hip">Hip</button>
+        <button type="button" data-area="knee" aria-pressed="true">Knee</button>
+        <button type="button" data-area="ankle">Ankle</button>
+      </div>
+      <a class="btn" href="#day"><span>Follow the <span data-a="short">knee</span></span></a>
+    </div>
+    <figure class="hero__img"><img src="img/hero-900.webp" srcset="img/hero-900.webp 900w, img/hero-1800.webp 1800w" sizes="(max-width: 899px) 100vw, 48vw" width="900" height="600" alt="A physiotherapist's hands guiding a patient's movement in a bright room" fetchpriority="high"></figure>
+  </section>
+
+  <section class="day" id="day" data-chap="A day with it" aria-label="A day with it">
+    <div class="day__view">
+      <div class="day__sun" aria-hidden="true"></div>
+      <div class="wrap day__inner">
+        <p class="chap">One ordinary day</p>
+        <p class="day__clock" aria-live="off">07:10</p>
+        <h2 class="day__line">The first step out of bed, and your <span data-a="name">knee</span> has an opinion.</h2>
+        <label class="day__range">Drag through the day
+          <input type="range" min="0" max="100" value="0" step="1" aria-label="Time of day">
+        </label>
+        <ol class="day__marks" aria-hidden="true"><li>Morning</li><li>Commute</li><li>Desk</li><li>Evening</li><li>Night</li></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="where" id="where" data-chap="Where, exactly" aria-label="Where, exactly">
+    <div class="wrap where__grid">
+      <div class="body">
+        <div class="body__zoom">
+          <svg viewBox="0 0 300 640" aria-hidden="true">
+            <circle cx="150" cy="50" r="35"/>
+            <path d="M136 82 C136 100 130 106 108 112 C82 118 72 138 68 166 L52 262 C48 284 40 312 36 338 C34 354 30 372 41 376 C52 379 56 362 60 348 L84 272 L100 196 L106 250 C107 276 102 296 98 320 C94 348 96 388 102 440 L108 480 C104 520 106 556 114 596 C116 610 106 628 120 630 C134 634 142 628 140 612 L142 500 L148 372 L152 372 L158 500 L160 612 C158 628 166 634 180 630 C194 628 184 610 186 596 C194 556 196 520 192 480 L198 440 C204 388 206 348 202 320 C198 296 193 276 194 250 L200 196 L216 272 L240 348 C244 362 248 379 259 376 C270 372 266 354 264 338 C260 312 252 284 248 262 L232 166 C228 138 218 118 192 112 C170 106 164 100 164 82 Z"/>
+            <path class="body__spine" d="M150 108V300"/>
+          </svg>
+          <button type="button" class="spot" data-area="neck" style="--x:50;--y:15" aria-label="Neck"></button>
+          <button type="button" class="spot" data-area="shoulder" style="--x:71;--y:20" aria-label="Shoulder"></button>
+          <button type="button" class="spot" data-area="elbow" style="--x:23;--y:37" aria-label="Elbow"></button>
+          <button type="button" class="spot" data-area="wrist" style="--x:15;--y:53" aria-label="Wrist"></button>
+          <button type="button" class="spot" data-area="back" style="--x:50;--y:41" aria-label="Lower back"></button>
+          <button type="button" class="spot" data-area="hip" style="--x:61;--y:50" aria-label="Hip"></button>
+          <button type="button" class="spot" data-area="knee" style="--x:39;--y:74" aria-label="Knee"></button>
+          <button type="button" class="spot" data-area="ankle" style="--x:57;--y:93" aria-label="Ankle"></button>
+        </div>
+        <p class="body__tag" aria-hidden="true">Neck</p>
+      </div>
+      <div class="parts">
+        <header>
+          <p class="chap">Where, exactly?</p>
+          <h2 class="h2">People point. <em>So point.</em></h2>
+          <p>Scroll down the body, or tap a dot. Tap "This one" to carry it through the story.</p>
+        </header>
+        <article data-area="neck"><h3>Neck</h3><p>Looking over your shoulder to park has become a whole-torso event. Long screens and one favourite sleeping side are the usual suspects.</p><button type="button" class="mine">This one</button></article>
+        <article data-area="shoulder"><h3>Shoulder</h3><p>The top shelf, the back seat, the coat sleeve. We look at where in the arc it pinches, and what the shoulder blade is doing meanwhile.</p><button type="button" class="mine">This one</button></article>
+        <article data-area="elbow"><h3>Elbow</h3><p>Kettles, door handles, backhands. Often it is the forearm muscles complaining at the end where they attach.</p><button type="button" class="mine">This one</button></article>
+        <article data-area="wrist"><h3>Wrist and hand</h3><p>Jar lids and long keyboard days. We check grip, movement and whether something further up is involved.</p><button type="button" class="mine">This one</button></article>
+        <article data-area="back"><h3>Lower back</h3><p>Stiff first thing, grumpy after sitting. Most backs like being moved. We find the movements yours will accept today.</p><button type="button" class="mine">This one</button></article>
+        <article data-area="hip"><h3>Hip</h3><p>Socks on, standing on one leg, a long walk home. The hip, the back and the knee all like to blame each other.</p><button type="button" class="mine">This one</button></article>
+        <article data-area="knee"><h3>Knee</h3><p>Stairs going down are the giveaway. We look at the knee, and at the hip and foot that decide what it has to put up with.</p><button type="button" class="mine">This one</button></article>
+        <article data-area="ankle"><h3>Ankle and foot</h3><p>The old sprain that never quite filed its paperwork, or a heel that hates the first step of the day.</p><button type="button" class="mine">This one</button></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tried" id="tried" data-chap="You tried">
+    <div class="wrap">
+      <header class="head">
+        <p class="chap">Meanwhile, at home</p>
+        <h2 class="h2">You tried <em>a few things.</em></h2>
+        <p>Tap the ones you recognise. <b class="tried__count">None yet.</b></p>
+      </header>
+      <div class="flips">
+        <button type="button" class="flip" aria-pressed="false" data-try="ignoring it"><span class="flip__in"><span class="flip__a"><small>Plan A</small>Ignore it</span><span class="flip__b">Worked for a fortnight. A very good fortnight.</span></span></button>
+        <button type="button" class="flip" aria-pressed="false" data-try="a bag of peas"><span class="flip__in"><span class="flip__a"><small>Plan B</small>The frozen peas</span><span class="flip__b">Nice while they were cold. The peas have not recovered.</span></span></button>
+        <button type="button" class="flip" aria-pressed="false" data-try="a stretching video"><span class="flip__in"><span class="flip__a"><small>Plan C</small>A video at midnight</span><span class="flip__b">Twelve stretches, none of them chosen with your body in mind.</span></span></button>
+        <button type="button" class="flip" aria-pressed="false" data-try="a new pillow"><span class="flip__in"><span class="flip__a"><small>Plan D</small>Buying things</span><span class="flip__b">A pillow, a strap, a gadget. One of them is still in its box.</span></span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="chat" id="message" data-chap="The message">
+    <div class="wrap chat__grid">
+      <div class="chat__head">
+        <p class="chap">Thursday, 22:47</p>
+        <h2 class="h2">So you <em>send a message.</em></h2>
+        <p>It does not need to be a good one. Ours get written in bed.</p>
+      </div>
+      <ol class="thread" aria-label="An example message thread">
+        <li class="me">hi, my <span data-a="name">knee</span> has been annoying for weeks</li>
+        <li class="me">tried <span class="tried__list">a few things</span></li>
+        <li class="them">Hello. That sounds tiresome. Does it wake you at night, or is it mostly when you use it?</li>
+        <li class="me">mostly <span data-a="when">on the stairs</span></li>
+        <li class="them">Useful, thank you. Come in comfortable clothes. We will watch you move before anyone touches anything.</li>
+        <li class="me">tuesday?</li>
+        <li class="them">Tuesday, 5.30. See you then.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="door" data-chap="The door" aria-label="Tuesday, 5.30">
+    <div class="door__view">
+      <img src="img/room-1800.webp" srcset="img/room-900.webp 900w, img/room-1800.webp 1800w" sizes="100vw" width="1800" height="2700" alt="A calm, light treatment room" loading="lazy">
+      <div class="door__copy"><p class="chap">Tuesday, 5.30</p><h2>The door is the <em>hardest part.</em></h2></div>
+    </div>
+  </section>
+
+  <section class="move" id="move" data-chap="Moving">
+    <div class="wrap">
+      <header class="head">
+        <p class="chap">The first ten minutes</p>
+        <h2 class="h2">We watch <em>you move.</em></h2>
+        <p>Try these where you are, gently, and say how each one goes. Stop if anything is sharp.</p>
+      </header>
+      <ol class="tests">
+        <li data-test="reach"><span class="tests__n">1</span><h3>Reach for the ceiling</h3><p>Both arms, slowly, elbows long.</p><div class="ans"><button type="button" data-v="easy" aria-pressed="false">Easy</button><button type="button" data-v="catches" aria-pressed="false">It catches</button></div></li>
+        <li data-test="squat"><span class="tests__n">2</span><h3>Half a squat</h3><p>As if the chair is further back than you thought.</p><div class="ans"><button type="button" data-v="easy" aria-pressed="false">Easy</button><button type="button" data-v="catches" aria-pressed="false">It catches</button></div></li>
+        <li data-test="turn"><span class="tests__n">3</span><h3>Look behind you</h3><p>Feet still, turn left, then right.</p><div class="ans"><button type="button" data-v="easy" aria-pressed="false">Easy</button><button type="button" data-v="catches" aria-pressed="false">It catches</button></div></li>
+      </ol>
+      <p class="tests__out" role="status">Pick an answer and we will write it down.</p>
+    </div>
+  </section>
+
+  <section class="hands" data-chap="Hands on">
+    <div class="wrap">
+      <header class="head">
+        <p class="chap">Then, the couch</p>
+        <h2 class="h2">Hands on, <em>talking as we go.</em></h2>
+      </header>
+      <article class="treat">
+        <figure><img src="img/shoulder-900.webp" width="900" height="600" alt="A therapist working on a patient's shoulder" loading="lazy"></figure>
+        <div><h3>Soft tissue work</h3><p>Slow pressure where things have tightened up around the sore spot. You set how firm.</p></div>
+      </article>
+      <article class="treat">
+        <figure><img src="img/neck-900.webp" width="900" height="600" alt="A therapist's hands supporting a patient's neck and head" loading="lazy"></figure>
+        <div><h3>Joint movement</h3><p>Gentle, repeated movement of a stiff joint, checked against what you could do ten minutes earlier.</p></div>
+      </article>
+      <article class="treat">
+        <figure><img src="img/stretch-900.webp" width="900" height="600" alt="A person doing a slow stretch on an exercise mat" loading="lazy"></figure>
+        <div><h3>Exercises you will actually do</h3><p>We do them together first. If one feels silly in your living room, say so and we will swap it.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="notes" id="notes" data-chap="Your notes">
+    <div class="wrap notes__grid">
+      <div>
+        <p class="chap">Before you leave</p>
+        <h2 class="h2">One page, <em>in plain words.</em></h2>
+        <p>This one filled itself in from what you tapped on the way down. Change an answer above and it changes too.</p>
+      </div>
+      <div class="sheet" aria-live="polite">
+        <p class="sheet__top"><span>Plumbline</span><span>Visit one</span></p>
+        <dl>
+          <div><dt>Where</dt><dd data-a="name">knee</dd></div>
+          <div><dt>Worst on</dt><dd data-a="when">on the stairs</dd></div>
+          <div><dt>Already tried</dt><dd class="tried__list">a few things</dd></div>
+          <div><dt>Reaching up</dt><dd data-note="reach">not checked</dd></div>
+          <div><dt>Squatting</dt><dd data-note="squat">not checked</dd></div>
+          <div><dt>Turning</dt><dd data-note="turn">not checked</dd></div>
+        </dl>
+        <p class="sheet__plan">This week</p>
+        <ol class="sheet__list"></ol>
+        <p class="sheet__sign">See you in a week.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="week" id="week" data-chap="Next week">
+    <div class="wrap">
+      <header class="head">
+        <p class="chap">Wednesday to Tuesday</p>
+        <h2 class="h2">The week <em>after.</em></h2>
+        <p>Tap each day you would manage your three things. Nobody is marking it.</p>
+      </header>
+      <div class="days" role="group" aria-label="Days you managed it">
+        <button type="button" aria-pressed="false">Wed</button><button type="button" aria-pressed="false">Thu</button><button type="button" aria-pressed="false">Fri</button><button type="button" aria-pressed="false">Sat</button><button type="button" aria-pressed="false">Sun</button><button type="button" aria-pressed="false">Mon</button><button type="button" aria-pressed="false">Tue</button>
+      </div>
+      <div class="days__bar" aria-hidden="true"><i></i></div>
+      <p class="days__msg" role="status">Seven blank days. Start anywhere.</p>
+    </div>
+  </section>
+
+  <section class="faq" data-chap="Questions">
+    <div class="wrap faq__grid">
+      <h2 class="h2">Things people <em>ask at the door.</em></h2>
+      <div>
+        <details><summary>What should I wear?</summary><p>Something you can move in. Shorts for knees and hips, a vest or loose top for shoulders.</p></details>
+        <details><summary>Do I need to be referred?</summary><p>No. If it turns out you need to see a doctor, we will say so and tell you why.</p></details>
+        <details><summary>Will it hurt?</summary><p>Some pressure can be tender. You can ask us to ease off or stop at any point.</p></details>
+        <details><summary>How long is a visit?</summary><p>Allow forty-five minutes for the first one and half an hour after that.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="words" data-chap="Questions" aria-label="What patients say">
+    <div class="wrap quotes">
+      <figure><blockquote>&ldquo;Watched me walk up and down the corridor twice and said, there it is.&rdquo;</blockquote><figcaption>Hannah R.</figcaption></figure>
+      <figure><blockquote>&ldquo;Three exercises on one sheet of paper. It is on the kettle.&rdquo;</blockquote><figcaption>Owen P.</figcaption></figure>
+      <figure><blockquote>&ldquo;Nobody told me off for the frozen peas.&rdquo;</blockquote><figcaption>Meera S.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="booking" id="book" data-chap="Book">
+    <div class="wrap booking__grid">
+      <div>
+        <p class="chap">Your turn</p>
+        <h2 class="h2">The next chapter <em>is Tuesday.</em></h2>
+        <p>Send the short version. We have already started your notes.</p>
+      </div>
+      <form class="form" novalidate>
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone or email<input name="contact" autocomplete="email" required></label>
+        <label class="form__wide">Where it hurts
+          <select name="area"><option value="neck">Neck</option><option value="shoulder">Shoulder</option><option value="elbow">Elbow</option><option value="wrist">Wrist or hand</option><option value="back">Lower back</option><option value="hip">Hip</option><option value="knee" selected>Knee</option><option value="ankle">Ankle or foot</option></select>
+        </label>
+        <button class="btn form__wide" type="submit">Send</button>
+        <p class="form__ok form__wide" role="status" hidden>Thanks. We will reply with times.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="plumb" aria-hidden="true"><span class="plumb__line"></span><svg class="plumb__bob" viewBox="0 0 40 70"><path d="M17 0h6v10h6l3 8h-4v8L20 68 12 26v-8H8l3-8h6z"/></svg></div>
+  <div class="wrap foot__grid">
+    <div class="foot__l"><h3>Find us</h3><p>22 Ropewalk Passage<br>Bristol</p></div>
+    <div class="foot__r"><h3>Call</h3><p><a href="tel:+441174960316">0117 496 0316</a></p></div>
+    <div class="foot__l"><h3>Open</h3><p>Mon to Fri, 8 to 7<br>Saturday, 9 to 1</p></div>
+    <div class="foot__r"><h3>Back through</h3><p><a href="#where">Where it hurts</a><br><a href="#notes">Your notes</a><br><a href="#top">The beginning</a></p></div>
+  </div>
+  <p class="foot__name">Plumbline <em>Pain and Injury</em></p>
+  <p class="foot__small">&copy; <span class="yr">2026</span> Plumbline</p>
+</footer>
+
+<div class="bar" aria-label="Quick actions">
+  <a href="tel:+441174960316">Call</a>
+  <a class="bar__main" href="#book">Book a visit</a>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="main.js"></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

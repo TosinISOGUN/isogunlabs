@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Stemhollow, flowers by the stem, Porto</title>
+<meta name="description" content="Pull your stems from the bucket, watch the bouquet arrange itself, wrap it, tie it and send it across Porto.">
+<meta name="theme-color" content="#e8ece2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/karla-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm'); else if (!location.hash) document.documentElement.classList.add('wrapped');</script>
+</head>
+<body>
+
+<div class="parcel" aria-hidden="true">
+  <i class="flap f-l"></i><i class="flap f-r"></i><i class="flap f-t"></i><i class="flap f-b"></i>
+  <span class="twine t-h"></span><span class="twine t-v"></span>
+  <span class="parcel-tag"><b>Stemhollow</b><em>for you</em></span>
+</div>
+
+<header class="top">
+  <a class="mark" href="#bench">Stemhollow</a>
+  <nav aria-label="Sections">
+    <a href="#wrap">Wrap</a>
+    <a href="#home">At home</a>
+    <a href="#season">In season</a>
+    <a href="#shop">The shop</a>
+  </nav>
+  <a class="hands" href="#wrap"><span class="hands-n" id="topN">0</span><span class="hands-w">in your hands</span><b id="topSum">€0.00</b></a>
+</header>
+
+<main>
+
+<section class="bench" id="bench" aria-labelledby="h1">
+  <div class="bench-copy">
+    <h1 id="h1">Pick the stems.<br>We tie the rest.</h1>
+    <p>Tap a bucket. The flower walks into your bouquet and finds its own place. Drag the bouquet to turn it.</p>
+    <div class="tally">
+      <p class="tally-line" aria-live="polite"><b id="count">0 stems</b><span id="sum">€0.00</span></p>
+      <ul id="chips" class="chips"></ul>
+      <div class="tally-acts">
+        <button type="button" class="btn" id="surprise">Surprise me</button>
+        <button type="button" class="link" id="empty">Start again</button>
+        <a class="link" href="#wrap">Wrap it</a>
+      </div>
+    </div>
+  </div>
+  <div class="bench-stage" id="heroStage" role="group" aria-label="Your bouquet. Drag to turn it, tap a flower to put it back."></div>
+  <div class="shelf">
+    <ul class="buckets" id="buckets"></ul>
+  </div>
+</section>
+
+<section class="say">
+  <p class="lit">A bouquet is a row of small decisions. Which one leads, which one leans, how much green, where the paper folds. Most of the good ones happen standing at the bench with wet hands.</p>
+</section>
+
+<section class="wrap" id="wrap" aria-labelledby="h-wrap">
+  <div class="wrap-stage" id="wrapStage"></div>
+  <div class="wrap-side">
+    <h2 id="h-wrap">Now dress it</h2>
+    <fieldset>
+      <legend>Paper</legend>
+      <div class="swatches" id="papers"></div>
+    </fieldset>
+    <fieldset>
+      <legend>Ribbon</legend>
+      <div class="swatches" id="ribbons"></div>
+    </fieldset>
+    <button type="button" class="tie" id="tie">
+      <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19"/><circle class="tie-fill" cx="22" cy="22" r="19" pathLength="1"/></svg>
+      <span id="tieLabel">Press and hold to tie the bow</span>
+    </button>
+    <label class="note">A line for the card
+      <input id="note" type="text" maxlength="60" placeholder="Come round on Sunday" autocomplete="off">
+    </label>
+  </div>
+</section>
+
+<section class="ride" id="ride" aria-label="From the bench to the door">
+  <div class="ride-pin">
+    <div class="sky"></div>
+    <div class="town far" id="townFar"></div>
+    <div class="town near" id="townNear"></div>
+    <div class="road"></div>
+    <div class="bike" id="bike">
+      <div class="basket-load" id="bikeStage"></div>
+      <svg class="bike-svg" viewBox="0 0 420 250" aria-hidden="true">
+        <g class="wheel" data-cx="80" data-cy="175"><circle cx="80" cy="175" r="66"/><path d="M14 175H146M80 109V241M33 128l94 94M127 128l-94 94"/></g>
+        <g class="wheel" data-cx="320" data-cy="175"><circle cx="320" cy="175" r="66"/><path d="M254 175H386M320 109V241M273 128l94 94M367 128l-94 94"/></g>
+        <path class="frame" d="M80 175L150 90H262L192 175ZM150 90L192 175M262 90L320 175M262 90L250 52H282M150 90L140 64"/>
+        <path class="saddle" d="M118 62h46"/>
+        <circle class="crank" cx="192" cy="175" r="17"/>
+        <path class="crate" d="M282 74h106l-10 52h-86Z M300 74l4 52 M326 74v52 M352 74l-3 52 M371 74l-5 52 M287 100h96"/>
+      </svg>
+    </div>
+    <ol class="stops" id="stops">
+      <li><b>At the bench</b>The stems get a fresh cut and a wet wrap round their feet.</li>
+      <li><b>Down to the river</b>Upright in the crate, paper pulled high against the wind.</li>
+      <li><b>Up the stairs</b>Third floor, no lift. We have good knees.</li>
+      <li><b>At the door</b>Card on top, so it gets read first.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="home" id="home" aria-labelledby="h-home">
+  <div class="home-side">
+    <h2 id="h-home">Nine days on your table</h2>
+    <p>Drag through the week and watch what they do. Then look after them.</p>
+    <label class="days">Day <output id="dayOut">1</output>
+      <input id="day" type="range" min="1" max="9" value="1" step="1">
+    </label>
+    <p class="day-note" id="dayNote" aria-live="polite"></p>
+    <div class="care">
+      <button type="button" class="btn" id="trim">Trim the stems</button>
+      <button type="button" class="btn" id="water">Change the water</button>
+    </div>
+    <div class="vases" id="vases" role="group" aria-label="Choose a vase"></div>
+  </div>
+  <div class="home-stage" id="homeStage"></div>
+</section>
+
+<section class="season" id="season" aria-labelledby="h-season">
+  <div class="season-head">
+    <h2 id="h-season">What is usually on the bench</h2>
+    <p>Turn the wheel. Tap a flower to take it with you.</p>
+  </div>
+  <div class="dial-wrap">
+    <div class="dial" id="dial"></div>
+    <div class="dial-mid">
+      <p class="dial-month" id="month">May</p>
+      <p class="dial-note" id="monthNote"></p>
+    </div>
+  </div>
+  <ul class="in-season" id="inSeason"></ul>
+</section>
+
+<section class="ready" aria-labelledby="h-ready">
+  <h2 id="h-ready">Or take one we tied earlier</h2>
+  <ul class="ready-row" id="ready"></ul>
+</section>
+
+<section class="shop" id="shop" aria-labelledby="h-shop">
+  <div class="shop-pics">
+    <figure class="p1"><img src="img/shop-buckets.webp" alt="Sunflowers and dried stems in crates outside a flower shop" loading="lazy" width="900" height="1125"></figure>
+    <figure class="p2"><img src="img/shop-hands.webp" alt="Hands arranging pink flowers on a wooden bench" loading="lazy" width="900" height="600"></figure>
+    <figure class="p3"><img src="img/shop-tulips.webp" alt="Tulips and twine laid out on a table" loading="lazy" width="900" height="600"></figure>
+  </div>
+  <div class="shop-text">
+    <h2 id="h-shop">A wet floor and an open door</h2>
+    <p>14 Travessa do Ramo, Porto. Buckets go out when the shutter goes up. Come and point at things.</p>
+    <dl>
+      <div><dt>Tuesday to Friday</dt><dd>9:00 to 19:00</dd></div>
+      <div><dt>Saturday</dt><dd>9:00 to 17:00</dd></div>
+      <div><dt>Sunday</dt><dd>10:00 to 13:00</dd></div>
+      <div><dt>Monday</dt><dd>Closed, we are at the market</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="tags" aria-label="What people say">
+  <figure class="tag"><blockquote>I said "something yellow" and they asked who it was for before they touched a bucket.</blockquote><figcaption>Rita M.</figcaption></figure>
+  <figure class="tag"><blockquote>The card was in real handwriting. My mother kept it on the fridge.</blockquote><figcaption>Helen A.</figcaption></figure>
+  <figure class="tag"><blockquote>Three stems, no fuss, wrapped like it was thirty.</blockquote><figcaption>Tiago P.</figcaption></figure>
+</section>
+
+<section class="send" id="send" aria-labelledby="h-send">
+  <div class="send-stage" id="sendStage"></div>
+  <div class="send-side">
+    <h2 id="h-send">Who is it going to?</h2>
+    <form id="form">
+      <label>Their name<input id="to" type="text" maxlength="30" autocomplete="off" placeholder="Marta"></label>
+      <fieldset>
+        <legend>When</legend>
+        <div class="seg"><label><input type="radio" name="when" value="today" checked><span>Today</span></label><label><input type="radio" name="when" value="tomorrow"><span>Tomorrow</span></label><label><input type="radio" name="when" value="Saturday"><span>Saturday</span></label></div>
+      </fieldset>
+      <fieldset>
+        <legend>How</legend>
+        <div class="seg"><label><input type="radio" name="how" value="bike" checked><span>By bike</span></label><label><input type="radio" name="how" value="counter"><span>I will collect</span></label></div>
+      </fieldset>
+      <button type="submit" class="btn big">Send it</button>
+    </form>
+    <div class="slip" id="slip" hidden>
+      <div class="slip-paper">
+        <p class="slip-head">Stemhollow</p>
+        <p id="slipTo"></p>
+        <ul id="slipList"></ul>
+        <p class="slip-total"><span>Total, paid on the day</span><b id="slipTotal"></b></p>
+        <p class="slip-note" id="slipNote"></p>
+      </div>
+      <button type="button" class="link" id="again">Make another</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="packet-foot">
+  <div class="packet" id="packet">
+    <div class="packet-tear"><span>tear here</span></div>
+    <p class="packet-name">Stemhollow</p>
+    <p class="packet-sub">Cut flowers &amp; a few good seeds</p>
+    <img src="img/gerbera.webp" alt="" width="520" height="516" loading="lazy">
+    <dl class="packet-rows">
+      <div><dt>Sow</dt><dd><a href="#bench">at the bench</a></dd></div>
+      <div><dt>Water</dt><dd><a href="#home">every other day</a></dd></div>
+      <div><dt>Season</dt><dd><a href="#season">all of them</a></dd></div>
+      <div><dt>Plant out</dt><dd><a href="#shop">14 Travessa do Ramo</a></dd></div>
+    </dl>
+    <button type="button" class="shake" id="shake">Shake the packet</button>
+  </div>
+  <p class="foot-line">© 2026 Stemhollow, Porto</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="bouquet.js" defer></script>
+<script src="main.js" defer></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

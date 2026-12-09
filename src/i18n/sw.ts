@@ -44,7 +44,7 @@ export const sw: Dict = {
     ogDescription: 'Studio ya teknolojia kwa kampuni changa, biashara na chapa: tovuti, programu za wavuti na programu za Atlassian Marketplace, zinazosanifiwa na kujengwa kuanzia mwanzo hadi mwisho.',
     h1: 'Tunaunda|tovuti',
     h1em: 'zinazofika hewani.',
-    sub: 'Usanifu na uundaji wa tovuti kwa chapa nchini Tanzania, Kenya, Marekani, Kanada, Uingereza, Ulaya na Nigeria.',
+    sub: 'Usanifu na uundaji wa tovuti kwa chapa nchini Marekani, Kanada, Uingereza, Ulaya na Nigeria.',
     logos: 'Teknolojia tunazofanya nazo kazi',
     servicesH2: 'Usanifu wa tovuti, programu za wavuti na maduka ya mtandaoni',
     servicesLead: 'Kuanzia tovuti yako ya kwanza hadi programu inayofanya kazi, studio moja inashughulikia usanifu, msimbo na uzinduzi.',

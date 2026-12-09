@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ninth Hour Ramen, Fitzroy</title>
+<meta name="description" content="Watch the broth cook for nine hours, pull the noodles, build a bowl and slurp it.">
+<meta name="theme-color" content="#f3ead9">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/reggae-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/zen-kaku-gothic-new-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/bowl.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm'); else if (!location.hash) document.documentElement.classList.add('lidded');</script>
+</head>
+<body>
+
+<div class="lid-screen" aria-hidden="true"><div class="lid"><i></i><span>Ninth Hour</span></div></div>
+
+<header class="top">
+  <a class="mark" href="#top">Ninth Hour</a>
+  <nav aria-label="Sections"><a href="#broth">Broth</a><a href="#pull">Noodles</a><a href="#build">Your bowl</a><a href="#visit">Visit</a></nav>
+  <a class="btn small" href="#visit">Get a ticket</a>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h1">
+  <h1 id="h1"><span>Nine hours.</span><span>One bowl.</span></h1>
+  <div class="hero-bowl" id="heroBowl">
+    <img src="img/bowl.webp" alt="A bowl of ramen seen from above, with pork, a soft egg, greens and noodles" width="900" height="900" id="spin" draggable="false">
+    <canvas class="steam" id="steam" width="600" height="700" aria-hidden="true"></canvas>
+  </div>
+  <p class="hero-note">Give the bowl a spin. Then scroll and make your own.</p>
+</section>
+
+<section class="broth" id="broth" aria-labelledby="h-br">
+  <div class="br-pin">
+    <div class="br-copy">
+      <h2 id="h-br">Hour <output id="hour">1</output></h2>
+      <p id="hourNote" aria-live="polite">Bones in cold water. Nothing to see yet.</p>
+      <label class="hour-slide">Move the clock<input type="range" id="clock" min="1" max="9" step="0.05" value="1" aria-label="Hour of cooking"></label>
+    </div>
+    <svg class="pot" id="pot" viewBox="0 0 500 500" role="img" aria-label="A stock pot seen from above, turning from clear water to creamy broth">
+      <circle cx="250" cy="250" r="240" fill="#8d9296"/>
+      <circle cx="250" cy="250" r="222" fill="#c9cdd0"/>
+      <circle cx="250" cy="250" r="204" fill="#5b6064"/>
+      <circle id="liquid" cx="250" cy="250" r="196" fill="#7b8d92"/>
+      <g id="bits"></g>
+      <g id="bubbles"></g>
+      <path class="clock-ring" id="ring" fill="none"/>
+    </svg>
+  </div>
+</section>
+
+<section class="pull" id="pull" aria-labelledby="h-pl">
+  <h2 id="h-pl">Pull and fold</h2>
+  <p>Drag the dough apart, let go, and it folds. Every fold doubles the noodles.</p>
+  <canvas id="dough" width="1200" height="520" role="img" aria-label="A rope of noodle dough between two hands"></canvas>
+  <p class="strands" aria-live="polite"><b id="strands">1</b> <span id="strandWord">strand</span></p>
+  <p id="pullNote">One fat rope. Start pulling.</p>
+  <div class="row"><button type="button" class="btn" id="fold">Fold it for me</button><button type="button" class="link" id="redough">Fresh dough</button></div>
+</section>
+
+<section class="photo-break">
+  <img src="img/kitchen.webp" alt="A steaming ramen kitchen with noodle baskets and stacked bowls" loading="lazy" width="1400" height="2100">
+  <p>The kettle has not been cold since we opened.</p>
+</section>
+
+<section class="build" id="build" aria-labelledby="h-bd">
+  <div class="bd-controls">
+    <h2 id="h-bd">Your bowl</h2>
+    <fieldset><legend>Broth</legend><div id="broths"></div></fieldset>
+    <fieldset><legend>Noodles</legend><div id="firm"></div></fieldset>
+    <fieldset><legend>Toppings</legend><div id="tops"></div></fieldset>
+    <label class="heat">Chilli<input type="range" id="heat" min="0" max="5" value="1" aria-label="Chilli heat"><output id="heatName">A whisper</output></label>
+  </div>
+  <div class="bd-bowl">
+    <svg id="bowl" viewBox="0 0 600 600" role="img" aria-label="Your bowl so far"></svg>
+    <p class="order-name"><b id="bowlName"></b><span id="bowlPrice"></span></p>
+  </div>
+</section>
+
+<section class="slurp" aria-labelledby="h-sl">
+  <h2 id="h-sl">Now slurp it</h2>
+  <p>Loudly. It is the polite thing to do here.</p>
+  <div class="slurp-stage">
+    <svg id="eatBowl" viewBox="0 0 600 600" role="img" aria-label="Your bowl being eaten"></svg>
+    <svg class="sticks" id="sticks" viewBox="0 0 300 400" aria-hidden="true"><g id="lift"></g><path d="M150 190L290 -20M130 205L300 40" stroke="#7a3e1d" stroke-width="11" stroke-linecap="round"/></svg>
+  </div>
+  <p class="slurp-note" id="slurpNote" aria-live="polite">Steaming. Go.</p>
+  <div class="row"><button type="button" class="btn" id="slurp">Slurp</button><button type="button" class="link" id="kaedama">Kaedama: more noodles</button></div>
+</section>
+
+<section class="menu" aria-labelledby="h-mn">
+  <h2 id="h-mn">On the wall</h2>
+  <ul class="tags">
+    <li><b>Tonkotsu</b><span>pork, nine hours</span><em>A$22</em></li>
+    <li><b>Shoyu</b><span>chicken and soy</span><em>A$20</em></li>
+    <li><b>Miso</b><span>red miso, corn, butter</span><em>A$21</em></li>
+    <li><b>Garden</b><span>mushroom and kombu</span><em>A$19</em></li>
+    <li><b>Gyoza</b><span>five, crisp side down</span><em>A$11</em></li>
+    <li><b>Highball</b><span>very cold</span><em>A$12</em></li>
+  </ul>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="h-vs">
+  <figure class="tall"><img src="img/street.webp" alt="A ramen shop front lit up on a night street" loading="lazy" width="1400" height="2488"></figure>
+  <div class="vs-copy">
+    <h2 id="h-vs">Fourteen stools. Take a ticket.</h2>
+    <p>No bookings. Press the button, hold your place, come when your number is close.</p>
+    <div class="machine">
+      <p class="screen">Now serving <b id="serving">41</b></p>
+      <button type="button" class="btn" id="ticketBtn">Print my ticket</button>
+      <div class="slot"><div class="ticket" id="ticket" aria-live="polite"></div></div>
+    </div>
+    <figure><img src="img/counter.webp" alt="People eating at a narrow ramen counter" loading="lazy" width="1400" height="1026"></figure>
+  </div>
+</section>
+
+<section class="sleeves" aria-label="What regulars say">
+  <figure><blockquote>I drank the broth from the bowl and made eye contact with nobody.</blockquote><figcaption>Mei L.</figcaption></figure>
+  <figure><blockquote>The egg. I have tried at home. It is not the same egg.</blockquote><figcaption>Jordan K.</figcaption></figure>
+  <figure><blockquote>Came in from the rain. Left in a T-shirt.</blockquote><figcaption>Arun V.</figcaption></figure>
+</section>
+
+</main>
+
+<footer class="empty">
+  <p class="empty-lead">Finish your bowl.</p>
+  <div class="empty-bowl">
+    <div class="inside">
+      <p class="thanks">Thank you,<br>come again</p>
+      <p>17 Lantern Lane, Fitzroy<br>Wed to Sun, 12 till 10<br>(03) 7010 4821<br>hello@ninthhour.example</p>
+      <p><a href="#top">Another bowl</a></p>
+      <div class="soup" id="soup" aria-hidden="true"></div>
+    </div>
+  </div>
+  <p class="small">© 2026 Ninth Hour Ramen</p>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="main.js" defer></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

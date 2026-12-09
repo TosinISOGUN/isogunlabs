@@ -45,7 +45,7 @@ export const en = {
     ogDescription: 'A tech studio for startups, businesses and brands: websites, web apps and Atlassian Marketplace apps, designed and built end to end.',
     h1: 'We build|websites',
     h1em: 'that ship.',
-    sub: 'Web design and development for brands in the USA, Canada, the UK, Europe, Nigeria, Kenya and Tanzania.',
+    sub: 'Web design and development for brands in the USA, Canada, the UK, Europe and Nigeria.',
     logos: 'Technology we build with',
     servicesH2: 'Web design, web apps and online stores',
     servicesLead: 'From a first website to a production app, one studio handles the design, the code and the launch.',

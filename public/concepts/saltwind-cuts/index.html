@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saltwind Cuts, Fremantle</title>
+<meta name="description" content="Saltwind Cuts is a hair salon on Gullwing Lane in Fremantle. Cuts, colour, soft waves and smoothing for hair that lives by the sea.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fff4e6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/syne-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-900.webp" media="(max-width: 699px)">
+<link rel="preload" as="image" href="img/hero-1800.webp" media="(min-width: 700px)">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="nav__logo" href="#top" aria-label="Saltwind Cuts home">Saltwind<span>Cuts</span></a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#chair">The chair</a>
+    <a href="#menu-list">Menu</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="btn btn--coral btn--sm nav__book" href="#visit">Book a chair</a>
+  <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="#chair">The chair</a>
+    <a href="#menu-list">Menu</a>
+    <a href="#words">Regulars</a>
+    <a href="#visit">Visit</a>
+  </nav>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero__box">
+      <picture>
+        <source media="(max-width: 699px)" srcset="img/hero-900.webp">
+        <img class="hero__img" src="img/hero-1800.webp" width="1800" height="1200" alt="A woman by a grey sea, her long hair blown up by the wind" fetchpriority="high">
+      </picture>
+      <div class="hero__tiles" aria-hidden="true"></div>
+      <div class="hero__shade"></div>
+      <div class="hero__copy">
+        <p class="hero__place">Hair salon / Fremantle</p>
+        <h1 class="hero__title">Cuts for<br>salty hair.</h1>
+      </div>
+      <div class="sticker" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="ring" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs><text><textPath href="#ring">walk-ins saturday &middot; gullwing lane &middot; </textPath></text></svg>
+        <span>&#9986;</span>
+      </div>
+    </div>
+    <div class="hero__under">
+      <p class="hero__text">A bright little salon two streets from the water. Cuts, colour and soft waves for hair that lives in sun, salt and wind.</p>
+      <a class="btn btn--coral" href="#visit">Book a chair</a>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee__track"><span>Cuts</span><i>&#10042;</i><span>Colour</span><i>&#10042;</i><span>Soft waves</span><i>&#10042;</i><span>Smoothing</span><i>&#10042;</i><span>Fringe trims</span><i>&#10042;</i><span>Cuts</span><i>&#10042;</i><span>Colour</span><i>&#10042;</i><span>Soft waves</span><i>&#10042;</i><span>Smoothing</span><i>&#10042;</i><span>Fringe trims</span><i>&#10042;</i></div></div>
+
+  <section class="chair" id="chair" aria-label="Recent cuts and colours">
+    <div class="chair__trail" aria-hidden="true"></div>
+    <div class="chair__copy">
+      <p class="chair__kicker">The chair, lately</p>
+      <h2 class="chair__title">Move<br>through our<br>chair.</h2>
+      <p class="chair__hint"><span class="hint--fine">Move your mouse around</span><span class="hint--touch">Drag a finger across</span></p>
+    </div>
+  </section>
+
+  <section class="list" id="menu-list">
+    <div class="wrap">
+      <div class="list__head">
+        <h2 class="h2">The menu</h2>
+        <p class="list__note">Every visit starts with ten minutes of talking about your hair and how you actually wear it.</p>
+      </div>
+      <ol class="items">
+        <li class="item"><span class="item__n">01</span><div><h3>Cuts</h3><p>Wet cuts, dry cuts for curls and waves, and quick fringe trims between visits.</p></div><span class="item__t">45 to 75 min</span></li>
+        <li class="item"><span class="item__n">02</span><div><h3>Colour</h3><p>Glosses, soft highlights and herbal colour for people who want to keep things gentle.</p></div><span class="item__t">1 to 3 hrs</span></li>
+        <li class="item"><span class="item__n">03</span><div><h3>Soft waves</h3><p>A modern perm with a loose, beachy bend. We test a strand first and talk you through the care.</p></div><span class="item__t">2 to 3 hrs</span></li>
+        <li class="item"><span class="item__n">04</span><div><h3>Smoothing</h3><p>Takes the frizz out of humid days while keeping movement. Not poker straight unless you ask.</p></div><span class="item__t">2 to 4 hrs</span></li>
+        <li class="item"><span class="item__n">05</span><div><h3>Treatments</h3><p>Masks and a slow scalp massage after a summer of sun and swimming.</p></div><span class="item__t">30 min</span></li>
+        <li class="item"><span class="item__n">06</span><div><h3>Little ones</h3><p>Quick, calm cuts for kids, with a seat by the window and no rush.</p></div><span class="item__t">20 min</span></li>
+      </ol>
+      <img class="list__sticker" src="img/tools-900.webp" width="900" height="600" alt="" loading="lazy" aria-hidden="true">
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="wrap how__grid">
+      <figure class="how__fig how__fig--a"><img src="img/cut-900.webp" width="900" height="600" alt="Scissors and a wooden comb working through long copper hair" loading="lazy"></figure>
+      <div class="how__copy">
+        <p class="eyebrow">How a visit goes</p>
+        <h2 class="h2">Talk, cut,<br>walk out windy.</h2>
+        <ol class="how__steps">
+          <li><b>Talk.</b> How you wear it, how long you have in the morning, what the sea does to it.</li>
+          <li><b>Cut.</b> Slowly, dry where it helps, with a look in the mirror before anything short.</li>
+          <li><b>Walk out.</b> We show you how to finish it at home in five minutes with your fingers.</li>
+        </ol>
+      </div>
+      <figure class="how__fig how__fig--b"><img src="img/waves-900.webp" width="900" height="1350" alt="A woman spinning, her curly hair flying out" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="words" id="words" aria-label="What regulars say">
+    <div class="wrap words__grid">
+      <figure class="q q--a">
+        <blockquote>&ldquo;First haircut that still looks right after a swim at Bathers.&rdquo;</blockquote>
+        <figcaption><span class="av">JM</span>Jess M.</figcaption>
+      </figure>
+      <figure class="q q--b">
+        <blockquote>&ldquo;They asked how long I spend on my hair in the morning. The answer was zero, and they cut for zero.&rdquo;</blockquote>
+        <figcaption><span class="av">TN</span>Tom N.</figcaption>
+      </figure>
+      <figure class="q q--c">
+        <blockquote>&ldquo;My curls were cut dry, curl by curl. I did not know that was a thing.&rdquo;</blockquote>
+        <figcaption><span class="av">AW</span>Amara W.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 class="h2">Pull up<br>a chair.</h2>
+        <dl class="facts">
+          <div><dt>Where</dt><dd>9 Gullwing Lane, Fremantle WA</dd></div>
+          <div><dt>Hours</dt><dd>Tuesday to Saturday, 9am to 6pm. Thursday until 8pm.</dd></div>
+          <div><dt>Walk-ins</dt><dd>Saturday mornings, for cuts and fringe trims</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+61855502381">(08) 5550 2381</a></dd></div>
+        </dl>
+        <img class="visit__img" src="img/room-900.webp" width="900" height="1200" alt="A salon chair by a sunny window and a brick wall" loading="lazy">
+      </div>
+      <form class="form" novalidate>
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>What are we doing
+          <select name="service"><option>Cut</option><option>Colour</option><option>Soft waves</option><option>Smoothing</option><option>Treatment</option><option>Little one's cut</option><option>Not sure, let's talk</option></select>
+        </label>
+        <label>Your hair right now
+          <select name="hair"><option>Straight</option><option>Wavy</option><option>Curly</option><option>Coily</option><option>It changes daily</option></select>
+        </label>
+        <button class="btn btn--coral" type="submit">Ask for a chair</button>
+        <p class="form__ok" role="status" hidden>Lovely. We will text you a time.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__word" aria-hidden="true">Saltwind</p>
+  <svg class="foot__wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q 50 0 100 20 T 200 20 T 300 20 T 400 20 T 500 20 T 600 20 T 700 20 T 800 20 T 900 20 T 1000 20 T 1100 20 T 1200 20 T 1300 20 T 1400 20"/></svg>
+  <div class="wrap foot__row">
+    <p>&copy; <span class="yr">2026</span> Saltwind Cuts</p>
+    <p>9 Gullwing Lane, Fremantle</p>
+    <p><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+<div class="bar" aria-label="Quick actions">
+  <a href="tel:+61855502381">Call</a>
+  <a class="bar__main" href="#visit">Book</a>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="main.js"></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

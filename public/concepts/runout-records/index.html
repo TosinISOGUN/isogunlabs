@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Runout Records, Detroit</title>
+<meta name="description" content="Drop the needle, dig the crates, clean a dusty record and cut your own groove.">
+<meta name="theme-color" content="#f2e6cc">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bungee-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sometype-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm'); else if (!location.hash) document.documentElement.classList.add('sleeved');</script>
+</head>
+<body>
+
+<div class="sleeve-screen" aria-hidden="true"><div class="big-sleeve"><b>Runout</b><span>Side A</span></div></div>
+
+<header class="top">
+  <a class="mark" href="#top">Runout</a>
+  <nav aria-label="Sections"><a href="#crate">Dig</a><a href="#clean">Clean</a><a href="#cut">Cut</a><a href="#visit">Visit</a></nav>
+  <button type="button" class="sound" id="sound" aria-pressed="false">Sound off</button>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-copy">
+    <h1 id="h1">Drop <br>the <br>needle</h1>
+    <p id="deckHint">Tap the arm to play. Drag the record to scratch.</p>
+    <p class="now"><span>Now on the deck</span><b id="nowTitle" aria-live="polite"></b><em id="nowArtist"></em></p>
+  </div>
+  <div class="deck">
+    <div class="platter">
+      <div class="record" id="record"><div class="label" id="label"></div></div>
+    </div>
+    <button type="button" class="arm" id="arm" aria-pressed="false" aria-label="Move the needle onto the record"><i></i></button>
+    <canvas id="scope" width="600" height="90" aria-hidden="true"></canvas>
+  </div>
+</section>
+
+<section class="crate" id="crate" aria-labelledby="h-cr">
+  <h2 id="h-cr">Dig the crate</h2>
+  <p>Flip through with the arrows, a swipe or your keyboard. Pull one out and it goes on the deck.</p>
+  <div class="bin" id="bin" tabindex="0" role="group" aria-label="Crate of records"></div>
+  <p class="tag" id="tag" aria-live="polite"></p>
+  <div class="row">
+    <button type="button" class="btn light" id="back">Back</button>
+    <button type="button" class="btn" id="pull">Pull it out</button>
+    <button type="button" class="btn light" id="fwd">Next</button>
+  </div>
+  <p class="keepers" id="keepers" aria-live="polite">Your pile is empty.</p>
+</section>
+
+<section class="photo-break">
+  <img src="img/shop.webp" alt="A record shop with a red neon sign and shelves to the ceiling" loading="lazy" width="1400" height="934">
+  <p>Smells like cardboard and good decisions.</p>
+</section>
+
+<section class="clean" id="clean" aria-labelledby="h-cl">
+  <div>
+    <h2 id="h-cl">Forty years of dust</h2>
+    <p>Hold the cloth on the record and go with the grooves. Turn the sound on and hear the crackle leave.</p>
+    <p class="grade">Grade <b id="grade">Poor</b></p>
+    <button type="button" class="link" id="dirty">Find a dirtier one</button>
+  </div>
+  <canvas id="dusty" width="700" height="700" role="img" aria-label="A dusty record that you can wipe clean"></canvas>
+</section>
+
+<section class="cut" id="cut" aria-labelledby="h-ct">
+  <h2 id="h-ct">Cut your own</h2>
+  <p>Each ring is an instrument. Tap the slots to cut a beat into the lacquer.</p>
+  <div class="lathe">
+    <svg id="lathe" viewBox="-250 -250 500 500" role="group" aria-label="Circular beat maker, four rings of sixteen steps"></svg>
+  </div>
+  <ul class="legend" aria-hidden="true"><li style="--c:#e8472b">Kick</li><li style="--c:#f2b134">Snare</li><li style="--c:#3fb6a8">Hat</li><li style="--c:#8f7be0">Bass</li></ul>
+  <div class="row">
+    <button type="button" class="btn" id="playBeat" aria-pressed="false">Play my beat</button>
+    <button type="button" class="btn light" id="shuffle">Surprise me</button>
+    <button type="button" class="link" id="wipeBeat">Blank lacquer</button>
+  </div>
+</section>
+
+<section class="booth" aria-labelledby="h-bt">
+  <figure><img src="img/booth.webp" alt="A listener with headphones among record racks" loading="lazy" width="1400" height="2100"></figure>
+  <div>
+    <h2 id="h-bt">Two booths. No rush.</h2>
+    <p>Take anything off the wall and hear it before you pay. We will only judge you a little.</p>
+    <figure class="wide"><img src="img/digging.webp" alt="Hands flicking through a packed crate of records" loading="lazy" width="1400" height="2100"></figure>
+  </div>
+</section>
+
+<section class="gigs" aria-labelledby="h-gg">
+  <h2 id="h-gg">In the shop</h2>
+  <div class="posters">
+    <article class="p1"><b>Thu</b><h3>Needle Club</h3><p>Bring three records. Play one side each. 7pm.</p></article>
+    <article class="p2"><b>Sat</b><h3>New crates</h3><p>Fresh stock hits the floor at 11. Coffee from 10.</p></article>
+    <article class="p3"><b>Sun</b><h3>Trade day</h3><p>Bring yours in. Credit or cash, graded in front of you.</p></article>
+  </div>
+</section>
+
+<section class="words" aria-label="What diggers say">
+  <figure><blockquote>Came for one 7 inch. Left carrying a crate and a plant.</blockquote><figcaption>Andre M.</figcaption></figure>
+  <figure><blockquote>They found my dad's wedding song in under ten minutes.</blockquote><figcaption>Keisha T.</figcaption></figure>
+  <figure><blockquote>The grading is honest. Painfully honest.</blockquote><figcaption>Sam R.</figcaption></figure>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="h-vs">
+  <img src="img/aisle.webp" alt="Long rows of records receding down an aisle" loading="lazy" width="1400" height="1866">
+  <div>
+    <h2 id="h-vs">Come dig</h2>
+    <p>2209 Vernor Crossing, Detroit, MI</p>
+    <p>Wed to Sun, 11am to 8pm</p>
+    <form id="hold" novalidate>
+      <label>Hold my pile. Your email<input type="email" id="email" autocomplete="email"></label>
+      <button type="submit" class="btn">Hold it till Sunday</button>
+      <p id="held" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="back-cover">
+  <div class="jacket">
+    <p class="jk-title">Runout<small>The back of the sleeve</small></p>
+    <div class="sides">
+      <ol aria-label="Side A">
+        <li><b>A1</b>Where we are<span>2209 Vernor Crossing, Detroit</span></li>
+        <li><b>A2</b>When we spin<span>Wed to Sun, 11 to 8</span></li>
+        <li><b>A3</b>Ring the counter<span>(313) 555-0148</span></li>
+      </ol>
+      <ol aria-label="Side B">
+        <li><b>B1</b>Write to us<span>hello@runout.example</span></li>
+        <li><b>B2</b>Flip it over<span><a href="#top">Back to side A</a></span></li>
+        <li><b>B3</b>Pressing<span>© 2026 Runout Records</span></li>
+      </ol>
+    </div>
+    <div class="barcode" aria-hidden="true"></div>
+    <p class="runout-text">etched in the runout: be kind, return the sleeve</p>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="main.js" defer></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

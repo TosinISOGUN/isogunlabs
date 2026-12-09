@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ottermoor, clothes from one rail in Antwerp</title>
+<meta name="description" content="Ottermoor is a clothing label in Antwerp. Meet the people on the line, take pieces off the rail and bag what you would wear.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ebe7e2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/m-iris.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
+</head>
+<body>
+
+<div class="zip" aria-hidden="true">
+  <div class="zip__half zip__half--l"><p><b>Ottermoor</b><span>Antwerp</span></p></div>
+  <div class="zip__half zip__half--r"><p><b>Ottermoor</b><span>Antwerp</span></p></div>
+  <svg class="zip__teeth"><path/><path/><path/></svg>
+  <i class="zip__pull"></i>
+</div>
+
+<header class="nav">
+  <a class="logo" href="#top">Ottermoor</a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#line">The line</a>
+    <a href="#rail">The rail</a>
+    <a href="#outside">Weather</a>
+    <a href="#fit">Fit</a>
+    <a href="#shop">Shop</a>
+  </nav>
+  <p class="nav__size" data-mysize hidden></p>
+  <button class="nav__bag" type="button" aria-expanded="false" aria-controls="drawer">Bag <b data-count>0</b></button>
+</header>
+
+<aside class="drawer" id="drawer" aria-label="Your bag" hidden>
+  <div class="drawer__head">
+    <h2>Your bag</h2>
+    <button type="button" class="drawer__close">Close</button>
+  </div>
+  <ul class="drawer__list"></ul>
+  <p class="drawer__empty">Nothing in it yet. Take something off the rail.</p>
+  <p class="drawer__total"><span>Total</span><b data-total>€0</b></p>
+  <a class="btn drawer__go" href="#yours">See it on your line</a>
+</aside>
+
+<main id="top">
+
+  <section class="line" id="line">
+    <h1 class="line__word" aria-label="Ottermoor">Ottermoor</h1>
+    <p class="line__lede">Seven people dressed from one rail. Tap whoever you would stop in the street.</p>
+    <div class="line__stage" tabindex="0" role="group" aria-label="The line of looks. Use the arrow keys to move along it."></div>
+    <div class="look">
+      <p class="look__who"><span data-look-no>Look 1 of 7</span></p>
+      <h2 class="look__name" data-look-name>Iris</h2>
+      <p class="look__note" data-look-note></p>
+      <ol class="look__items"></ol>
+      <button type="button" class="btn look__all">Add the whole look</button>
+    </div>
+    <div class="line__ctl">
+      <button type="button" data-step="-1" aria-label="Previous look">&larr;</button>
+      <button type="button" data-step="1" aria-label="Next look">&rarr;</button>
+    </div>
+  </section>
+
+  <section class="say">
+    <p class="say__text">We make a short run of nine pieces, hang them on one rail by the window and let people argue about who wears them better.</p>
+  </section>
+
+  <section class="rail" id="rail">
+    <div class="rail__head">
+      <h2 class="h2">The rail</h2>
+      <p>Run your hand along it. Take one off to look properly.</p>
+    </div>
+    <div class="rail__stage">
+      <div class="rail__scroll">
+        <div class="rail__track"></div>
+      </div>
+      <div class="rail__held" hidden>
+        <div class="rail__big"><img alt=""></div>
+        <div class="rail__info">
+          <p class="kicker" data-held-fabric></p>
+          <h3 data-held-name></h3>
+          <p class="rail__price" data-held-price></p>
+          <p data-held-note></p>
+          <div class="sizes" role="group" aria-label="Size"></div>
+          <button type="button" class="btn rail__add">Add to bag</button>
+          <button type="button" class="link rail__back">Put it back</button>
+        </div>
+      </div>
+      <div class="shopper" aria-hidden="true">
+        <svg class="shopper__back" viewBox="0 0 300 360"><path d="M95 90V62C95 20 205 20 205 62V90" fill="none" stroke="#2a2422" stroke-width="7"/><path d="M28 86H272L262 150H38Z" fill="#561620"/></svg>
+        <svg class="shopper__front" viewBox="0 0 300 360"><path d="M30 120H270L290 350H10Z" fill="#7a1f2b"/><path d="M105 124V104C105 66 195 66 195 104V124" fill="none" stroke="#2a2422" stroke-width="7"/><text x="150" y="250" text-anchor="middle" font-family="Gloock, serif" font-size="40" fill="#f3e9dc">Ottermoor</text></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="flip">
+    <div class="flip__pin">
+      <div class="flip__deck" aria-hidden="true"></div>
+      <div class="flip__text">
+        <p class="kicker">One at a time</p>
+        <h2 class="h2" data-flip-name></h2>
+        <p data-flip-note></p>
+        <p class="rail__price" data-flip-price></p>
+        <button type="button" class="btn flip__add">Add to bag</button>
+        <div class="flip__bar" aria-hidden="true"><i></i></div>
+        <p class="flip__count" data-flip-count></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="loupe">
+    <div class="loupe__side">
+      <h2 class="h2">Get your nose in</h2>
+      <p>Drag across the cloth. This is the part you would do in the shop when you think nobody is looking.</p>
+      <div class="loupe__tabs" role="group" aria-label="Choose a piece to inspect">
+        <button type="button" data-g="trench" aria-pressed="true">Trench</button>
+        <button type="button" data-g="indigo" aria-pressed="false">Indigo jean</button>
+        <button type="button" data-g="mint" aria-pressed="false">Mint jacket</button>
+        <button type="button" data-g="ochre" aria-pressed="false">Ochre tee</button>
+      </div>
+      <p class="loupe__fact" data-loupe-fact></p>
+    </div>
+    <div class="loupe__stage">
+      <img src="img/g-trench.webp" alt="Belted trench coat" loading="lazy">
+      <div class="loupe__glass" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="knock" aria-label="Colour">
+    <div class="knock__pin">
+      <img src="img/colour-1800.webp" srcset="img/colour-900.webp 900w, img/colour-1800.webp 1800w" sizes="(max-width: 760px) 220vw, 100vw" alt="A rail of wool coats in camel, pink, blue, yellow and green" loading="lazy">
+      <div class="knock__mask" aria-hidden="true"><span>COAT</span></div>
+      <p class="knock__after">Colour is a coat you put on when the sky has none.</p>
+    </div>
+  </section>
+
+  <section class="outside" id="outside" data-sky="bright">
+    <div class="outside__rain" aria-hidden="true"></div>
+    <div class="outside__copy">
+      <h2 class="h2">What is it doing out there?</h2>
+      <div class="skies" role="group" aria-label="Choose the weather">
+        <button type="button" data-sky="bright" aria-pressed="true">Bright</button>
+        <button type="button" data-sky="rain" aria-pressed="false">Raining</button>
+        <button type="button" data-sky="frost" aria-pressed="false">Freezing</button>
+      </div>
+      <p class="outside__say" data-sky-say></p>
+      <button type="button" class="btn outside__go"></button>
+    </div>
+    <div class="outside__who"><img alt="" loading="lazy" src="img/m-rafa.webp"></div>
+  </section>
+
+  <section class="fit" id="fit">
+    <div class="fit__copy">
+      <h2 class="h2">Your size, once</h2>
+      <p>Tell us two things and every size button on this page will start in the right place.</p>
+      <label class="fit__height">How tall are you? <b data-cm>170 cm</b>
+        <input type="range" min="150" max="200" value="170">
+      </label>
+      <p class="fit__q">How do you like it to sit?</p>
+      <div class="fit__how" role="group" aria-label="Preferred fit">
+        <button type="button" data-how="-1" aria-pressed="false">Close</button>
+        <button type="button" data-how="0" aria-pressed="true">Easy</button>
+        <button type="button" data-how="1" aria-pressed="false">Big</button>
+      </div>
+    </div>
+    <div class="fit__tag">
+      <p>Start with</p>
+      <b data-fit-size>M</b>
+      <button type="button" class="btn btn--light fit__save">Use this size</button>
+      <small>A starting point. Try it on before you decide.</small>
+    </div>
+  </section>
+
+  <section class="shop" id="shop">
+    <figure class="shop__img"><img src="img/shop-900.webp" srcset="img/shop-900.webp 900w, img/shop-1800.webp 1800w" sizes="(max-width: 900px) 100vw, 60vw" width="900" height="601" alt="Shirts and jackets on black hangers along a steel rail" loading="lazy"></figure>
+    <div class="shop__copy">
+      <h2 class="h2">The rail is by the window</h2>
+      <p>One room in Antwerp, a long steel rail, a mirror that leans, and coffee if you look like you need it.</p>
+      <dl class="hours">
+        <div><dt>Wednesday to Friday</dt><dd>11:00 to 18:30</dd></div>
+        <div><dt>Saturday</dt><dd>10:00 to 17:00</dd></div>
+        <div><dt>Sunday to Tuesday</dt><dd>Sewing, door shut</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="said">
+    <h2 class="h2">Overheard by the mirror</h2>
+    <blockquote><p>"I came in for socks. They don't sell socks. I left with the trench."</p><cite>Marit D.</cite></blockquote>
+    <blockquote><p>"Somebody told me the mint jacket was a mistake on me. Then they found me the blazer."</p><cite>Jonas V.</cite></blockquote>
+    <blockquote><p>"They let me walk round the block in the red coat before I said yes."</p><cite>Sana K.</cite></blockquote>
+  </section>
+
+  <section class="yours" id="yours" data-sky="bright">
+    <div class="yours__rain" aria-hidden="true"></div>
+    <div class="yours__head">
+      <div>
+        <h2 class="h2">Your line</h2>
+        <p class="yours__sub" data-yours-sub>Nothing pegged up yet.</p>
+        <p class="yours__sky" data-yours-sky></p>
+      </div>
+      <div class="yours__tools">
+        <button type="button" class="chip" data-breeze>Send a breeze</button>
+        <button type="button" class="chip" data-surprise>Peg me something</button>
+      </div>
+    </div>
+    <div class="wash is-empty">
+      <svg class="wash__ropes" preserveAspectRatio="none" aria-hidden="true"><path/></svg>
+      <div class="wash__items"></div>
+      <p class="wash__empty">An empty line. Bag something, or let us peg you a piece.</p>
+    </div>
+    <div class="yours__foot">
+      <div class="basket">
+        <div class="basket__pile"></div>
+        <svg viewBox="0 0 220 120" aria-hidden="true"><path d="M8 14h204l-24 102H32z" fill="#b98a55"/><path d="M8 14h204l-4 16H12zM22 46h176M28 70h164M34 94h152M50 30l8 86M80 30l4 86M110 30v86M140 30l-4 86M170 30l-8 86" fill="none" stroke="#8d6434" stroke-width="5"/></svg>
+        <p class="basket__say"></p>
+      </div>
+      <form class="hold" novalidate>
+        <label>Your first name <input name="who" autocomplete="given-name" required></label>
+        <label>Come in on <select name="day"><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option></select></label>
+        <button class="btn" type="submit">Hold these for me</button>
+        <p class="hold__done" role="status"></p>
+      </form>
+      <div class="ticket" hidden>
+        <p class="ticket__brand">Ottermoor</p>
+        <p class="ticket__for"></p>
+        <ul></ul>
+        <p class="ticket__total"></p>
+        <button type="button" class="link">Peg them back up</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="care">
+  <div class="care__label">
+    <p class="care__brand">Ottermoor</p>
+    <p class="care__made">Cut and finished in Antwerp</p>
+    <ul class="care__symbols">
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 12l5 22h22l5-22M4 15q5 5 10 0t12 0t10 0"/></svg><span>Wash cool</span></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5L36 33H4zM8 10l24 26M32 10L8 36"/></svg><span>No bleach</span></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 6h28v28H6zM6 6q14 14 28 0"/></svg><span>Line dry</span></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 30h32q0-18-18-18H9M4 30q2-10 14-10h18"/><circle cx="18" cy="25" r="1.6"/></svg><span>Iron if you must</span></li>
+    </ul>
+    <nav aria-label="Footer"><a href="#line">The line</a><a href="#rail">The rail</a><a href="#fit">Fit</a><a href="#shop">Opening hours</a><a href="#top">Back to the top</a></nav>
+    <p class="care__small">&copy; Ottermoor. Keep this label. Or cut it out, we will never know.</p>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="line.js"></script>
+<script src="main.js"></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

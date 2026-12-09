@@ -51,6 +51,7 @@ export const translatedPaths = new Set<string>([
   '/terms/',
   ...industrySlugs.map((s) => `/services/${s}/`),
   '/work/',
+  '/concepts/',
   '/get-started/',
   '/blog/',
   ...blogSlugs.map((s) => `/blog/${s}/`),

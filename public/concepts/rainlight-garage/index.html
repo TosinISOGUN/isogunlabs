@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rainlight Garage, Portland</title>
+<meta name="description" content="Rainlight Garage is an independent garage on Tannery Row, Portland. Brakes, diagnostics, servicing, tyres and wet-weather checks, and a call before any work starts.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#061416">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-900.webp">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
+</head>
+<body>
+
+<div class="door" aria-hidden="true">
+  <picture>
+    <source media="(max-width: 699px)" srcset="img/shop-portrait.webp">
+    <img class="door__img" src="img/shop-1800.webp" alt="" width="1800" height="1200">
+  </picture>
+  <p class="door__cap mono">Tannery Row, after dark</p>
+</div>
+
+<header class="nav">
+  <a class="nav__logo" href="#top" aria-label="Rainlight Garage home">
+    <svg viewBox="0 0 20 26" aria-hidden="true"><path d="M10 1C10 1 2 11 2 16.5A8 8 0 0 0 18 16.5C18 11 10 1 10 1Z"/></svg>
+    <span>Rainlight</span>
+  </a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#visit">A visit</a>
+    <a href="#book">Book</a>
+  </nav>
+  <a class="nav__tel mono" href="tel:+15035550148">(503) 555-0148</a>
+  <button class="nav__menu mono" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="#services">Services</a>
+    <a href="#visit">A visit</a>
+    <a href="#words">Customers</a>
+    <a href="#book">Book</a>
+  </nav>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero__media">
+      <img class="hero__img" src="img/hero-900.webp" srcset="img/hero-900.webp 900w, img/hero-1800.webp 1800w" sizes="(min-width: 900px) 54vw, 100vw" width="1800" height="2698" alt="A silver sports car with its lights on, parked on a wet workshop floor" fetchpriority="high">
+      <canvas class="hero__gl" aria-hidden="true"></canvas>
+      <p class="hero__hint mono"><span class="hint--fine">Move over the water</span><span class="hint--touch">Tap the water</span></p>
+    </div>
+    <div class="hero__copy">
+      <p class="mono eyebrow">Independent garage / Portland, OR</p>
+      <h1 class="hero__title"><span class="hero__line">Rainlight</span> <span class="hero__line">Garage</span></h1>
+      <p class="hero__text">Honest repairs from people who call before they fix anything. Four bays on Tannery Row, open from 7am.</p>
+      <div class="hero__cta">
+        <a class="btn btn--aqua" href="#book">Book a visit</a>
+        <a class="btn btn--line" href="tel:+15035550148">Call the shop</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="services__head">
+        <p class="mono eyebrow">01 / What we fix</p>
+        <h2 class="h2">Everything under the hood. <span class="dim">Nothing under the table.</span></h2>
+      </div>
+      <div class="services__grid">
+        <ol class="svc">
+          <li class="svc__row" data-img="img/brakes-900.webp">
+            <button class="svc__btn" type="button" aria-expanded="false"><span class="svc__code mono">BRK</span><span class="svc__name">Brakes and suspension</span><span class="svc__time mono">Most jobs same day</span></button>
+            <div class="svc__body"><p>Pads, discs, shocks and bushings. Inspected on the lift and shown to you before we start.</p><img src="img/brakes-900.webp" alt="A mechanic fits a brake caliper to a disc" loading="lazy" width="900" height="600"></div>
+          </li>
+          <li class="svc__row" data-img="img/tools-900.webp">
+            <button class="svc__btn" type="button" aria-expanded="false"><span class="svc__code mono">DGN</span><span class="svc__name">Diagnostics</span><span class="svc__time mono">Usually within the hour</span></button>
+            <div class="svc__body"><p>Warning lights, odd noises, electrical faults. Read, traced and explained in plain words.</p><img src="img/tools-900.webp" alt="A mechanic picks a socket from a tool tray" loading="lazy" width="900" height="600"></div>
+          </li>
+          <li class="svc__row" data-img="img/team-900.webp">
+            <button class="svc__btn" type="button" aria-expanded="false"><span class="svc__code mono">SRV</span><span class="svc__name">Servicing</span><span class="svc__time mono">Half a day</span></button>
+            <div class="svc__body"><p>Oil, filters, fluids and belts, done to the manufacturer's schedule and logged in your book.</p><img src="img/team-900.webp" alt="Two mechanics work on an engine" loading="lazy" width="900" height="600"></div>
+          </li>
+          <li class="svc__row" data-img="img/sockets-900.webp">
+            <button class="svc__btn" type="button" aria-expanded="false"><span class="svc__code mono">TIR</span><span class="svc__name">Tires and alignment</span><span class="svc__time mono">While you wait</span></button>
+            <div class="svc__body"><p>Fitting, balancing, puncture repair and a full alignment, with the readings printed for you.</p><img src="img/sockets-900.webp" alt="Rows of sockets and ratchets in a tool case" loading="lazy" width="900" height="1349"></div>
+          </li>
+          <li class="svc__row" data-img="img/mirror-900.webp">
+            <button class="svc__btn" type="button" aria-expanded="false"><span class="svc__code mono">WET</span><span class="svc__name">Wet-weather check</span><span class="svc__time mono">Forty minutes</span></button>
+            <div class="svc__body"><p>Wipers, lights, seals, tread and brakes, checked before the rain sets in for the season.</p><img src="img/mirror-900.webp" alt="Raindrops on a car side mirror" loading="lazy" width="900" height="600"></div>
+          </li>
+          <li class="svc__row" data-img="img/hero-900.webp">
+            <button class="svc__btn" type="button" aria-expanded="false"><span class="svc__code mono">PPI</span><span class="svc__name">Pre-purchase inspection</span><span class="svc__time mono">Two hours</span></button>
+            <div class="svc__body"><p>A close look at a car you are thinking of buying, written up and sent to you the same day.</p><img src="img/hero-900.webp" alt="A silver car on a wet workshop floor" loading="lazy" width="900" height="1349"></div>
+          </li>
+        </ol>
+        <div class="svc__preview" aria-hidden="true">
+          <div class="svc__frame"><img class="svc__pimg" src="img/brakes-900.webp" alt="" width="900" height="600"></div>
+          <p class="mono svc__pcap">BRK / Brakes and suspension</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <img class="band__img" src="img/mirror-1800.webp" alt="" loading="lazy" width="1800" height="1200">
+    <div class="wrap band__inner">
+      <p class="mono eyebrow">The one rule</p>
+      <p class="band__big">We call before we fix. <em>Every time.</em></p>
+      <ul class="band__facts mono"><li>4 bays</li><li>2 lifts</li><li>Open 7am</li><li>Key box all night</li></ul>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap visit__grid">
+      <div class="visit__head">
+        <p class="mono eyebrow">02 / A visit</p>
+        <h2 class="h2">Four steps.<br><span class="dim">No surprises.</span></h2>
+      </div>
+      <div class="road">
+        <ol class="road__list">
+        <li><span class="road__n mono">01</span><h3>Book</h3><p>Online or by phone. Tell us what you hear, feel or see, in your own words.</p></li>
+        <li><span class="road__n mono">02</span><h3>Drop off</h3><p>Leave it in a bay or use the key box by the door, which is open all night.</p></li>
+        <li><span class="road__n mono">03</span><h3>We call</h3><p>Photos, a plain explanation and a price. Nothing is fixed without your yes.</p></li>
+        <li><span class="road__n mono">04</span><h3>Collect</h3><p>Washed, with the old parts in a bag in the trunk if you want to see them.</p></li>
+        </ol>
+        <span class="road__line" aria-hidden="true"><span class="road__fill"></span><span class="road__dot"></span></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="words" id="words" aria-label="What customers say">
+    <div class="wrap words__grid">
+      <figure class="q">
+        <blockquote>&ldquo;They found the rattle in ten minutes and told me it could wait. Nobody has ever told me something could wait.&rdquo;</blockquote>
+        <figcaption><span class="av mono">MT</span>Marcus T.</figcaption>
+      </figure>
+      <figure class="q">
+        <blockquote>&ldquo;Dropped it in the key box at night and had a text with photos by nine the next morning.&rdquo;</blockquote>
+        <figcaption><span class="av mono">EV</span>Elena V.</figcaption>
+      </figure>
+      <figure class="q">
+        <blockquote>&ldquo;Clear prices, a clean car, and my old brake pads in a bag so I could see them.&rdquo;</blockquote>
+        <figcaption><span class="av mono">JP</span>Jordan P.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <div class="wrap book__grid">
+      <div>
+        <p class="mono eyebrow">03 / Book</p>
+        <h2 class="h2">Bring it in.</h2>
+        <dl class="facts">
+          <div><dt class="mono">Where</dt><dd>18 Tannery Row, Portland, Oregon</dd></div>
+          <div><dt class="mono">Hours</dt><dd>Monday to Friday 7am to 6pm. Saturday 8am to 1pm.</dd></div>
+          <div><dt class="mono">Phone</dt><dd><a href="tel:+15035550148">(503) 555-0148</a></dd></div>
+        </dl>
+      </div>
+      <form class="form" novalidate>
+        <label><span class="mono">Name</span><input name="name" autocomplete="name" required></label>
+        <label><span class="mono">Phone</span><input name="phone" type="tel" autocomplete="tel" required></label>
+        <label><span class="mono">Car</span><input name="car" placeholder="Make, model and year"></label>
+        <label><span class="mono">What is going on</span>
+          <select name="issue"><option>A noise or a feeling</option><option>A warning light</option><option>Service due</option><option>Tires</option><option>Wet-weather check</option><option>Thinking of buying</option></select>
+        </label>
+        <button class="btn btn--teal" type="submit">Request a time</button>
+        <p class="form__ok" role="status" hidden>Got it. We will call you back to agree a time.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__wordwrap" aria-hidden="true">
+    <p class="foot__word">RAINLIGHT</p>
+    <p class="foot__word foot__word--wet">RAINLIGHT</p>
+  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="wet"><feTurbulence class="wet__t" type="fractalNoise" baseFrequency="0.012 0.09" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="14"/></filter>
+  </svg>
+  <div class="wrap foot__row mono">
+    <p>&copy; <span class="yr">2026</span> Rainlight Garage</p>
+    <p><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+<div class="bar" aria-label="Quick actions">
+  <a class="mono" href="tel:+15035550148">Call</a>
+  <a class="bar__main mono" href="#book">Book a visit</a>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="main.js"></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

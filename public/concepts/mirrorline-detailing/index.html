@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mirrorline, car detailing, Leeds</title>
+<meta name="description" content="Write in the dirt, then rinse, foam, wash, polish and coat the car yourself.">
+<meta name="theme-color" content="#dfe3e5">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/overpass-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/car.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm'); else if (!location.hash) document.documentElement.classList.add('shut');</script>
+</head>
+<body>
+
+<div class="shutter" aria-hidden="true"><div class="door"><p>Mirrorline</p><i></i></div></div>
+
+<header class="top">
+  <a class="mark" href="#top">Mirrorline</a>
+  <nav aria-label="Sections"><a href="#wash">Wash bay</a><a href="#inside">Inside</a><a href="#work">Packages</a></nav>
+  <a class="btn small" href="#book">Book the bay</a>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h1">
+  <h1 id="h1">Bring it in <br>filthy.</h1>
+  <div class="floor">
+    <canvas id="dusty" width="1200" height="364" role="img" aria-label="An orange sports car covered in dust. You can write in it."></canvas>
+  </div>
+  <div class="hero-foot">
+    <p><b>Go on, write in the dust.</b> Then scroll down and wash it properly.</p>
+    <button type="button" class="link" id="redust">Dust it again</button>
+  </div>
+</section>
+
+<section class="wash" id="wash" aria-labelledby="h-ws">
+  <div class="ws-head">
+    <h2 id="h-ws">The wash bay</h2>
+    <ol class="steps" id="steps" aria-label="Stages"></ol>
+  </div>
+  <div class="bay">
+    <div class="bay-light" aria-hidden="true"></div>
+    <div class="car-pan" id="pan">
+      <canvas id="job" width="1200" height="364" role="img" aria-label="The car you are washing"></canvas>
+    </div>
+  </div>
+  <div class="ends" role="group" aria-label="Which end of the car">
+    <button type="button" data-end="rear" aria-pressed="true">Back end</button><button type="button" data-end="front" aria-pressed="false">Front end</button>
+  </div>
+  <div class="ws-foot">
+    <div>
+      <h3 id="stageName">Rinse</h3>
+      <p id="stageHelp" aria-live="polite">Drag over the car to blast the mud off.</p>
+    </div>
+    <div class="meter" aria-hidden="true"><i id="fill"></i></div>
+    <p class="pct"><b id="pct">0</b>%</p>
+    <button type="button" class="btn small ghost" id="skip">Do it for me</button>
+    <button type="button" class="btn small" id="next" disabled>Next stage</button>
+  </div>
+</section>
+
+<section class="half" aria-labelledby="h-hf">
+  <h2 id="h-hf">Half and half</h2>
+  <p>Same car, same light. Pull the line across.</p>
+  <div class="split" id="split">
+    <canvas id="before" width="1200" height="364" role="img" aria-label="The car before: flat and swirled"></canvas>
+    <canvas id="after" width="1200" height="364" role="img" aria-label="The car after: glossy"></canvas>
+    <span class="tag l">As it arrived</span><span class="tag r">As it left</span>
+    <input type="range" id="line" min="0" max="100" value="50" aria-label="Move the before and after line">
+    <i class="handle" aria-hidden="true"></i>
+  </div>
+</section>
+
+<section class="photo-break">
+  <img src="img/bay.webp" alt="A figure spraying snow foam over a car in a washing bay" loading="lazy" width="1400" height="934">
+  <p>Nothing touches the paint until the grit has gone.</p>
+</section>
+
+<section class="lamp" aria-labelledby="h-lm">
+  <div class="lm-copy">
+    <h2 id="h-lm">The torch does not lie</h2>
+    <p>Move the lamp across the bonnet. Swirls only show where the light hits. Hold it still to polish them out.</p>
+    <p class="lm-count" id="lampNote" aria-live="polite">Lamp off the panel.</p>
+  </div>
+  <canvas id="panel" width="900" height="700" role="img" aria-label="A car panel under an inspection lamp"></canvas>
+</section>
+
+<section class="inside" id="inside" aria-labelledby="h-in">
+  <div class="seat">
+    <canvas id="leather" width="800" height="1000" role="img" aria-label="A leather seat that you can wipe clean"></canvas>
+  </div>
+  <div>
+    <h2 id="h-in">Then the inside</h2>
+    <p>Crumbs, coffee, one mystery crayon. Wipe the seat with your finger.</p>
+    <p class="big-pct"><b id="seatPct">0</b>% clean</p>
+    <ul class="found" id="found" aria-live="polite"></ul>
+  </div>
+</section>
+
+<section class="work" id="work" aria-labelledby="h-wk">
+  <h2 id="h-wk">Pick your poison</h2>
+  <div class="sizes" id="sizes" role="group" aria-label="Car size"></div>
+  <div class="packs" id="packs"></div>
+  <div class="extras" id="extras" role="group" aria-label="Extras"></div>
+  <p class="quote"><span id="quoteText"></span><b id="quote"></b></p>
+</section>
+
+<section class="gallery" aria-label="Work in progress">
+  <figure><img src="img/buff.webp" alt="Hands working a polisher along dark paint" loading="lazy" width="1400" height="1750"><figcaption>One panel at a time.</figcaption></figure>
+  <figure><img src="img/machine.webp" alt="A detailer holding an electric buffing machine" loading="lazy" width="1400" height="2488"><figcaption>Machine, pad, patience.</figcaption></figure>
+  <figure><img src="img/leather.webp" alt="Clean stitched leather inside a car" loading="lazy" width="1400" height="2096"><figcaption>Leather fed, not greased.</figcaption></figure>
+</section>
+
+<section class="words" aria-label="What owners say">
+  <figure><blockquote>I walked past it in the car park. My own car.</blockquote><figcaption>Aisha B.</figcaption></figure>
+  <figure><blockquote>They found a pound coin and a chip from 2019. Returned the coin.</blockquote><figcaption>Greg P.</figcaption></figure>
+  <figure><blockquote>The dog is no longer allowed in.</blockquote><figcaption>Hannah W.</figcaption></figure>
+</section>
+
+<section class="book" id="book" aria-labelledby="h-bk">
+  <h2 id="h-bk">Book the bay</h2>
+  <form id="form" novalidate>
+    <div class="days" id="days" role="group" aria-label="Day"></div>
+    <label>Name<input type="text" id="name" autocomplete="name"></label>
+    <label>Phone<input type="tel" id="phone" autocomplete="tel"></label>
+    <label>What is the car?<input type="text" id="carType" autocomplete="off"></label>
+    <button type="submit" class="btn">Hold my slot</button>
+    <p id="sent" role="status"></p>
+  </form>
+</section>
+
+</main>
+
+<footer class="hooks">
+  <p class="board-name">Collect your keys</p>
+  <div class="board">
+    <div class="key"><i aria-hidden="true"></i><div class="fob"><b>Where</b>Unit 4, Tenterfold Works<br>Leeds LS9</div></div>
+    <div class="key"><i aria-hidden="true"></i><div class="fob"><b>When</b>Monday to Saturday<br>8 till 6</div></div>
+    <div class="key"><i aria-hidden="true"></i><div class="fob"><b>Ring</b>0113 496 0127<br>bay@mirrorline.example</div></div>
+    <div class="key"><i aria-hidden="true"></i><div class="fob"><b>Again</b><a href="#wash">Back to the wash bay</a><br>© 2026 Mirrorline</div></div>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="main.js" defer></script>
+
+<!-- Isogun Labs concept badge -->
+<style>
+.il-cb{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(17,17,17,.88);color:#fff;font:500 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px -6px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.il-cb a{color:#fff;text-decoration:none;padding:8px 10px 8px 12px;border-radius:999px;white-space:nowrap}
+.il-cb a:hover{background:rgba(255,255,255,.12)}
+.il-cb button{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#fff;font:400 16px/1 system-ui,sans-serif;cursor:pointer}
+.il-cb button:hover{background:rgba(255,255,255,.12)}
+.il-cb :focus-visible{outline:2px solid #fff;outline-offset:1px}
+@media print{.il-cb{display:none}}
+</style>
+<div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+</body>
+</html>

@@ -73,7 +73,11 @@ Routes in `src/pages/`:
 | `/get-started/` | Atlassian apps chooser (the address is kept for SEO) |
 | `/documentation/`, `/support/` | App documentation and the support policy |
 | `/blog/`, `/blog/<slug>/` | Blog index and posts |
+| `/concepts/` | Concept designs: a gallery of landing pages for invented brands (in every language) |
+| `/concepts/<name>/` | The concept pages themselves, static copies in `public/concepts/` (English, not indexed) |
 | `/rss.xml` | Blog feed |
+
+**Concept pages.** The list is `src/data/concepts.ts`, and the card text in every language is in `src/i18n/concepts.ts`. To add or refresh one, build it in `ISOGUNLABS_STUDIO/showcase_landing_pages/`, add it to `concepts.ts`, then run `node scripts/sync-concepts.mjs`. The script copies every listed page into `public/concepts/<slug>/`, leaves out the working notes and clip recordings, and adds a small "Concept design by Isogun Labs" badge. Each card also needs a 1440x900 screenshot saved as `public/assets/concepts/<slug>-960.webp` and `-480.webp`.
 
 `public/` holds the stylesheet, scripts, fonts, icons, images, `robots.txt`, `sitemap.xml`, `site.webmanifest`, `CNAME`, and the Bing and IndexNow verification files.
 

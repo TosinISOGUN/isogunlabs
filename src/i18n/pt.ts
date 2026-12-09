@@ -44,7 +44,7 @@ export const pt: Dict = {
     ogDescription: 'Um estúdio de tecnologia para startups, empresas e marcas: sites, aplicações web e aplicações do Atlassian Marketplace, desenhados e construídos de ponta a ponta.',
     h1: 'Criamos|sites',
     h1em: 'que chegam ao ar.',
-    sub: 'Design e desenvolvimento web para marcas em Portugal, nos EUA, no Canadá, no Reino Unido, na Europa, na Nigéria, no Quénia e na Tanzânia.',
+    sub: 'Design e desenvolvimento web para marcas em Portugal, nos EUA, no Canadá, no Reino Unido, na Europa e na Nigéria.',
     logos: 'Tecnologias com que trabalhamos',
     servicesH2: 'Design web, aplicações web e lojas online',
     servicesLead: 'Do primeiro site a uma aplicação em produção, um só estúdio trata do design, do código e do lançamento.',
