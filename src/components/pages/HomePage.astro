@@ -144,7 +144,25 @@ const ctaHref = l(lang, '/contact/');
   jsonLd={pageJsonLd}
 >
 
+<script is:inline>
+  try { var d = document.documentElement; if (!sessionStorage.getItem('il-hero')) { sessionStorage.setItem('il-hero', '1'); d.classList.add('hero-playing'); } } catch (e) {}
+</script>
 <section class="hero">
+  <div class="hero-intro" aria-hidden="true"><span class="wordmark"><span class="wm"><span>Isogun</span></span> <span class="wm"><em>Labs</em></span></span></div>
+  <script is:inline>
+    (function () {
+      var el = document.querySelector('.hero-intro .wordmark'), nav = document.querySelector('.site-header .logo .wordmark');
+      if (!el || !nav || !document.documentElement.classList.contains('hero-playing')) return;
+      // measured once the fonts are in, because the wordmark gets wider when Unbounded loads; the flight itself starts a second later
+      function measure() {
+        var a = el.getBoundingClientRect(), b = nav.getBoundingClientRect();
+        el.style.setProperty('--dx', (b.left - a.left).toFixed(1) + 'px');
+        el.style.setProperty('--dy', (b.top - a.top).toFixed(1) + 'px');
+        el.style.setProperty('--s', (b.width / a.width).toFixed(4));
+      }
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure); else measure();
+    })();
+  </script>
   <div class="hero-tiles" aria-hidden="true">
     {[
       // file, width (vw), px width, px height, left %, top %, shown on phones, show first

@@ -139,12 +139,29 @@ html:not([lang="en"]) .hero { --hs: clamp(2.4rem, 6.4vw, 6.6rem); }
   .hero h1 span { text-wrap: balance; }
   .hero-sub { font-size: 1.05rem; max-width: 30ch; }
 }
+/* opening reveal: on the first visit of a browser session a black cover holds the Isogun Labs wordmark, which sets itself word by word, then shrinks and flies to the logo in the nav bar while the cover fades and the photo tiles and headline come in (the script in the page adds hero-playing to html on the first visit only, and the nav bar stays hidden until the wordmark lands) */
+.hero-intro { display: none; }
 @media (prefers-reduced-motion: no-preference) {
-  .ht { animation: tile-in 1s var(--ease) both; animation-delay: var(--d, 0s); }
-  .hero h1, .hero-sub { animation: rise .9s var(--ease) both; }
-  .hero h1 { animation-delay: .1s; } .hero-sub { animation-delay: .3s; }
+  .hero { --t: 0s; }
+  html.hero-playing .hero { --t: 1.35s; }
+  html.hero-playing .hero-intro { display: grid; place-items: center; position: fixed; inset: 0; z-index: 80; pointer-events: none; background: var(--black); animation: intro-cover 2.1s linear both; }
+  .hero-intro .wordmark { --dx: 0px; --dy: -42vh; --s: .3; font-size: clamp(2.3rem, 7.4vw, 6.2rem); color: #fff; transform-origin: 0 0; animation: intro-fly .95s cubic-bezier(.7, 0, .2, 1) 1.05s both; }
+  .hero-intro .wordmark em { color: rgba(255,255,255,.55); }
+  .hero-intro .wm { display: inline-block; overflow: hidden; vertical-align: bottom; padding: .08em .04em .14em; margin: -.08em -.04em -.14em; }
+  .hero-intro .wm > * { display: inline-block; animation: wm-up .8s var(--ease) both; animation-delay: .1s; }
+  .hero-intro .wm + .wm > * { animation-delay: .24s; }
+  .ht { animation: tile-in 1.1s var(--ease) both; animation-delay: calc(var(--t) + .2s + var(--d, 0s)); }
+  .hero h1 span { animation: line-up 1s var(--ease) both; }
+  .hero h1 span:nth-child(1) { animation-delay: calc(var(--t) + .1s); } .hero h1 span:nth-child(2) { animation-delay: calc(var(--t) + .25s); }
+  .hero-sub { animation: rise .9s var(--ease) both; animation-delay: calc(var(--t) + .6s); }
+  html.hero-playing .site-header { animation: nav-in .45s ease 1.75s both; }
 }
-@keyframes tile-in { from { translate: 0 32px; } }
+@keyframes nav-in { from { opacity: 0; } }
+@keyframes intro-cover { 0%, 48% { background-color: #000; visibility: visible; } 72% { background-color: rgba(0,0,0,0); } 99% { visibility: visible; } 100% { background-color: rgba(0,0,0,0); visibility: hidden; } }
+@keyframes intro-fly { 0% { transform: none; opacity: 1; } 88% { opacity: 1; } 100% { transform: translate(var(--dx), var(--dy)) scale(var(--s)); opacity: 0; } }
+@keyframes wm-up { from { transform: translateY(115%) rotate(4deg); } to { transform: none; } }
+@keyframes line-up { from { clip-path: inset(0 -1em 100% -1em); transform: translateY(60%); } to { clip-path: inset(-.2em -1em -.2em -1em); transform: none; } }
+@keyframes tile-in { from { translate: 0 32px; scale: .84; opacity: 0; } }
 @keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
 
 /* tech logos */
