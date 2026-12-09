@@ -139,7 +139,7 @@ html:not([lang="en"]) .hero { --hs: clamp(2.4rem, 6.4vw, 6.6rem); }
   .hero h1 span { text-wrap: balance; }
   .hero-sub { font-size: 1.05rem; max-width: 30ch; }
 }
-/* opening reveal: on the first visit of a browser session a black cover holds the Isogun Labs wordmark, which sets itself word by word, then shrinks and flies to the logo in the nav bar while the cover fades and the photo tiles and headline come in (the script in the page adds hero-playing to html on the first visit only, and the nav bar stays hidden until the wordmark lands) */
+/* opening reveal: on every load a black cover holds the Isogun Labs wordmark, which sets itself word by word, then shrinks and flies to the logo in the nav bar while the cover fades and the photo tiles and headline come in (the script in the page adds hero-playing to html, and the nav bar stays hidden until the wordmark lands) */
 .hero-intro { display: none; }
 @media (prefers-reduced-motion: no-preference) {
   .hero { --t: 0s; }

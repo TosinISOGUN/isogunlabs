@@ -145,7 +145,7 @@ const ctaHref = l(lang, '/contact/');
 >
 
 <script is:inline>
-  try { var d = document.documentElement; if (!sessionStorage.getItem('il-hero')) { sessionStorage.setItem('il-hero', '1'); d.classList.add('hero-playing'); } } catch (e) {}
+  document.documentElement.classList.add('hero-playing');
 </script>
 <section class="hero">
   <div class="hero-intro" aria-hidden="true"><span class="wordmark"><span class="wm"><span>Isogun</span></span> <span class="wm"><em>Labs</em></span></span></div>
