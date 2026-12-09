@@ -44,7 +44,7 @@ export const es: Dict = {
     ogDescription: 'Un estudio tecnológico para startups, empresas y marcas: sitios web, aplicaciones web y aplicaciones de Atlassian Marketplace, diseñados y construidos de principio a fin.',
     h1: 'Creamos|sitios web',
     h1em: 'que sí se lanzan.',
-    sub: 'Diseño y desarrollo web para marcas en España, EE. UU., Canadá, Reino Unido, Europa, Nigeria, Kenia y Tanzania.',
+    sub: 'Diseño y desarrollo web para marcas en España, EE. UU., Canadá, Reino Unido, Europa y Nigeria.',
     logos: 'Tecnologías con las que trabajamos',
     servicesH2: 'Diseño web, aplicaciones web y tiendas online',
     servicesLead: 'Desde el primer sitio web hasta una aplicación en producción, un solo estudio se encarga del diseño, el código y el lanzamiento.',

@@ -44,7 +44,7 @@ export const fr: Dict = {
     ogDescription: 'Un studio technologique pour startups, entreprises et marques : sites web, applications web et applications Atlassian Marketplace, conçus et réalisés de A à Z.',
     h1: 'Nous créons|des sites web',
     h1em: 'qui voient le jour.',
-    sub: 'Création de sites web et développement pour les marques en France, au Canada, au Royaume-Uni, en Europe, au Nigeria, au Kenya et en Tanzanie.',
+    sub: 'Création de sites web et développement pour les marques en France, au Canada, au Royaume-Uni, en Europe et au Nigeria.',
     logos: 'Technologies que nous utilisons',
     servicesH2: 'Création de sites web, applications web et boutiques en ligne',
     servicesLead: 'Du premier site web à l’application en production, un seul studio s’occupe du design, du code et du lancement.',

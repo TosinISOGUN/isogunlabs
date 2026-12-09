@@ -44,7 +44,7 @@ export const de: Dict = {
     ogDescription: 'Ein Tech-Studio für Startups, Unternehmen und Marken: Websites, Web-Apps und Atlassian-Marketplace-Apps, von der Idee bis zum Launch gestaltet und gebaut.',
     h1: 'Wir bauen|Websites,',
     h1em: 'die live gehen.',
-    sub: 'Webdesign und Webentwicklung für Marken in Deutschland, Europa, den USA, Kanada, Großbritannien, Nigeria, Kenia und Tansania.',
+    sub: 'Webdesign und Webentwicklung für Marken in Deutschland, Europa, den USA, Kanada, Großbritannien und Nigeria.',
     logos: 'Technologien, mit denen wir arbeiten',
     servicesH2: 'Webdesign, Web-Apps und Onlineshops',
     servicesLead: 'Von der ersten Website bis zur Produktiv-App: Ein Studio übernimmt Design, Code und Launch.',
