@@ -19,6 +19,9 @@ const t = dict[lang];
 const h = t.home;
 const ui = t.ui;
 const cui = conceptsUI[lang];
+// The strongest concept pages. The home page shows 6 of these, picked at random on each visit (see the script below).
+const featuredSlugs = ['big-tuppence', 'glasshall', 'hollowmere-clay', 'marrowgate', 'ninth-hour-ramen', 'runout-records', 'sharp-sunday', 'mirrorline-detailing', 'quarterjewel', 'longshore-physio', 'mosswick-landscapes', 'silverfen-studio', 'slubline', 'faintlight-sky', 'ottermoor'];
+const featured = featuredSlugs.map((slug) => concepts.find((c) => c.slug === slug)).filter(Boolean);
 
 const latestPosts = lang === 'en' ? (await postsFor('en')).slice(0, 3) : [];
 
@@ -281,9 +284,9 @@ const ctaHref = l(lang, '/contact/');
     <h2 class="h2" id="concepts-h">{cui.h1}</h2>
   </div>
   <div class="wrap wrap-wide">
-    <ul class="concept-grid">
-      {concepts.slice(0, 6).map((c) => (
-        <li class="concept reveal">
+    <ul class="concept-grid" id="concept-pick" data-show="6">
+      {featured.map((c, i) => (
+        <li class="concept reveal" hidden={i >= 6}>
           <div class="concept-shot">
             <img src={`/assets/concepts/${c.slug}-480.webp`} srcset={`/assets/concepts/${c.slug}-480.webp 480w, /assets/concepts/${c.slug}-960.webp 960w`} sizes="(min-width: 1100px) 33vw, (min-width: 700px) 46vw, 92vw" alt={fill(cui.shotAlt, { name: c.name })} width="960" height="600" loading="lazy" decoding="async" />
           </div>
@@ -292,6 +295,14 @@ const ctaHref = l(lang, '/contact/');
         </li>
       ))}
     </ul>
+    <script is:inline>
+      (function () {
+        var ul = document.getElementById('concept-pick'); if (!ul) return;
+        var items = Array.prototype.slice.call(ul.children), n = +ul.getAttribute('data-show') || 6;
+        for (var i = items.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = items[i]; items[i] = items[j]; items[j] = t; }
+        items.forEach(function (li, k) { li.hidden = k >= n; ul.appendChild(li); });
+      })();
+    </script>
   </div>
   <div class="wrap head-actions">
     <a class="btn btn-ink" href={l(lang, '/concepts/')}>{cui.workLink[1]} <Icon name="arrow-right" /></a>
