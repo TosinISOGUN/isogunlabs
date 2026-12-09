@@ -1071,3 +1071,4 @@ html.js .spread.drawn .spread-pull .hl { background-size: 100% .36em; }
 
 .concept-grid + .head-actions, #concepts .head-actions { margin-top: clamp(1.6rem, 3vw, 2.4rem); }
 #concepts .wrap.reveal { margin-bottom: clamp(1.8rem, 3.5vw, 2.8rem); }
+.wrap-wide { width: min(100% - 2 * var(--gutter), 1680px); }

@@ -281,12 +281,12 @@ const ctaHref = l(lang, '/contact/');
     <h2 class="h2" id="concepts-h">{cui.h1}</h2>
     <p class="lead">{cui.lead}</p>
   </div>
-  <div class="wrap">
+  <div class="wrap wrap-wide">
     <ul class="concept-grid">
       {concepts.slice(0, 6).map((c) => (
         <li class="concept reveal">
           <div class="concept-shot">
-            <img src={`/assets/concepts/${c.slug}-480.webp`} srcset={`/assets/concepts/${c.slug}-480.webp 480w, /assets/concepts/${c.slug}-960.webp 960w`} sizes="(min-width: 1100px) 390px, (min-width: 700px) 46vw, 92vw" alt={fill(cui.shotAlt, { name: c.name })} width="960" height="600" loading="lazy" decoding="async" />
+            <img src={`/assets/concepts/${c.slug}-480.webp`} srcset={`/assets/concepts/${c.slug}-480.webp 480w, /assets/concepts/${c.slug}-960.webp 960w`} sizes="(min-width: 1100px) 33vw, (min-width: 700px) 46vw, 92vw" alt={fill(cui.shotAlt, { name: c.name })} width="960" height="600" loading="lazy" decoding="async" />
           </div>
           <h3 class="concept-name">{c.name}</h3>
           <p class="concept-meta">{cui.trades[c.trade]} · {c.city}</p>

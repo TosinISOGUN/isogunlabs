@@ -37,17 +37,16 @@ const path = l(lang, '/concepts/');
   <div class="wrap">
     <h1>{ui.h1}</h1>
     <p class="lead">{ui.lead}</p>
-    <p class="concept-count">{fill(ui.count, { n: String(concepts.length) })}</p>
   </div>
 </header>
 
 <section class="section-tight" style="padding-top:0">
-  <div class="wrap">
+  <div class="wrap wrap-wide">
     <ul class="concept-grid">
       {concepts.map((c, i) => (
         <li class="concept reveal">
           <div class="concept-shot">
-            <img src={`/assets/concepts/${c.slug}-480.webp`} srcset={`/assets/concepts/${c.slug}-480.webp 480w, /assets/concepts/${c.slug}-960.webp 960w`} sizes="(min-width: 1100px) 390px, (min-width: 700px) 46vw, 92vw" alt={fill(ui.shotAlt, { name: c.name })} width="960" height="600" loading={i < 3 ? 'eager' : 'lazy'} decoding="async" />
+            <img src={`/assets/concepts/${c.slug}-480.webp`} srcset={`/assets/concepts/${c.slug}-480.webp 480w, /assets/concepts/${c.slug}-960.webp 960w`} sizes="(min-width: 1100px) 33vw, (min-width: 700px) 46vw, 92vw" alt={fill(ui.shotAlt, { name: c.name })} width="960" height="600" loading={i < 3 ? 'eager' : 'lazy'} decoding="async" />
           </div>
           <h2 class="concept-name">{c.name}</h2>
           <p class="concept-meta">{ui.trades[c.trade]} · {c.city}</p>
