@@ -31,7 +31,7 @@ export const es: Dict = {
       support: 'Soporte y SLA',
       bookCall: 'Reservar una llamada',
       appSupport: 'Soporte de las aplicaciones',
-      rights: '© 2026 Isogun Labs. Todos los derechos reservados.',
+      rights: '© {year} Isogun Labs. Todos los derechos reservados.',
       privacy: 'Privacidad y cookies',
       cookieSettings: 'Configuración de cookies',
       cookie: { title: 'Preferencias de cookies', text: 'Usamos cookies para mejorar tu experiencia de navegación y analizar el tráfico del sitio. Tus datos nos ayudan a crear un mejor producto.', accept: 'Aceptar', decline: 'Rechazar', close: 'Cerrar y rechazar' },

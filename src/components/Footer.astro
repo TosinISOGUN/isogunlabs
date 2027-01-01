@@ -11,6 +11,9 @@ const { lang, t } = pageLang(Astro.url.pathname);
 const f = t.ui.footer;
 const pl = pagesFor(lang).links;
 const industries = industriesFor(lang);
+// The copyright line carries the build year; the script below swaps in the visitor's current year,
+// so the footer turns over on 1 January without a rebuild.
+const [rightsBefore, rightsAfter = ''] = f.rights.split('{year}');
 ---
 <footer class="site-footer">
   <div class="wrap">
@@ -62,7 +65,7 @@ const industries = industriesFor(lang);
       </div>
     </div>
     <div class="foot-bottom">
-      <span>{f.rights} <span class="foot-loc">Ibadan, Oyo State, Nigeria, 200132</span></span>
+      <span>{rightsBefore}<span data-year>{new Date().getFullYear()}</span>{rightsAfter} <span class="foot-loc">Ibadan, Oyo State, Nigeria, 200132</span></span>
       <span class="foot-legal">
         <a href={l(lang, "/privacy/")}>{f.privacy}</a>
         <a href={l(lang, "/terms/")}>{pl.terms}</a>
@@ -71,3 +74,6 @@ const industries = industriesFor(lang);
     </div>
   </div>
 </footer>
+<script is:inline>
+  for (const el of document.querySelectorAll('[data-year]')) el.textContent = String(new Date().getFullYear());
+</script>
