@@ -199,7 +199,7 @@
         <div class="cell"><small>03</small><p>0131 496 0347</p><p>hello@silverfen.example</p></div>
         <div class="cell"><small>04</small><p>Studio days<br>Wed to Sat</p></div>
         <div class="cell"><small>05</small><p><a href="#roll">Shoot another</a><br><a href="#book">Book a date</a></p></div>
-        <div class="cell"><small>06</small><p>© 2026<br>Silverfen Studio</p></div>
+        <div class="cell"><small>06</small><p>© <span data-year>2026</span><br>Silverfen Studio</p></div>
       </div>
     </div>
   </div>
@@ -222,5 +222,6 @@
 @media print{.il-cb{display:none}}
 </style>
 <div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+<script>for(const el of document.querySelectorAll('[data-year]'))el.textContent=String(new Date().getFullYear())</script>
 </body>
 </html>

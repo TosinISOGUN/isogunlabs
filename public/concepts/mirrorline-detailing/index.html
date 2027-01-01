@@ -141,7 +141,7 @@
     <div class="key"><i aria-hidden="true"></i><div class="fob"><b>Where</b>Unit 4, Tenterfold Works<br>Leeds LS9</div></div>
     <div class="key"><i aria-hidden="true"></i><div class="fob"><b>When</b>Monday to Saturday<br>8 till 6</div></div>
     <div class="key"><i aria-hidden="true"></i><div class="fob"><b>Ring</b>0113 496 0127<br>bay@mirrorline.example</div></div>
-    <div class="key"><i aria-hidden="true"></i><div class="fob"><b>Again</b><a href="#wash">Back to the wash bay</a><br>© 2026 Mirrorline</div></div>
+    <div class="key"><i aria-hidden="true"></i><div class="fob"><b>Again</b><a href="#wash">Back to the wash bay</a><br>© <span data-year>2026</span> Mirrorline</div></div>
   </div>
 </footer>
 
@@ -161,5 +161,6 @@
 @media print{.il-cb{display:none}}
 </style>
 <div class="il-cb" id="il-cb"><a href="/concepts/">Concept design by Isogun Labs</a><button type="button" aria-label="Hide this label" onclick="document.getElementById('il-cb').remove()">×</button></div>
+<script>for(const el of document.querySelectorAll('[data-year]'))el.textContent=String(new Date().getFullYear())</script>
 </body>
 </html>
